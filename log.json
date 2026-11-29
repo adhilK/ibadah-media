@@ -660,6 +660,61 @@
     },
     "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
+  },
+  {
+   "date": "2026-11-29",
+   "type": "dua_adhkar",
+   "topic": "Musa's dua before facing Pharaoh: 'My Lord, expand for me my breast' (Qur'an 20:25-28, answered in 20:36)",
+   "rotation_note": "Rotation: dua/adhkar (last: Rabbana atina, 24th). sunnah.com could not be opened again (WebFetch permission prompt timed out; sunnah.com and dorar.net return 403 from the shell), so a Qur'anic dua was chosen that is fully verifiable on api.quran.com; no hadith used.",
+   "source": "Qur'an 20:24-36 via api.quran.com, opened today (Uthmani; Saheeh Intl id 20; Malayalam id 37, chillu letters normalised). Used: 20:24 ('Go to Pharaoh. Indeed, he has transgressed'), 20:25-26 (card + save card), 20:27-28 (card), 20:36 (card). Tafsir Ibn Kathir (abridged) on 20:22-31 via api.quran.com tafsir 169, opened today: 'He was sending him to the mightiest king on the face of the earth at that time... He had the largest army and the most powerful kingdom' and 'This means, \"I cannot perform this task if You do not help me, aid me and support me.\"' The tafsir's hot-coal/lisp story was left out (not from Qur'an or sahih hadith).",
+   "hook": {
+    "en": "He was sent to the most powerful tyrant on earth. The first thing he asked for wasn't an army.",
+    "ml": "ലോകത്തെ ഏറ്റവും വലിയ ധിക്കാരിയുടെ അടുത്തേക്കാണ് അയച്ചത്. പക്ഷേ ആദ്യം ചോദിച്ചത് ഒരു സൈന്യത്തെയല്ല."
+   },
+   "hook_style": "curiosity hook with a promised payoff (today's single variable: back from story cold-open)",
+   "len_s": {
+    "en": 48.1,
+    "ml": 47.8
+   },
+   "spoken_s": {
+    "en": 43.1,
+    "ml": 42.8
+   },
+   "pronunciation": "Kokoro: added KOKORO_PRON entries (cache tag pron3) for 'Musa' (mˈuːsɑː; espeak gave mjˈuːsə) and the transliteration 'Rabbishrahlee sadree, wayassirlee amree' (ɹˈɑbbɪʃ ɹˈɑːh liː sˈɑdɹiː, wɐjˈæsɪɹ liː ˈɑmɹiː); 'Ibn Katheer' = kæθˈɪɹ. ML voice speakingRate 1.05 to keep ~43s spoken.",
+   "motion": "Theme 'sharh' (engine/themes/sharh.glsl): hook = night plain, a towering stone palace with lit slits, a heavy cloud ceiling pressing down; 'Go to Pharaoh' = rows of army torch-lights fill the plain in perspective while the sky sinks lower; 20:25-26 = NEW motion 'the opening': a gold ring opens in the cloud ceiling and widens, pushing the clouds back, light and stars pour in; 20:27-28 = NEW motion 'the untying': a gold trefoil-knot thread above the card loosens from the middle out into one straight flowing line; 20:36/CTA/end = dawn over the open plain, the army lights fade. No people.",
+   "visual_variant": "ML uses 'sharh_ml' (mirrored, emerald night, lower horizon, emerald card).",
+   "status": "awaiting Adhil's approval (approval period until 2026-12-01)",
+   "posting_plan": "after approval: IG EN first, IG ML 3+ hours later; YT both",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-11-29/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-11-29/ibadah-malayalam.mp4"
+   },
+   "caption_en": "He was sent to the most powerful tyrant on earth. The first thing he asked for wasn't an army. 🤍\n\n\"[Moses] said, 'My Lord, expand [i.e., relax] for me my breast [with assurance] and ease for me my task, and untie the knot from my tongue that they may understand my speech.'\" (Qur'an 20:25–28)\n\"[Allāh] said, 'You have been granted your request, O Moses.'\" (Qur'an 20:36)\nTranslation: Saheeh International\n\nAllah had told Musa (peace be upon him): \"Go to Pharaoh. Indeed, he has transgressed\" (20:24). Ibn Kathir describes Pharaoh as the mightiest king on earth at that time, with the largest army, and explains Musa's dua as: \"I cannot perform this task if You do not help me.\"\n\nFacing something too big for you? Say what Musa said: Rabbi-shrah li sadri, wa yassir li amri. Save this, and send it to someone with a hard day ahead.\n\n#dua #quran #islamicreminder #prophetstories #tawakkul",
+   "caption_ml": "ലോകത്തെ ഏറ്റവും വലിയ ധിക്കാരിയുടെ അടുത്തേക്കാണ് അയച്ചത്. പക്ഷേ ആദ്യം ചോദിച്ചത് ഒരു സൈന്യത്തെയല്ല. 🤍\n\n\"അദ്ദേഹം പറഞ്ഞു: എന്റെ രക്ഷിതാവേ, നീ എനിക്ക് ഹൃദയവിശാലത നൽകേണമേ. എനിക്ക് എന്റെ കാര്യം നീ എളുപ്പമാക്കിത്തരേണമേ. എന്റെ നാവിൽ നിന്ന് നീ കെട്ടഴിച്ച് തരേണമേ. ജനങ്ങൾ എന്റെ സംസാരം മനസ്സിലാക്കേണ്ടതിന്.\" (ഖുർആൻ 20:25–28)\n\"അവൻ (അല്ലാഹു) പറഞ്ഞു: ഹേ; മൂസാ, നീ ചോദിച്ചത് നിനക്ക് നൽകപ്പെട്ടിരിക്കുന്നു.\" (ഖുർആൻ 20:36)\n\n\"നീ ഫിർഔന്റെ അടുത്തേക്ക് പോകുക. തീർച്ചയായും അവൻ അതിക്രമകാരിയായിരിക്കുന്നു\" എന്നായിരുന്നു മൂസാ നബി(അ)യോടുള്ള അല്ലാഹുവിന്റെ കല്പന (20:24). അക്കാലത്ത് ഭൂമിയിലെ ഏറ്റവും ശക്തനായ രാജാവും ഏറ്റവും വലിയ സൈന്യത്തിന്റെ ഉടമയുമായിരുന്നു ഫിർഔൻ എന്ന് ഇബ്നു കസീർ വിവരിക്കുന്നു. ഈ ദുആയുടെ അർത്ഥം: \"നീ സഹായിക്കാതെ ഈ ദൗത്യം എനിക്ക് നിർവഹിക്കാനാവില്ല.\"\n\nഭാരമുള്ളതെന്തെങ്കിലും മുന്നിലുണ്ടോ? മൂസാ നബി(അ) ചോദിച്ചത് നിങ്ങളും ചോദിക്കൂ: റബ്ബിഷ്‌റഹ് ലീ സ്വദ്‌രീ, വയസ്സിർ ലീ അംരീ. ഇത് സേവ് ചെയ്യൂ, പ്രയാസത്തിലുള്ള ഒരാൾക്ക് അയക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #quran #islamicreminder",
+   "yt_en_title": "Sent to the Most Powerful Tyrant on Earth. His First Request Wasn't an Army | Qur'an 20:25 #Shorts",
+   "yt_ml_title": "മൂസാ നബിയുടെ ദുആ: റബ്ബിഷ്‌റഹ് ലീ സ്വദ്‌രീ | ഖുർആൻ 20:25-28 | Malayalam #Shorts",
+   "yt_en_description": "He was sent to the most powerful tyrant on earth. The first thing he asked for wasn't an army. 🤍\n\n\"[Moses] said, 'My Lord, expand [i.e., relax] for me my breast [with assurance] and ease for me my task, and untie the knot from my tongue that they may understand my speech.'\" (Qur'an 20:25–28)\n\"[Allāh] said, 'You have been granted your request, O Moses.'\" (Qur'an 20:36)\nTranslation: Saheeh International\n\nAllah had told Musa (peace be upon him): \"Go to Pharaoh. Indeed, he has transgressed\" (20:24). Ibn Kathir describes Pharaoh as the mightiest king on earth at that time, with the largest army, and explains Musa's dua as: \"I cannot perform this task if You do not help me.\"\n\nFacing something too big for you? Say what Musa said: Rabbi-shrah li sadri, wa yassir li amri. Save this, and send it to someone with a hard day ahead.\n\n#dua #quran #islamicreminder #prophetstories #tawakkul\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ലോകത്തെ ഏറ്റവും വലിയ ധിക്കാരിയുടെ അടുത്തേക്കാണ് അയച്ചത്. പക്ഷേ ആദ്യം ചോദിച്ചത് ഒരു സൈന്യത്തെയല്ല. 🤍\n\n\"അദ്ദേഹം പറഞ്ഞു: എന്റെ രക്ഷിതാവേ, നീ എനിക്ക് ഹൃദയവിശാലത നൽകേണമേ. എനിക്ക് എന്റെ കാര്യം നീ എളുപ്പമാക്കിത്തരേണമേ. എന്റെ നാവിൽ നിന്ന് നീ കെട്ടഴിച്ച് തരേണമേ. ജനങ്ങൾ എന്റെ സംസാരം മനസ്സിലാക്കേണ്ടതിന്.\" (ഖുർആൻ 20:25–28)\n\"അവൻ (അല്ലാഹു) പറഞ്ഞു: ഹേ; മൂസാ, നീ ചോദിച്ചത് നിനക്ക് നൽകപ്പെട്ടിരിക്കുന്നു.\" (ഖുർആൻ 20:36)\n\n\"നീ ഫിർഔന്റെ അടുത്തേക്ക് പോകുക. തീർച്ചയായും അവൻ അതിക്രമകാരിയായിരിക്കുന്നു\" എന്നായിരുന്നു മൂസാ നബി(അ)യോടുള്ള അല്ലാഹുവിന്റെ കല്പന (20:24). അക്കാലത്ത് ഭൂമിയിലെ ഏറ്റവും ശക്തനായ രാജാവും ഏറ്റവും വലിയ സൈന്യത്തിന്റെ ഉടമയുമായിരുന്നു ഫിർഔൻ എന്ന് ഇബ്നു കസീർ വിവരിക്കുന്നു. ഈ ദുആയുടെ അർത്ഥം: \"നീ സഹായിക്കാതെ ഈ ദൗത്യം എനിക്ക് നിർവഹിക്കാനാവില്ല.\"\n\nഭാരമുള്ളതെന്തെങ്കിലും മുന്നിലുണ്ടോ? മൂസാ നബി(അ) ചോദിച്ചത് നിങ്ങളും ചോദിക്കൂ: റബ്ബിഷ്‌റഹ് ലീ സ്വദ്‌രീ, വയസ്സിർ ലീ അംരീ. ഇത് സേവ് ചെയ്യൂ, പ്രയാസത്തിലുള്ള ഒരാൾക്ക് അയക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #quran #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "Musa",
+    "Prophet Musa",
+    "Quran 20:25",
+    "Rabbi ishrah li sadri",
+    "Dua",
+    "Islamic reminder",
+    "Quran",
+    "Islamic shorts"
+   ],
+   "yt_tags_ml": [
+    "Malayalam Islamic",
+    "Musa Nabi",
+    "മൂസാ നബി",
+    "Dua Malayalam",
+    "ദുആ",
+    "Quran Malayalam",
+    "Islamic reminder",
+    "Malayalam shorts"
+   ]
   }
  ],
  "learnings": [
