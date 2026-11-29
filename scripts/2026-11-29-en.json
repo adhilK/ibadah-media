@@ -1,0 +1,77 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "sharh",
+ "end_bg": 14,
+ "endcard": "Save this for the day something feels too big",
+ "save": {
+  "ar": "رَبِّ ٱشْرَحْ لِى صَدْرِى\nوَيَسِّرْ لِىٓ أَمْرِى",
+  "tr": "“My Lord, expand [i.e., relax] for me my breast [with assurance] and ease for me my task.”",
+  "ref": "Qur'an 20 : 25–26"
+ },
+ "lines": [
+  {
+   "say": "He was sent to the most powerful tyrant on earth. The first thing he asked for wasn't an army.",
+   "bg": 10
+  },
+  {
+   "say": "Allah told Musa, peace be upon him: Go to Pharaoh. Indeed, he has transgressed.",
+   "cap": "Allah told Musa (peace be upon him): “Go to Pharaoh. Indeed, he has transgressed.”",
+   "bg": 11
+  },
+  {
+   "say": "Musa said: My Lord, expand for me my breast, and ease for me my task.",
+   "scene": "v1",
+   "cap": "“My Lord, expand for me my breast, and ease for me my task.”",
+   "bg": 12
+  },
+  {
+   "say": "And untie the knot from my tongue, that they may understand my speech.",
+   "scene": "v2",
+   "cap": "“And untie the knot from my tongue, that they may understand my speech.”",
+   "bg": 13
+  },
+  {
+   "say": "Ibn Katheer explains: I cannot perform this task if You do not help me.",
+   "cap": "Ibn Kathir explains: “I cannot perform this task if You do not help me.”",
+   "bg": 13
+  },
+  {
+   "say": "And Allah answered: You have been granted your request, O Musa.",
+   "scene": "v3",
+   "cap": "Allah answered: “You have been granted your request, O Moses.”",
+   "bg": 14
+  },
+  {
+   "say": "Facing something too big for you? Say what Musa said: Rabbishrahlee sadree, wayassirlee amree.",
+   "cap": "Facing something too big for you? Say it: Rabbi-shrah li sadri, wa yassir li amri.",
+   "bg": 14
+  },
+  {
+   "say": "Save this, and send it to someone with a hard day ahead.",
+   "cap": "Save this & send it to someone with a hard day ahead 🤍",
+   "pause": 0.3,
+   "bg": 14
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى\nوَيَسِّرْ لِىٓ أَمْرِى",
+   "tr": "“[Moses] said, ‘My Lord, expand [i.e., relax] for me my breast [with assurance] / And ease for me my task’”",
+   "ref": "Qur'an 20 : 25–26"
+  },
+  "v2": {
+   "ar": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى\nيَفْقَهُوا۟ قَوْلِى",
+   "tr": "“And untie the knot from my tongue / That they may understand my speech.”",
+   "ref": "Qur'an 20 : 27–28"
+  },
+  "v3": {
+   "ar": "قَالَ قَدْ أُوتِيتَ سُؤْلَكَ يَـٰمُوسَىٰ",
+   "tr": "“[Allāh] said, ‘You have been granted your request, O Moses.’”",
+   "ref": "Qur'an 20 : 36"
+  }
+ }
+}

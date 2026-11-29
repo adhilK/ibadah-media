@@ -12,7 +12,7 @@
    "ml_url": "https://www.instagram.com/reel/Df1y6G2EY_o/",
    "posted_utc": "2026-11-17T11:13",
    "metrics": {
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 115,
@@ -61,7 +61,7 @@
    "yt_en_id": "P7WnXWWnjKs",
    "yt_ml_id": "kzI18OlsZaA",
    "metrics": {
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 122,
      "reach": 103,
@@ -112,7 +112,7 @@
    "yt_en_id": "MEgFAt5TKwQ",
    "yt_ml_id": "55dpYloBSCk",
    "metrics": {
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 1,
      "reach": 2,
@@ -162,7 +162,7 @@
    "yt_en_id": "fI0AS8AGnro",
    "yt_ml_id": "K-YOtIHRSKg",
    "metrics": {
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 2,
      "reach": 2,
@@ -213,7 +213,7 @@
    "yt_ml_id": "gy0BsHgMGPI",
    "yt_en_title": "Think Your Sins Are Too Many for Allah to Forgive? | Qur'an 39:53 #Shorts",
    "metrics": {
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 109,
@@ -285,7 +285,7 @@
      "total_interactions": 4,
      "avg_watch_ms": 3308
     },
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "yt_en": {
      "views": 367,
      "likes": 26
@@ -342,7 +342,7 @@
      "total_interactions": 7,
      "avg_watch_ms": 3330
     },
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "yt_en": {
      "views": 70,
      "likes": 4
@@ -407,7 +407,7 @@
      "views": 190,
      "likes": 6
     },
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -454,7 +454,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 6849
     },
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -530,7 +530,7 @@
      "total_interactions": 6,
      "avg_watch_ms": 4767
     },
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -572,14 +572,14 @@
      "avg_watch_ms": 4505
     },
     "ml": {
-     "views": 139,
-     "reach": 118,
+     "views": 142,
+     "reach": 121,
      "saved": 0,
      "shares": 0,
      "total_interactions": 11,
-     "avg_watch_ms": 7445
+     "avg_watch_ms": 7550
     },
-    "checked": "2026-11-28 (IG via API; YT quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -640,7 +640,26 @@
    "feedback": "Adhil (on approval): fix how the English voice says 'Allah' in future. Done: KOKORO_PRON phoneme overrides in engine/build.py ('Allah' -> ɐlˈlɑːh, was ˈælə).",
    "ml_media_id": "18075263129498596",
    "ml_url": "https://www.instagram.com/reel/DgR-sOQpbOI/",
-   "posted_utc_ml": "2026-11-28T09:54:46Z"
+   "posted_utc_ml": "2026-11-28T09:54:46Z",
+   "metrics": {
+    "en": {
+     "views": 118,
+     "reach": 99,
+     "saved": 1,
+     "shares": 0,
+     "total_interactions": 4,
+     "avg_watch_ms": 4879
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-11-29 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+   }
   }
  ],
  "learnings": [
@@ -719,6 +738,10 @@
   {
    "date": "2026-11-28",
    "note": "14-day IG (refreshed today): the 27th's length cut (EN 37.0s / ML 41.3s, vs 55.7/64.7s on the 26th) gave ML its best avg watch time of the fortnight (7.4s, 139 views, 11 interactions), so short reels stay. EN dipped (4.5s vs 6.1s; 108 views) after only ~16h live, with a statement hook rather than a question; both accounts were distributed for a 4th day running, so the posting setup (EN first, ML +3h, distinct visuals) stays. Apply today (one variable: hook style): a story cold-open that drops the viewer mid-scene ('They built a fire to throw one young man into. Then Allah spoke to the fire.'), keeping length ~41-44s spoken and the posting setup unchanged. YT: Composio's YouTube API still 403 quotaExceeded, no fresh Shorts stats."
+  },
+  {
+   "date": "2026-11-29",
+   "note": "14-day IG (refreshed today): the 28th's story cold-open ('They built a fire...') gave EN 118 views/4.9s avg watch at ~21h, only a small lift over the 27th's statement hook (4.5s) and still well under the two curiosity hooks (24th 6.4s, 26th 6.1s), so the story cold-open does not beat curiosity for EN. ML 28th (posted 09:54Z, +3h) shows 0 views/0 reach at ~18h: undistributed, the first miss after 4 straight days of both accounts reaching ~100-140; ML's 27th (curiosity hook + ~41s) is still its best (142 views, 7.55s). Apply today (one variable: hook style back to curiosity): a curiosity hook that promises a specific surprising payoff from the hadith, keeping length ~40s and the posting setup unchanged; watch whether ML's 28th picks up late. YT: Composio YouTube API still 403 quotaExceeded, no fresh Shorts stats."
   }
  ]
 }
