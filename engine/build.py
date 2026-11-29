@@ -20,7 +20,7 @@ FPS = 30
 def tts(text, lang, voice, out):
     import hashlib
     cache = ROOT.parent / "cache"; cache.mkdir(exist_ok=True)
-    pv = "|pron3" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
+    pv = "|pron4" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
     ck = cache / (hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{text}{pv}".encode()).hexdigest() + ".wav")
     if ck.exists():
         shutil.copy(ck, out); return
@@ -57,7 +57,7 @@ def _kokoro(text, voice, out):
 KOKORO_PRON = {
     "subhanallah": "sˈʊbhɑːn ɐlˈlɑːh", "inshallah": "ɪnʃɐ ɐlˈlɑːh", "insha allah": "ɪnʃɐ ɐlˈlɑːh",
     "mashallah": "mɑːʃɐ ɐlˈlɑːh", "alhamdulillah": "ɐlhˌæmdʊlɪlˈlɑːh", "bismillah": "bɪsmɪlˈlɑːh",
-    "allahumma": "ɐlˌlɑːhˈʊmmɐ", "allahu": "ɐlˈlɑːhʊ", "allah's": "ɐlˈlɑːhz", "allah": "ɐlˈlɑːh",
+    "allahumma": "ɐlˌlɑːhˈʊmmɐ", "allahu": "ˈɑllɑːhʊ", "allah's": "ˈɑllɑːz", "allah": "ˈɑllɑː",
     "musa": "mˈuːsɑː", "rabbishrahlee sadree": "ɹˈɑbbɪʃ ɹˈɑːh liː sˈɑdɹiː", "wayassirlee amree": "wɐjˈæsɪɹ liː ˈɑmɹiː",
 }
 

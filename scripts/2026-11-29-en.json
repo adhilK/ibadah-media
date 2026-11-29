@@ -9,7 +9,7 @@
  "endcard": "Save this for the day something feels too big",
  "save": {
   "ar": "رَبِّ ٱشْرَحْ لِى صَدْرِى\nوَيَسِّرْ لِىٓ أَمْرِى",
-  "tr": "“My Lord, expand [i.e., relax] for me my breast [with assurance] and ease for me my task.”",
+  "tr": "“O my Lord! Open for me my chest, and ease my task for me.”",
   "ref": "Qur'an 20 : 25–26"
  },
  "lines": [
@@ -23,20 +23,20 @@
    "bg": 11
   },
   {
-   "say": "Musa said: My Lord, expand for me my breast, and ease for me my task.",
+   "say": "Musa said: O my Lord, open for me my chest, and ease my task for me.",
    "scene": "v1",
-   "cap": "“My Lord, expand for me my breast, and ease for me my task.”",
+   "cap": "“O my Lord! Open for me my chest, and ease my task for me.”",
    "bg": 12
   },
   {
-   "say": "And untie the knot from my tongue, that they may understand my speech.",
+   "say": "And loosen the knot from my tongue, that they understand my speech.",
    "scene": "v2",
-   "cap": "“And untie the knot from my tongue, that they may understand my speech.”",
+   "cap": "“And loosen the knot from my tongue, that they understand my speech.”",
    "bg": 13
   },
   {
-   "say": "Ibn Katheer explains: I cannot perform this task if You do not help me.",
-   "cap": "Ibn Kathir explains: “I cannot perform this task if You do not help me.”",
+   "say": "Ibn Katheer explains his meaning: I cannot perform this task if You do not help me.",
+   "cap": "Ibn Kathir explains his meaning: “I cannot perform this task if You do not help me.”",
    "bg": 13
   },
   {
@@ -60,12 +60,12 @@
  "scenes": {
   "v1": {
    "ar": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى\nوَيَسِّرْ لِىٓ أَمْرِى",
-   "tr": "“[Moses] said, ‘My Lord, expand [i.e., relax] for me my breast [with assurance] / And ease for me my task’”",
+   "tr": "“O my Lord! Open for me my chest, and ease my task for me.”",
    "ref": "Qur'an 20 : 25–26"
   },
   "v2": {
    "ar": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى\nيَفْقَهُوا۟ قَوْلِى",
-   "tr": "“And untie the knot from my tongue / That they may understand my speech.”",
+   "tr": "“And loosen the knot from my tongue, that they understand my speech.”",
    "ref": "Qur'an 20 : 27–28"
   },
   "v3": {
