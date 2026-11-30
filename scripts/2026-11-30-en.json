@@ -1,0 +1,65 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "dhikr",
+ "end_bg": 13,
+ "endcard": "Save this. Remember Him today.",
+ "save": {
+  "ar": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ",
+  "tr": "“So remember Me; I will remember you.”",
+  "ref": "Qur'an 2 : 152"
+ },
+ "lines": [
+  {
+   "say": "Allah made a promise. Do one thing, and He will remember you.",
+   "bg": 10
+  },
+  {
+   "say": "He says: So remember Me; I will remember you. And be grateful to Me and do not deny Me.",
+   "scene": "v1",
+   "cap": "“So remember Me; I will remember you. And be grateful to Me and do not deny Me.”",
+   "bg": 11
+  },
+  {
+   "say": "Think about it. You remember Him for a moment, and the Lord of all the worlds remembers you.",
+   "bg": 11
+  },
+  {
+   "say": "Ibn Katheer explains: in this verse, Allah commands that He be thanked, and promises even more for thanking Him.",
+   "cap": "Ibn Kathir: in this verse Allah commands that He be thanked, and promises even more for thanking Him.",
+   "bg": 12
+  },
+  {
+   "say": "And your Lord proclaimed: If you are grateful, I will surely increase you.",
+   "scene": "v2",
+   "cap": "Your Lord proclaimed: “If you are grateful, I will surely increase you [in favor].”",
+   "bg": 12
+  },
+  {
+   "say": "So today, say SubhanAllah. Say Alhamdulillah. Remember Him, and be remembered.",
+   "cap": "So today: SubhanAllah. Alhamdulillah. Remember Him, and be remembered.",
+   "bg": 13
+  },
+  {
+   "say": "Save this, and send it to someone who feels forgotten.",
+   "cap": "Save this & send it to someone who feels forgotten 🤍",
+   "pause": 0.3,
+   "bg": 13
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ\nوَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+   "tr": "“So remember Me; I will remember you. And be grateful to Me and do not deny Me.”",
+   "ref": "Qur'an 2 : 152"
+  },
+  "v2": {
+   "ar": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+   "tr": "“If you are grateful, I will surely increase you [in favor].”",
+   "ref": "Qur'an 14 : 7"
+  }
+ }
+}
