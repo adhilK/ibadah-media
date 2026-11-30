@@ -13,21 +13,85 @@ VOICES = {  # override per script with "voice"
     # Kokoro has no Malayalam, so ml stays on Google Chirp 3 HD Charon
     "ml": {"languageCode": "ml-IN", "name": "ml-IN-Chirp3-HD-Charon"},
 }
-FALLBACK = {"en": "en-US-Neural2-D", "ml": "ml-IN-Wavenet-D"}
+FALLBACK = {"en": "en-US-Neural2-D", "ml": "ml-IN-Wavenet-D", "ar": "ar-XA-Wavenet-B"}
+# Arabic dhikr/dua phrases inside English lines are spoken by a native Arabic voice (Adhil, 2026-11-30: Kokoro
+# mangled SubhanAllah/Alhamdulillah). Same free Chirp 3 HD tier as Malayalam. Never used for Qur'an recitation.
+AR_VOICE = {"languageCode": "ar-XA", "name": "ar-XA-Chirp3-HD-Charon", "rate": 0.9}
+# Transliterations written in an English `say` line -> Arabic text the Arabic voice reads. Matched as whole words,
+# case-insensitive. For anything else, write {{Arabic text}} in `say` (and give the line a `cap`).
+ARABIC_SAY = {
+    "subhanallahi wabihamdihi": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ", "subhanallahil azeem": "سُبْحَانَ اللَّهِ الْعَظِيمِ",
+    "subhanallah": "سُبْحَانَ اللَّهِ", "alhamdulillah": "الْحَمْدُ لِلَّهِ", "allahu akbar": "اللَّهُ أَكْبَرُ",
+    "la ilaha illallah": "لَا إِلَٰهَ إِلَّا اللَّهُ", "astaghfirullah": "أَسْتَغْفِرُ اللَّهَ",
+    "inshallah": "إِنْ شَاءَ اللَّهُ", "insha allah": "إِنْ شَاءَ اللَّهُ", "mashallah": "مَا شَاءَ اللَّهُ",
+    "bismillah": "بِسْمِ اللَّهِ", "hasbunallahu wa ni'mal wakeel": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    "rabbishrahlee sadree, wayassirlee amree": "رَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي",
+}
 FPS = 30
 
 
 def tts(text, lang, voice, out):
     import hashlib
     cache = ROOT.parent / "cache"; cache.mkdir(exist_ok=True)
-    pv = "|pron5" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
+    pv = "|pron5|ar1" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
     ck = cache / (hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{text}{pv}".encode()).hexdigest() + ".wav")
     if ck.exists():
         shutil.copy(ck, out); return
     if voice.get("engine") == "kokoro":
-        _kokoro(text, voice, out); shutil.copy(out, ck); return
+        _mixed(text, voice, out); shutil.copy(out, ck); return
     _tts(text, lang, voice, out)
     if os.environ.get("GOOGLE_TTS_KEY"): shutil.copy(out, ck)
+
+
+def _split_arabic(text):
+    """[(is_arabic, text)]: ARABIC_SAY phrases and {{...}} spans become Arabic pieces."""
+    import re
+    keys = sorted(ARABIC_SAY, key=len, reverse=True)
+    pat = re.compile(r"\{\{(.+?)\}\}|\b(" + "|".join(re.escape(k) for k in keys) + r")\b", re.I)
+    out, pos = [], 0
+    for m in pat.finditer(text):
+        if text[pos:m.start()].strip(): out.append((False, text[pos:m.start()]))
+        out.append((True, m.group(1) or ARABIC_SAY[m.group(2).lower()]))
+        pos = m.end()
+    if text[pos:].strip(): out.append((False, text[pos:]))
+    return out
+
+
+def _mixed(text, voice, out):
+    """English line with Kokoro; Arabic phrases spoken by AR_VOICE, level-matched and joined."""
+    import re, tempfile
+    parts = _split_arabic(text)
+    if not any(a for a, _ in parts):
+        return _kokoro(text, voice, out)
+    tmp = Path(tempfile.mkdtemp()); files = []
+    for i, (ar, t) in enumerate(parts):
+        f = tmp / f"p{i}.wav"
+        if ar:
+            if not os.environ.get("GOOGLE_TTS_KEY"): raise SystemExit("GOOGLE_TTS_KEY needed for Arabic phrases")
+            _tts(t, "ar", AR_VOICE, str(f))
+        else:
+            if not re.search(r"[A-Za-z0-9]", t): continue
+            _kokoro(t.strip(), voice, str(f))
+        # trim edge silence, resample to 24k mono, level to the same loudness
+        g = tmp / f"n{i}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                        "loudnorm=I=-18:TP=-2:LRA=7", "-ar", "24000", "-ac", "1", str(g)], check=True)
+        files.append((g, t))
+    gaps = {}
+    for nm, sec in (("short", 0.14), ("long", 0.38)):
+        gaps[nm] = tmp / f"gap_{nm}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", str(sec), str(gaps[nm])], check=True)
+    seq = []
+    for k, (g, t) in enumerate(files):
+        if k:  # a sentence or clause break between the pieces gets a real pause
+            prev, nxt = files[k - 1][1].strip(), t.strip()
+            seq.append(gaps["long" if prev[-1:] in ".?!:;," or nxt[:1] in ".?!:;," else "short"])
+        seq.append(g)
+    lst = tmp / "l.txt"; lst.write_text("".join(f"file '{x}'\n" for x in seq))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", out], check=True)
+    shutil.rmtree(tmp, ignore_errors=True)
 
 
 KOKORO_DIR = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache" / "kokoro"))
