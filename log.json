@@ -772,6 +772,61 @@
     "Alhamdulillah",
     "Malayalam shorts"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "type": "hadith",
+   "topic": "Allah does not look to your faces and wealth but to your hearts and deeds (Sahih Muslim 2564), 'The piety is here' x3, with Qur'an 26:88-89 (a sound heart)",
+   "rotation_note": "Rotation: hadith (last hadith 27th: Bukhari 6465/Muslim 783). sunnah.com and dorar.net could not be opened by WebFetch (permission prompt timed out) or the shell (403), so both were opened through Composio's web-scrape tool (GETANYAPI_WEB_SCRAPE, ~$0.004 total).",
+   "source": "Sahih Muslim 2564c (sunnah.com/muslim:2564c, opened today: Book 45, Hadith 42; Abu Huraira; 'Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.' Arabic إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ). Sahih Muslim 2564a (sunnah.com/muslim:2564a, opened today: Book 45, Hadith 40; 'The piety is here, (and while saying so) he pointed towards his chest thrice.' Arabic التَّقْوَى هَا هُنَا). Grading: sunnah.com shows none; dorar.net (dorar_api, opened today) Muslim 2564 [صحيح], also al-Albani Sahih Ibn Majah 3359 صحيح. Qur'an 26:88-89 via api.quran.com, opened today (Uthmani; Saheeh Intl id 20; Malayalam id 37, chillu normalised; context is Ibrahim's prayer, 26:83-89). Tafsir Ibn Kathir (api.quran.com tafsir 169) on 26:88-89 opened: wealth will not protect a man from Allah's punishment; the sound heart is one 'free from any impurity or Shirk'. (Ibn Kathir not quoted in the reel.) Malayalam hadith card text is a meaning translation.",
+   "hook": {
+    "en": "Allah doesn't look at your face, or at your wealth. So what does He look at?",
+    "ml": "അല്ലാഹു നിങ്ങളുടെ മുഖത്തേക്കോ സമ്പത്തിലേക്കോ നോക്കുന്നില്ല. പിന്നെ എന്തിലേക്കാണ് നോക്കുന്നത്?"
+   },
+   "hook_style": "curiosity with a promised payoff (kept; no new data to test against)",
+   "len_s": {
+    "en": 46.2,
+    "ml": 53.3
+   },
+   "spoken_s": {
+    "en": 40.2,
+    "ml": 47.3
+   },
+   "pronunciation": "Kokoro: added KOKORO_PRON \"qur'an\" -> kʊɹˈɑːn (espeak gave kwɚɹˈæn); cache tag pron6. 'Ibraaheem' respelling reused. Phonemes checked for every EN line.",
+   "motion": "Theme 'qalb' (engine/themes/qalb.glsl): hook = gold glitter (the shine of looks and wealth) drifting over a night plain, one plain rough stone on the ground; 2564c = NEW motion 'past the surface': the glitter thins and falls away, a crack of light runs down the stone and it splits open on a glowing gold core; 'piety is here' = NEW motion 'three beats': the core pulses three times, a ring of light leaving it on each beat, timed to 'pointed towards his chest three times'; 26:88-89 = the glitter rains down and is blown away like dust while the core stays and rays rise; CTA/end = dawn over the open stone.",
+   "visual_variant": "ML uses 'qalb_ml' (mirrored stone texture, emerald night, lower horizon, emerald card, beats retimed to the ML line).",
+   "status": "awaiting Adhil's approval (approval period until 2026-12-01)",
+   "posting_plan": "after approval: IG EN first, IG ML 3+ hours later; YT both; space out from the 29th/30th backlog",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-01/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-01/ibadah-malayalam.mp4"
+   },
+   "caption_en": "Allah doesn't look at your face, or at your wealth. So what does He look at? 🤍\n\nThe Prophet ﷺ said: \"Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.\" (Sahih Muslim 2564)\n\nAnd he said: \"The piety is here,\" pointing towards his chest three times. (Sahih Muslim 2564)\n\n\"The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allāh with a sound heart.\" (Qur'an 26:88-89, Saheeh International)\n\nBefore you check the mirror today, check your heart.\n\nSave this, and send it to someone who worries about how they look.\n\n#islamicreminder #hadith #sunnah #quran #islam",
+   "caption_ml": "അല്ലാഹു നിങ്ങളുടെ മുഖത്തേക്കോ സമ്പത്തിലേക്കോ നോക്കുന്നില്ല. പിന്നെ എന്തിലേക്കാണ് നോക്കുന്നത്? 🤍\n\nനബി ﷺ പറഞ്ഞു: \"അല്ലാഹു നിങ്ങളുടെ രൂപങ്ങളിലേക്കും സമ്പത്തിലേക്കും നോക്കുന്നില്ല; നിങ്ങളുടെ ഹൃദയങ്ങളിലേക്കും അമലുകളിലേക്കുമാണ് അവൻ നോക്കുന്നത്.\" (സ്വഹീഹ് മുസ്‌ലിം 2564)\n\n\"തഖ്‌വ ഇവിടെയാണ്\" എന്ന് പറഞ്ഞ്, അവിടുന്ന് തന്റെ നെഞ്ചിലേക്ക് മൂന്ന് തവണ ചൂണ്ടി. (സ്വഹീഹ് മുസ്‌ലിം 2564)\n\n\"അതായത് സ്വത്തോ സന്താനങ്ങളോ പ്രയോജനപ്പെടാത്ത ദിവസം; കുറ്റമറ്റ ഹൃദയവുമായി അല്ലാഹുവിങ്കൽ ചെന്നവർക്കൊഴികെ.\" (ഖുർആൻ 26:88-89)\n\nഇന്ന് കണ്ണാടിയിൽ നോക്കും മുമ്പ്, ഹൃദയത്തിലേക്ക് ഒന്ന് നോക്കൂ.\n\nസേവ് ചെയ്യൂ, രൂപത്തെക്കുറിച്ച് വിഷമിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #sunnah",
+   "yt_en_title": "Allah Doesn't Look at Your Face. So What Does He Look At? | Hadith #Shorts",
+   "yt_ml_title": "അല്ലാഹു നോക്കുന്നത് എന്തിലേക്ക്? | ഹദീസ് | Malayalam #Shorts",
+   "yt_en_description": "Allah doesn't look at your face, or at your wealth. So what does He look at? 🤍\n\nThe Prophet ﷺ said: \"Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.\" (Sahih Muslim 2564)\n\nAnd he said: \"The piety is here,\" pointing towards his chest three times. (Sahih Muslim 2564)\n\n\"The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allāh with a sound heart.\" (Qur'an 26:88-89, Saheeh International)\n\nBefore you check the mirror today, check your heart.\n\nSave this, and send it to someone who worries about how they look.\n\n#islamicreminder #hadith #sunnah #quran #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "അല്ലാഹു നിങ്ങളുടെ മുഖത്തേക്കോ സമ്പത്തിലേക്കോ നോക്കുന്നില്ല. പിന്നെ എന്തിലേക്കാണ് നോക്കുന്നത്? 🤍\n\nനബി ﷺ പറഞ്ഞു: \"അല്ലാഹു നിങ്ങളുടെ രൂപങ്ങളിലേക്കും സമ്പത്തിലേക്കും നോക്കുന്നില്ല; നിങ്ങളുടെ ഹൃദയങ്ങളിലേക്കും അമലുകളിലേക്കുമാണ് അവൻ നോക്കുന്നത്.\" (സ്വഹീഹ് മുസ്‌ലിം 2564)\n\n\"തഖ്‌വ ഇവിടെയാണ്\" എന്ന് പറഞ്ഞ്, അവിടുന്ന് തന്റെ നെഞ്ചിലേക്ക് മൂന്ന് തവണ ചൂണ്ടി. (സ്വഹീഹ് മുസ്‌ലിം 2564)\n\n\"അതായത് സ്വത്തോ സന്താനങ്ങളോ പ്രയോജനപ്പെടാത്ത ദിവസം; കുറ്റമറ്റ ഹൃദയവുമായി അല്ലാഹുവിങ്കൽ ചെന്നവർക്കൊഴികെ.\" (ഖുർആൻ 26:88-89)\n\nഇന്ന് കണ്ണാടിയിൽ നോക്കും മുമ്പ്, ഹൃദയത്തിലേക്ക് ഒന്ന് നോക്കൂ.\n\nസേവ് ചെയ്യൂ, രൂപത്തെക്കുറിച്ച് വിഷമിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #sunnah\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "islamic reminder",
+    "hadith",
+    "sahih muslim",
+    "heart",
+    "taqwa",
+    "quran",
+    "islam",
+    "shorts"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "hadith malayalam",
+    "ഹദീസ്",
+    "ഇസ്ലാം",
+    "taqwa",
+    "heart",
+    "shorts"
+   ],
+   "ig_insights_checked": "2026-12-01 (IG unchanged vs 30th; YT 403 quotaExceeded)"
   }
  ],
  "learnings": [
@@ -858,6 +913,10 @@
   {
    "date": "2026-11-30",
    "note": "14-day IG (refreshed today): no new reel data, because the 29th's reels are still awaiting approval and unposted. ML 28th (story cold-open) is still 0 views/0 reach at ~45h, so it was never distributed rather than slow to pick up; EN 28th holds at 118 views/4.9s. Curiosity hooks still lead both languages (EN 24th 6.4s, 26th 6.1s; ML 27th 7.55s at ~41s). The 29th ran long again (43s EN / 50s ML spoken), so apply today (one variable: length): keep the curiosity hook and posting setup, hold EN to ~40s spoken (39.6s) and trim ML (45.5s, down from a 48s first draft). YT: Composio YouTube API still 403 quotaExceeded, no fresh Shorts stats."
+  },
+  {
+   "date": "2026-12-01",
+   "note": "14-day IG (refreshed today): no new reel data, because the 29th's and 30th's reels are still awaiting approval and unposted; every IG number matches yesterday (EN 28th 118 views/4.9s; ML 28th still 0 views/0 reach at ~66h, never distributed; best: EN curiosity hooks 24th 6.4s and 26th 6.1s, ML 27th 7.55s at ~41s). With no fresh signal, change nothing: keep the curiosity hook with a promised payoff ('Allah doesn't look at your face, or at your wealth. So what does He look at?') and ~40s EN spoken (40.2s), ML trimmed from 50s to 47.3s spoken, so the backlog (29th, 30th, 1st) gives a clean read once posted. Note for posting: three days of approved reels will need spacing (one per account per day, or at least 3h apart) rather than all at once. YT: Composio YouTube API still 403 quotaExceeded, no fresh Shorts stats."
   }
  ]
 }

@@ -1,0 +1,70 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "qalb",
+ "end_bg": 14,
+ "endcard": "Save this. Check your heart today.",
+ "save": {
+  "ar": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ\nوَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+  "tr": "“Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.”",
+  "ref": "Sahih Muslim 2564"
+ },
+ "lines": [
+  {
+   "say": "Allah doesn't look at your face, or at your wealth. So what does He look at?",
+   "bg": 10
+  },
+  {
+   "say": "The Prophet, peace be upon him, said: Verily Allah does not look to your faces and your wealth, but He looks to your heart and to your deeds.",
+   "scene": "h1",
+   "cap": "The Prophet ﷺ said: “Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.”",
+   "bg": 11
+  },
+  {
+   "say": "Not your looks. Not your bank balance. Your heart, and what you do.",
+   "bg": 11
+  },
+  {
+   "say": "He said: The piety is here. And he pointed towards his chest, three times.",
+   "scene": "h2",
+   "cap": "“The piety is here,” and he pointed towards his chest thrice.",
+   "bg": 12
+  },
+  {
+   "say": "In the Qur'an, Ibraaheem speaks of the Day when wealth and children will not benefit anyone, except one who comes to Allah with a sound heart.",
+   "scene": "v1",
+   "cap": "Ibrahim: “The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allah with a sound heart.”",
+   "bg": 13
+  },
+  {
+   "say": "So before you check the mirror today, check your heart.",
+   "bg": 14
+  },
+  {
+   "say": "Save this, and send it to someone who worries about how they look.",
+   "cap": "Save this & send it to someone who worries about how they look 🤍",
+   "pause": 0.3,
+   "bg": 14
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ\nوَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+   "tr": "“Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.”",
+   "ref": "Sahih Muslim 2564"
+  },
+  "h2": {
+   "ar": "التَّقْوَى هَا هُنَا",
+   "tr": "“The piety is here,” (and while saying so) he pointed towards his chest thrice.",
+   "ref": "Sahih Muslim 2564"
+  },
+  "v1": {
+   "ar": "يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ\nإِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+   "tr": "“The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allāh with a sound heart.”",
+   "ref": "Qur'an 26 : 88–89"
+  }
+ }
+}
