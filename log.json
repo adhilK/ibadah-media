@@ -785,14 +785,14 @@
    },
    "hook_style": "curiosity with a promised payoff (kept; no new data to test against)",
    "len_s": {
-    "en": 46.2,
-    "ml": 53.3
+    "en": 43.2,
+    "ml": 51.7
    },
    "spoken_s": {
-    "en": 40.2,
-    "ml": 47.3
+    "en": 37.3,
+    "ml": 45.8
    },
-   "pronunciation": "Kokoro: added KOKORO_PRON \"qur'an\" -> kʊɹˈɑːn (espeak gave kwɚɹˈæn); cache tag pron6. 'Ibraaheem' respelling reused. Phonemes checked for every EN line.",
+   "pronunciation": "English now Google en-US Chirp 3 HD Orus (plain 'Ibrahim'; Kokoro pron map unused). Kokoro map also got \"qur'an\" -> kʊɹˈɑːn (pron6) in case Kokoro is used again.",
    "motion": "Theme 'qalb' (engine/themes/qalb.glsl): hook = gold glitter (the shine of looks and wealth) drifting over a night plain, one plain rough stone on the ground; 2564c = NEW motion 'past the surface': the glitter thins and falls away, a crack of light runs down the stone and it splits open on a glowing gold core; 'piety is here' = NEW motion 'three beats': the core pulses three times, a ring of light leaving it on each beat, timed to 'pointed towards his chest three times'; 26:88-89 = the glitter rains down and is blown away like dust while the core stays and rays rise; CTA/end = dawn over the open stone.",
    "visual_variant": "ML uses 'qalb_ml' (mirrored stone texture, emerald night, lower horizon, emerald card, beats retimed to the ML line).",
    "status": "awaiting Adhil's approval (approval period until 2026-12-01)",
@@ -826,7 +826,8 @@
     "heart",
     "shorts"
    ],
-   "ig_insights_checked": "2026-12-01 (IG unchanged vs 30th; YT 403 quotaExceeded)"
+   "ig_insights_checked": "2026-12-01 (IG unchanged vs 30th; YT 403 quotaExceeded)",
+   "voices": "Adhil, 2026-12-01: Malayalam re-voiced in Google Chirp 3 HD ml-IN Orus (from his voice tests); English moved off Kokoro to Chirp 3 HD en-US Orus with Arabic phrases in the same speaker's ar-XA Orus voice, for a more natural read. Samples of en-US Orus/Charon/Iapetus vs Kokoro sent for comparison."
   }
  ],
  "learnings": [

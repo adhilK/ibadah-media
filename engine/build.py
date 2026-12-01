@@ -37,8 +37,8 @@ def tts(text, lang, voice, out):
     ck = cache / (hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{text}{pv}".encode()).hexdigest() + ".wav")
     if ck.exists():
         shutil.copy(ck, out); return
-    if voice.get("engine") == "kokoro":
-        _mixed(text, voice, out); shutil.copy(out, ck); return
+    if voice.get("engine") == "kokoro" or (lang == "en" and _split_arabic(text) != [(False, text)]):
+        _mixed(text, voice, out, lang); shutil.copy(out, ck); return
     _tts(text, lang, voice, out)
     if os.environ.get("GOOGLE_TTS_KEY"): shutil.copy(out, ck)
 
@@ -57,21 +57,24 @@ def _split_arabic(text):
     return out
 
 
-def _mixed(text, voice, out):
-    """English line with Kokoro; Arabic phrases spoken by AR_VOICE, level-matched and joined."""
+def _mixed(text, voice, out, lang="en"):
+    """English line (Kokoro or a Google voice); Arabic phrases spoken by the Arabic voice, level-matched and joined.
+    A Google Chirp 3 HD English voice uses the same speaker in ar-XA (e.g. en-US Orus + ar-XA Orus)."""
     import re, tempfile
     parts = _split_arabic(text)
+    kok = voice.get("engine") == "kokoro"
+    arv = AR_VOICE if kok else {**AR_VOICE, "name": "ar-XA-Chirp3-HD-" + voice["name"].split("-")[-1]}
     if not any(a for a, _ in parts):
-        return _kokoro(text, voice, out)
+        return _kokoro(text, voice, out) if kok else _tts(text, lang, voice, out)
     tmp = Path(tempfile.mkdtemp()); files = []
     for i, (ar, t) in enumerate(parts):
         f = tmp / f"p{i}.wav"
         if ar:
             if not os.environ.get("GOOGLE_TTS_KEY"): raise SystemExit("GOOGLE_TTS_KEY needed for Arabic phrases")
-            _tts(t, "ar", AR_VOICE, str(f))
+            _tts(t, "ar", arv, str(f))
         else:
             if not re.search(r"[A-Za-z0-9]", t): continue
-            _kokoro(t.strip(), voice, str(f))
+            _kokoro(t.strip(), voice, str(f)) if kok else _tts(t.strip(), lang, voice, str(f))
         # trim edge silence, resample to 24k mono, level to the same loudness
         g = tmp / f"n{i}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-af",
@@ -165,12 +168,15 @@ def _tts(text, lang, voice, out):
         req = urllib.request.Request(
             "https://texttospeech.googleapis.com/v1/text:synthesize?key=" + key,
             data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-        try:
-            data = json.load(urllib.request.urlopen(req, timeout=60))
-            Path(out).write_bytes(base64.b64decode(data["audioContent"]))
-            return
-        except urllib.error.HTTPError as e:
-            print("TTS", name, "failed:", e.code, e.read()[:200])
+        for attempt in range(4):  # 429 quota / 5xx: wait and retry the same voice instead of falling back
+            try:
+                data = json.load(urllib.request.urlopen(req, timeout=60))
+                Path(out).write_bytes(base64.b64decode(data["audioContent"]))
+                return
+            except urllib.error.HTTPError as e:
+                print("TTS", name, "failed:", e.code, e.read()[:200])
+                if e.code not in (429, 500, 503): break
+                import time; time.sleep(30)
     raise SystemExit("TTS failed for all voices")
 
 

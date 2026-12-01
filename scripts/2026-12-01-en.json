@@ -34,7 +34,7 @@
    "bg": 12
   },
   {
-   "say": "In the Qur'an, Ibraaheem speaks of the Day when wealth and children will not benefit anyone, except one who comes to Allah with a sound heart.",
+   "say": "In the Qur'an, Ibrahim speaks of the Day when wealth and children will not benefit anyone, except one who comes to Allah with a sound heart.",
    "scene": "v1",
    "cap": "Ibrahim: “The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allah with a sound heart.”",
    "bg": 13
@@ -66,5 +66,11 @@
    "tr": "“The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allāh with a sound heart.”",
    "ref": "Qur'an 26 : 88–89"
   }
+ },
+ "voice": {
+  "engine": "google",
+  "languageCode": "en-US",
+  "name": "en-US-Chirp3-HD-Orus",
+  "rate": 1.0
  }
 }
