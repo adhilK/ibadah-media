@@ -851,7 +851,7 @@
    "voices": "EN Google Chirp 3 HD en-US Orus (rate 1.0); ML Chirp 3 HD ml-IN Orus (rate 1.05), per Adhil 2026-12-01. EN first draft ran 49s spoken, trimmed to 41s by folding the 'tested' line into the dua line; ML trimmed from 63s to 44s.",
    "motion": "Theme 'ayyub' (engine/themes/ayyub.glsl): hook = three warm lights on a cracked night plain go out one by one on 'health / wealth / children'; dua 21:83 + al-Sa'di = NEW motion 'the call': a thin gold thread rises from one ember into a heavy cloud ceiling and a glow gathers where it touches; 21:84 + Ibn Kathir = NEW motion 'the spring': water wells up at the ember, rings spread and the cracks fill with cool light outwards while the clouds part (38:42 imagery); 38:44/CTA/end = dawn, green earth, the lights return doubled (21:84 'and the like thereof with them'). No people or creatures.",
    "visual_variant": "ML uses 'ayyub_ml' (mirrored, emerald night, lower horizon).",
-   "status": "published directly: IG EN 04:06Z, YT EN+ML 04:08Z; IG ML scheduled ~07:14Z (+3h stagger)",
+   "status": "published directly: IG EN 04:06Z, YT EN+ML 04:08Z, IG ML 07:16Z (+3h stagger)",
    "posting_plan": "IG EN now, IG ML 3+ hours later; YT both now",
    "video_urls": {
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-02/ibadah-daily.mp4",
@@ -887,7 +887,10 @@
    "en_url": "https://www.instagram.com/reel/DgbqFp5gvCy/",
    "posted_utc_en": "2026-12-02T04:06",
    "yt_en_id": "Cdfc7vrPs_U",
-   "yt_ml_id": "gwCPuZFqIco"
+   "yt_ml_id": "gwCPuZFqIco",
+   "ml_media_id": "18093732722250376",
+   "ml_url": "https://www.instagram.com/reel/Dgb_uYUtCAK/",
+   "posted_utc_ml": "2026-12-02T07:16"
   }
  ],
  "learnings": [
