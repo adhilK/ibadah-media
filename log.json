@@ -828,6 +828,66 @@
    ],
    "ig_insights_checked": "2026-12-01 (IG unchanged vs 30th; YT 403 quotaExceeded)",
    "voices": "Adhil, 2026-12-01: Malayalam re-voiced in Google Chirp 3 HD ml-IN Orus (from his voice tests); English moved off Kokoro to Chirp 3 HD en-US Orus with Arabic phrases in the same speaker's ar-XA Orus voice, for a more natural read. Samples of en-US Orus/Charon/Iapetus vs Kokoro sent for comparison."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "prophet_story",
+   "topic": "Ayyub's dua: 'Indeed, adversity has touched me, and You are the most merciful of the merciful' (Qur'an 21:83-84, 38:44)",
+   "rotation_note": "Rotation after hadith (1st) = prophet story. Previous stories: Yunus 19th, Musa 23rd, Ibrahim 28th; Ayyub not used in 60 days.",
+   "source": "Opened today via api.quran.com: Qur'an 21:83-84 and 38:41-44 (Uthmani; Saheeh Intl id 20; Malayalam id 37, chillu normalised). Tafsir Ibn Kathir (abridged, id 169) on 21:83-86: tested in wealth, children and body, 'losing every thing he had'; on 21:84: 'We made him an example lest those who are beset by trials think that We do that to them because We do not care for them'. Tafsir al-Sa'di (id 91) on 21:83-84: 'فتوسل إلى الله بالإخبار عن حال نفسه... وبرحمة ربه الواسعة العامة فاستجاب الله له' and that the cause of his reward was sabr. Left out: the 18-years / wife / golden-locust narrations from the tafsir (not needed; not verified on sunnah.com today).",
+   "hook": {
+    "en": "He lost his health, his wealth and his children. Then he made a dua with no request in it.",
+    "ml": "ആരോഗ്യവും സമ്പത്തും മക്കളും നഷ്ടപ്പെട്ടു. എന്നിട്ടും അദ്ദേഹത്തിന്റെ ദുആയിൽ ഒരു ആവശ്യം പോലുമില്ല."
+   },
+   "hook_style": "curiosity hook with a promised payoff (held constant)",
+   "len_s": {
+    "en": 47.0,
+    "ml": 50.4
+   },
+   "spoken_s": {
+    "en": 41.1,
+    "ml": 44.4
+   },
+   "voices": "EN Google Chirp 3 HD en-US Orus (rate 1.0); ML Chirp 3 HD ml-IN Orus (rate 1.05), per Adhil 2026-12-01. EN first draft ran 49s spoken, trimmed to 41s by folding the 'tested' line into the dua line; ML trimmed from 63s to 44s.",
+   "motion": "Theme 'ayyub' (engine/themes/ayyub.glsl): hook = three warm lights on a cracked night plain go out one by one on 'health / wealth / children'; dua 21:83 + al-Sa'di = NEW motion 'the call': a thin gold thread rises from one ember into a heavy cloud ceiling and a glow gathers where it touches; 21:84 + Ibn Kathir = NEW motion 'the spring': water wells up at the ember, rings spread and the cracks fill with cool light outwards while the clouds part (38:42 imagery); 38:44/CTA/end = dawn, green earth, the lights return doubled (21:84 'and the like thereof with them'). No people or creatures.",
+   "visual_variant": "ML uses 'ayyub_ml' (mirrored, emerald night, lower horizon).",
+   "status": "published directly: IG EN 04:06Z, YT EN+ML 04:08Z; IG ML scheduled ~07:14Z (+3h stagger)",
+   "posting_plan": "IG EN now, IG ML 3+ hours later; YT both now",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-02/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-02/ibadah-malayalam.mp4"
+   },
+   "caption_en": "He lost his health, his wealth and his children. Then he made a dua with no request in it. 🤍\n\n\"Indeed, adversity has touched me, and You are the most merciful of the merciful.\" (Qur'an 21:83)\n\"So We responded to him and removed what afflicted him of adversity.\" (Qur'an 21:84)\n\"Indeed, We found him patient, an excellent servant.\" (Qur'an 38:44)\nTranslation: Saheeh International\n\nAl-Sa'di explains that Ayyub (peace be upon him) turned to Allah simply by telling Him his state, and by His Lord's vast mercy. Ibn Kathir says Allah made him an example, so that no one in a trial thinks it is because Allah does not care for them.\n\nTell Allah what hurts, and call on His mercy. Save this, and send it to someone who's struggling.\n\n#quran #islamicreminder #prophetstories #dua #sabr",
+   "caption_ml": "ആരോഗ്യവും സമ്പത്തും മക്കളും നഷ്ടപ്പെട്ടു. എന്നിട്ടും അയ്യൂബ് നബി(അ)യുടെ ദുആയിൽ ഒരു ആവശ്യം പോലുമില്ല. 🤍\n\n\"എനിക്കിതാ കഷ്ടപ്പാട് ബാധിച്ചിരിക്കുന്നു. നീ കാരുണികരിൽ വെച്ച് ഏറ്റവും കരുണയുള്ളവനാണല്ലോ.\" (ഖുർആൻ 21:83)\n\"അപ്പോൾ അദ്ദേഹത്തിന് നാം ഉത്തരം നൽകുകയും, അദ്ദേഹത്തിന് നേരിട്ട കഷ്ടപ്പാട് നാം അകറ്റിക്കളയുകയും ചെയ്തു.\" (ഖുർആൻ 21:84)\n\"തീർച്ചയായും അദ്ദേഹത്തെ നാം ക്ഷമാശീലനായി കണ്ടു. വളരെ നല്ല ദാസൻ!\" (ഖുർആൻ 38:44)\n\nതന്റെ അവസ്ഥ അല്ലാഹുവിനോട് തുറന്നുപറഞ്ഞും, അവന്റെ വിശാലമായ കാരുണ്യം മുൻനിർത്തിയുമാണ് അയ്യൂബ് നബി(അ) വിളിച്ചതെന്ന് ഇമാം സഅ്ദി വിശദീകരിക്കുന്നു. പരീക്ഷണത്തിലുള്ള ആരും, അല്ലാഹുവിന് തന്നോട് പരിഗണനയില്ലെന്ന് കരുതാതിരിക്കാനാണ് അല്ലാഹു അദ്ദേഹത്തെ മാതൃകയാക്കിയതെന്ന് ഇബ്നു കസീർ പറയുന്നു.\n\nനിങ്ങളുടെ വേദന അല്ലാഹുവിനോട് പറയൂ. സേവ് ചെയ്യൂ, പ്രയാസപ്പെടുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #islamicreminder #dua #sabr",
+   "yt_en_title": "He Lost Everything. His Dua Had No Request in It | Qur'an 21:83 #Shorts",
+   "yt_ml_title": "എല്ലാം നഷ്ടപ്പെട്ട അയ്യൂബ് നബിയുടെ ദുആ | ഖുർആൻ 21:83 | Malayalam #Shorts",
+   "yt_en_description": "He lost his health, his wealth and his children. Then he made a dua with no request in it. 🤍\n\n\"Indeed, adversity has touched me, and You are the most merciful of the merciful.\" (Qur'an 21:83)\n\"So We responded to him and removed what afflicted him of adversity.\" (Qur'an 21:84)\n\"Indeed, We found him patient, an excellent servant.\" (Qur'an 38:44)\nTranslation: Saheeh International\n\nAl-Sa'di explains that Ayyub (peace be upon him) turned to Allah simply by telling Him his state, and by His Lord's vast mercy. Ibn Kathir says Allah made him an example, so that no one in a trial thinks it is because Allah does not care for them.\n\nTell Allah what hurts, and call on His mercy. Save this, and send it to someone who's struggling.\n\n#quran #islamicreminder #prophetstories #dua #sabr\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ആരോഗ്യവും സമ്പത്തും മക്കളും നഷ്ടപ്പെട്ടു. എന്നിട്ടും അയ്യൂബ് നബി(അ)യുടെ ദുആയിൽ ഒരു ആവശ്യം പോലുമില്ല. 🤍\n\n\"എനിക്കിതാ കഷ്ടപ്പാട് ബാധിച്ചിരിക്കുന്നു. നീ കാരുണികരിൽ വെച്ച് ഏറ്റവും കരുണയുള്ളവനാണല്ലോ.\" (ഖുർആൻ 21:83)\n\"അപ്പോൾ അദ്ദേഹത്തിന് നാം ഉത്തരം നൽകുകയും, അദ്ദേഹത്തിന് നേരിട്ട കഷ്ടപ്പാട് നാം അകറ്റിക്കളയുകയും ചെയ്തു.\" (ഖുർആൻ 21:84)\n\"തീർച്ചയായും അദ്ദേഹത്തെ നാം ക്ഷമാശീലനായി കണ്ടു. വളരെ നല്ല ദാസൻ!\" (ഖുർആൻ 38:44)\n\nതന്റെ അവസ്ഥ അല്ലാഹുവിനോട് തുറന്നുപറഞ്ഞും, അവന്റെ വിശാലമായ കാരുണ്യം മുൻനിർത്തിയുമാണ് അയ്യൂബ് നബി(അ) വിളിച്ചതെന്ന് ഇമാം സഅ്ദി വിശദീകരിക്കുന്നു. പരീക്ഷണത്തിലുള്ള ആരും, അല്ലാഹുവിന് തന്നോട് പരിഗണനയില്ലെന്ന് കരുതാതിരിക്കാനാണ് അല്ലാഹു അദ്ദേഹത്തെ മാതൃകയാക്കിയതെന്ന് ഇബ്നു കസീർ പറയുന്നു.\n\nനിങ്ങളുടെ വേദന അല്ലാഹുവിനോട് പറയൂ. സേവ് ചെയ്യൂ, പ്രയാസപ്പെടുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #islamicreminder #dua #sabr\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "Quran",
+    "Prophet Ayyub",
+    "Job",
+    "dua",
+    "sabr",
+    "patience",
+    "Islamic reminder",
+    "Shorts"
+   ],
+   "yt_tags_ml": [
+    "Malayalam Islamic",
+    "Quran Malayalam",
+    "Ayyub Nabi",
+    "dua",
+    "sabr",
+    "Islamic reminder",
+    "Shorts"
+   ],
+   "ig_insights_checked": "2026-12-02T03:50Z",
+   "en_media_id": "17941345158125702",
+   "en_url": "https://www.instagram.com/reel/DgbqFp5gvCy/",
+   "posted_utc_en": "2026-12-02T04:06",
+   "yt_en_id": "Cdfc7vrPs_U",
+   "yt_ml_id": "gwCPuZFqIco"
   }
  ],
  "learnings": [
@@ -918,6 +978,10 @@
   {
    "date": "2026-12-01",
    "note": "14-day IG (refreshed today): no new reel data, because the 29th's and 30th's reels are still awaiting approval and unposted; every IG number matches yesterday (EN 28th 118 views/4.9s; ML 28th still 0 views/0 reach at ~66h, never distributed; best: EN curiosity hooks 24th 6.4s and 26th 6.1s, ML 27th 7.55s at ~41s). With no fresh signal, change nothing: keep the curiosity hook with a promised payoff ('Allah doesn't look at your face, or at your wealth. So what does He look at?') and ~40s EN spoken (40.2s), ML trimmed from 50s to 47.3s spoken, so the backlog (29th, 30th, 1st) gives a clean read once posted. Note for posting: three days of approved reels will need spacing (one per account per day, or at least 3h apart) rather than all at once. YT: Composio YouTube API still 403 quotaExceeded, no fresh Shorts stats."
+  },
+  {
+   "date": "2026-12-02",
+   "note": "14-day IG (refreshed today): identical to yesterday because nothing has posted since the 28th (29th/30th/1st were never approved). Best still: EN curiosity hooks 24th 6.4s and 26th 6.1s; ML 27th 7.55s; ML 28th still 0 views/0 reach. Today is the first post after the approval period, so it is the clean read: hold the curiosity hook ('...Then he made a dua with no request in it'), EN ~41s spoken / ML ~44s, posting order EN first then ML +3h. The one change forced today is the new Orus voice (Adhil, 1 Dec) - watch avg watch time against the Kokoro/Charon reels. YT: Composio YouTube stats API still 403 quotaExceeded."
   }
  ]
 }
