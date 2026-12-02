@@ -1,0 +1,78 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "ayyub",
+ "end_bg": 15,
+ "endcard": "Save this for the hard days",
+ "save": {
+  "ar": "أَنِّى مَسَّنِىَ ٱلضُّرُّ\nوَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+  "tr": "“Indeed, adversity has touched me, and You are the most merciful of the merciful.”",
+  "ref": "Qur'an 21 : 83"
+ },
+ "lines": [
+  {
+   "say": "He lost his health, his wealth and his children. Then he made a dua with no request in it.",
+   "bg": 10
+  },
+  {
+   "say": "Prophet Ayyub called to his Lord: Indeed, adversity has touched me, and You are the most merciful of the merciful.",
+   "scene": "v1",
+   "cap": "Prophet Ayyub called to his Lord: “Indeed, adversity has touched me, and You are the most merciful of the merciful.”",
+   "bg": 12
+  },
+  {
+   "say": "No demands. Al-Saadi explains: he simply told Allah his state, and called on His vast mercy.",
+   "cap": "No demands. Al-Sa'di explains: he told Allah his state, and called on His vast mercy.",
+   "bg": 12
+  },
+  {
+   "say": "So We responded to him, and removed what afflicted him of adversity.",
+   "scene": "v2",
+   "cap": "“So We responded to him and removed what afflicted him of adversity.”",
+   "bg": 13
+  },
+  {
+   "say": "Ibn Kathir says Allah made him an example, so no one in a trial thinks Allah doesn't care for them.",
+   "cap": "Ibn Kathir: Allah made him an example, so no one in a trial thinks Allah doesn't care for them.",
+   "bg": 13
+  },
+  {
+   "say": "Allah says of him: Indeed, We found him patient. An excellent servant.",
+   "scene": "v3",
+   "cap": "“Indeed, We found him patient, an excellent servant.”",
+   "bg": 14
+  },
+  {
+   "say": "Tell Allah what hurts, and call on His mercy. Save this, and send it to someone who's struggling.",
+   "cap": "Tell Allah what hurts, and call on His mercy. Save & send this to someone who's struggling 🤍",
+   "pause": 0.3,
+   "bg": 14
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "أَنِّى مَسَّنِىَ ٱلضُّرُّ\nوَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "tr": "“Indeed, adversity has touched me, and You are the most merciful of the merciful.”",
+   "ref": "Qur'an 21 : 83"
+  },
+  "v2": {
+   "ar": "فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ",
+   "tr": "“So We responded to him and removed what afflicted him of adversity.”",
+   "ref": "Qur'an 21 : 84"
+  },
+  "v3": {
+   "ar": "إِنَّا وَجَدْنَـٰهُ صَابِرًا ۚ نِّعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ",
+   "tr": "“Indeed, We found him patient, an excellent servant. Indeed, he was one repeatedly turning back [to Allāh].”",
+   "ref": "Qur'an 38 : 44"
+  }
+ },
+ "voice": {
+  "engine": "google",
+  "languageCode": "en-US",
+  "name": "en-US-Chirp3-HD-Orus",
+  "rate": 1.0
+ }
+}
