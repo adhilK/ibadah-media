@@ -9,9 +9,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 VOICES = {  # override per script with "voice"
-    "en": {"engine": "kokoro", "name": "am_michael", "rate": 1.0},  # Kokoro voice; "af_heart" = female alt
-    # Kokoro has no Malayalam, so ml stays on Google Chirp 3 HD Charon
-    "ml": {"languageCode": "ml-IN", "name": "ml-IN-Chirp3-HD-Charon"},
+    # Adhil, 2026-12-02: Orus for both languages (Google Chirp 3 HD, free tier). English Arabic phrases are spoken by
+    # the same speaker in ar-XA (see _mixed). Old English voice, if ever needed: {"engine": "kokoro", "name": "am_michael"}
+    "en": {"engine": "google", "languageCode": "en-US", "name": "en-US-Chirp3-HD-Orus", "rate": 1.0},
+    "ml": {"languageCode": "ml-IN", "name": "ml-IN-Chirp3-HD-Orus"},
 }
 FALLBACK = {"en": "en-US-Neural2-D", "ml": "ml-IN-Wavenet-D", "ar": "ar-XA-Wavenet-B"}
 # Arabic dhikr/dua phrases inside English lines are spoken by a native Arabic voice (Adhil, 2026-11-30: Kokoro
