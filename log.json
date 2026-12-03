@@ -933,7 +933,7 @@
    "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0) with the full dua spoken by ar-XA-Chirp3-HD-Orus via {{...}}; ML ml-IN-Chirp3-HD-Orus (rate 1.05), dua as Malayalam-script transliteration. ML hook shortened after preview (7 lines touched the logo).",
    "motion": "Theme 'hamm' (engine/themes/hamm.glsl): hook = one lamp under a low, heavy cloud ceiling with soft rings rising from it again and again (said often); 'worry and grief' = NEW motion 'the refuge': a gold dome of light rises over the lamp with a shimmer running along its arc; eight dark stones in four pairs sit on the ground around it and each one cracks with a flash and breaks into rising gold motes as its word is spoken (word-timed: worry, grief / incapacity, laziness, cowardice, miserliness / debt, overpowered); then the ceiling lifts to first light with motes rising from the dome. No people or creatures.",
    "visual_variant": "ML uses 'hamm_ml' (mirrored, emerald night, lower horizon, emerald card; stone timings matched to the Malayalam narration).",
-   "status": "IG EN published 06:36Z; YT EN+ML published 08:12Z (first try 06:37Z hit the 429 daily upload quota, which resets 08:00Z); IG ML scheduled ~09:40Z",
+   "status": "published: IG EN 06:36Z, YT EN+ML 08:12Z (06:37Z attempt hit the 429 daily upload quota), IG ML 09:41Z (+3h stagger)",
    "posting_plan": "IG EN ~06:35Z (learning: back inside the 06:30-13:50Z window), YT both with it, IG ML +3h",
    "video_urls": {
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-03/ibadah-daily.mp4",
@@ -969,7 +969,10 @@
    "posted_utc_en": "2026-12-03T06:36:38Z",
    "yt_en_id": "dtkB5LK6Eho",
    "yt_ml_id": "ob-dOQBHKfs",
-   "posted_utc_yt": "2026-12-03T08:12Z"
+   "posted_utc_yt": "2026-12-03T08:12Z",
+   "ml_media_id": "17994133343867572",
+   "ml_url": "https://www.instagram.com/reel/Dge1LOyhkbg/",
+   "posted_utc_ml": "2026-12-03T09:41:34Z"
   }
  ],
  "learnings": [
