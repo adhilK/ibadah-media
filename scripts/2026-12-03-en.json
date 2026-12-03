@@ -1,0 +1,71 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "hamm",
+ "end_bg": 15,
+ "endcard": "Save this for the heavy days",
+ "save": {
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ\nوَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ\nوَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+  "tr": "“O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.”",
+  "ref": "Sahih al-Bukhari 6369"
+ },
+ "lines": [
+  {
+   "say": "There's one dua the Prophet said so often, that the man who served him heard it again and again.",
+   "bg": 10
+  },
+  {
+   "say": "Anas reported: the Prophet, peace be upon him, used to say: O Allah, I seek refuge with You from worry and grief,",
+   "scene": "h1",
+   "cap": "The Prophet ﷺ used to say: “O Allah! I seek refuge with You from worry and grief,”",
+   "bg": 11
+  },
+  {
+   "say": "from incapacity and laziness, from cowardice and miserliness,",
+   "scene": "h2",
+   "cap": "“from incapacity and laziness, from cowardice and miserliness,”",
+   "bg": 12
+  },
+  {
+   "say": "from being heavily in debt, and from being overpowered by other men.",
+   "scene": "h3",
+   "cap": "“from being heavily in debt and from being overpowered by (other) men.”",
+   "bg": 13
+  },
+  {
+   "say": "Eight things, in four pairs. And he sought Allah's refuge from every one of them.",
+   "bg": 14
+  },
+  {
+   "say": "Learn his words: {{اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ}}",
+   "cap": "Learn his words: Allahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-jubni wal-bukhl, wa dala'id-dayni wa ghalabatir-rijal",
+   "bg": 14
+  },
+  {
+   "say": "Save this, and send it to someone carrying a heavy heart.",
+   "cap": "Save & send this to someone carrying a heavy heart 🤍",
+   "pause": 0.3,
+   "bg": 14
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ\nمِنَ الْهَمِّ وَالْحَزَنِ",
+   "tr": "“O Allah! I seek refuge with You from worry and grief,”",
+   "ref": "Sahih al-Bukhari 6369"
+  },
+  "h2": {
+   "ar": "وَالْعَجْزِ وَالْكَسَلِ\nوَالْجُبْنِ وَالْبُخْلِ",
+   "tr": "“from incapacity and laziness, from cowardice and miserliness,”",
+   "ref": "Sahih al-Bukhari 6369"
+  },
+  "h3": {
+   "ar": "وَضَلَعِ الدَّيْنِ\nوَغَلَبَةِ الرِّجَالِ",
+   "tr": "“from being heavily in debt and from being overpowered by (other) men.”",
+   "ref": "Sahih al-Bukhari 6369"
+  }
+ }
+}
