@@ -12,7 +12,7 @@
    "ml_url": "https://www.instagram.com/reel/Df1y6G2EY_o/",
    "posted_utc": "2026-11-17T11:13",
    "metrics": {
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 115,
@@ -61,7 +61,7 @@
    "yt_en_id": "P7WnXWWnjKs",
    "yt_ml_id": "kzI18OlsZaA",
    "metrics": {
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 122,
      "reach": 103,
@@ -112,7 +112,7 @@
    "yt_en_id": "MEgFAt5TKwQ",
    "yt_ml_id": "55dpYloBSCk",
    "metrics": {
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 1,
      "reach": 2,
@@ -162,7 +162,7 @@
    "yt_en_id": "fI0AS8AGnro",
    "yt_ml_id": "K-YOtIHRSKg",
    "metrics": {
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 2,
      "reach": 2,
@@ -213,7 +213,7 @@
    "yt_ml_id": "gy0BsHgMGPI",
    "yt_en_title": "Think Your Sins Are Too Many for Allah to Forgive? | Qur'an 39:53 #Shorts",
    "metrics": {
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 109,
@@ -285,7 +285,7 @@
      "total_interactions": 4,
      "avg_watch_ms": 3308
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "yt_en": {
      "views": 367,
      "likes": 26
@@ -342,7 +342,7 @@
      "total_interactions": 7,
      "avg_watch_ms": 3330
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "yt_en": {
      "views": 70,
      "likes": 4
@@ -407,7 +407,7 @@
      "views": 190,
      "likes": 6
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -454,7 +454,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 6849
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -530,7 +530,7 @@
      "total_interactions": 6,
      "avg_watch_ms": 4767
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -579,7 +579,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 7550
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -658,7 +658,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-11-30 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -890,7 +890,80 @@
    "yt_ml_id": "gwCPuZFqIco",
    "ml_media_id": "18093732722250376",
    "ml_url": "https://www.instagram.com/reel/Dgb_uYUtCAK/",
-   "posted_utc_ml": "2026-12-02T07:16"
+   "posted_utc_ml": "2026-12-02T07:16",
+   "metrics": {
+    "en": {
+     "views": 32,
+     "reach": 25,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 2662
+    },
+    "ml": {
+     "views": 122,
+     "reach": 114,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 2,
+     "avg_watch_ms": 5808
+    },
+    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "type": "dua_adhkar",
+   "topic": "The dua the Prophet said often: refuge from worry and grief, incapacity and laziness, cowardice and miserliness, heavy debt and being overpowered by men (Sahih al-Bukhari 6369, 6363)",
+   "rotation_note": "Rotation: dua_adhkar after the 2nd's prophet_story. Not used in the last 60 days (earlier dua reels: 2 words light on the tongue, Rabbana atina, Musa's 20:25-28).",
+   "source": "Sahih al-Bukhari 6369 (sunnah.com/bukhari/80, opened today: Book 80 'Invocations', chapter 'To seek refuge with Allah from cowardice and laziness', in-book Book 80 Hadith 66, USC-MSA Vol. 8 Book 75 Hadith 380; Anas bin Malik: 'The Prophet (ﷺ) used to say, \"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\"'; Arabic اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ). Sahih al-Bukhari 6363 (same page, Book 80 Hadith 60): Anas, brought by Abu Talha to serve the Prophet, 'I used to hear him saying...' with Arabic فَكُنْتُ أَسْمَعُهُ يُكْثِرُ أَنْ يَقُولَ (he said it often) - basis of the hook. Grading: sunnah.com shows none (Sahih al-Bukhari); dorar.net blocked today (Cloudflare 403 from WebFetch, the shell and the Composio workbench), so the grading rests on its place in Sahih al-Bukhari, as on 2026-11-20. No tafsir or scholar's explanation used; the reflection lines stay with the hadith text (eight things, four pairs). Malayalam text is a meaning translation (no official Malayalam hadith translation).",
+   "hook": {
+    "en": "There's one dua the Prophet said so often, that the man who served him heard it again and again.",
+    "ml": "നബി ധാരാളമായി ചൊല്ലിയിരുന്ന ഒരു ദുആ. സേവകനായ അനസ് അത് വീണ്ടും വീണ്ടും കേട്ടു."
+   },
+   "hook_style": "curiosity (kept; cf. 24th 'which dua did he make the most')",
+   "len_s": {
+    "en": 48.5,
+    "ml": 46.8
+   },
+   "spoken_s": {
+    "en": 42.9,
+    "ml": 41.4
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0) with the full dua spoken by ar-XA-Chirp3-HD-Orus via {{...}}; ML ml-IN-Chirp3-HD-Orus (rate 1.05), dua as Malayalam-script transliteration. ML hook shortened after preview (7 lines touched the logo).",
+   "motion": "Theme 'hamm' (engine/themes/hamm.glsl): hook = one lamp under a low, heavy cloud ceiling with soft rings rising from it again and again (said often); 'worry and grief' = NEW motion 'the refuge': a gold dome of light rises over the lamp with a shimmer running along its arc; eight dark stones in four pairs sit on the ground around it and each one cracks with a flash and breaks into rising gold motes as its word is spoken (word-timed: worry, grief / incapacity, laziness, cowardice, miserliness / debt, overpowered); then the ceiling lifts to first light with motes rising from the dome. No people or creatures.",
+   "visual_variant": "ML uses 'hamm_ml' (mirrored, emerald night, lower horizon, emerald card; stone timings matched to the Malayalam narration).",
+   "status": "rendered and pushed; publishing scheduled: IG EN + YT EN/ML ~06:35Z, IG ML ~09:40Z",
+   "posting_plan": "IG EN ~06:35Z (learning: back inside the 06:30-13:50Z window), YT both with it, IG ML +3h",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-03/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-03/ibadah-malayalam.mp4"
+   },
+   "caption_en": "There's one dua the Prophet ﷺ said so often that the man who served him heard it again and again. 🤍\n\nAnas bin Malik reported that the Prophet ﷺ used to say:\n\"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" (Sahih al-Bukhari 6369; see also 6363)\n\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ\nAllahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-jubni wal-bukhl, wa dala'id-dayni wa ghalabatir-rijal\n\nEight things, in four pairs, and he sought Allah's refuge from every one of them. When your heart is heavy, you don't need perfect words. These are his.\n\nSave this, and send it to someone carrying a heavy heart.\n\n#islamicreminder #hadith #sunnah #dua #anxiety",
+   "caption_ml": "നബി ﷺ ധാരാളമായി ചൊല്ലിയിരുന്ന ഒരു ദുആ. അവിടുത്തെ സേവകനായിരുന്ന അനസ്(റ) അത് വീണ്ടും വീണ്ടും കേട്ടു. 🤍\n\nഅനസ് ബിൻ മാലിക്(റ) പറയുന്നു: നബി ﷺ ഇങ്ങനെ പറയാറുണ്ടായിരുന്നു:\n\"അല്ലാഹുവേ, ആശങ്കയിൽ നിന്നും ദുഃഖത്തിൽ നിന്നും, കഴിവുകേടിൽ നിന്നും മടിയിൽ നിന്നും, ഭീരുത്വത്തിൽ നിന്നും പിശുക്കിൽ നിന്നും, കടത്തിന്റെ ഭാരത്തിൽ നിന്നും ആളുകൾ എന്നെ കീഴടക്കുന്നതിൽ നിന്നും ഞാൻ നിന്നോട് രക്ഷ തേടുന്നു.\" (സ്വഹീഹുൽ ബുഖാരി 6369; 6363 കൂടി കാണുക)\n\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ\nഅല്ലാഹുമ്മ ഇന്നീ അഊദു ബിക മിനൽ ഹമ്മി വൽ ഹസൻ, വൽ അജ്സി വൽ കസൽ, വൽ ജുബ്നി വൽ ബുഖ്ൽ, വ ളലഇദ്ദൈനി വ ഗലബതിർരിജാൽ\n\nനാല് ജോഡികളായി എട്ട് കാര്യങ്ങൾ. ഓരോന്നിൽ നിന്നും നബി ﷺ അല്ലാഹുവിനോട് രക്ഷ തേടി. മനസ്സ് ഭാരപ്പെടുമ്പോൾ മികച്ച വാക്കുകൾ തേടി അലയേണ്ട. അവിടുത്തെ ഈ വാക്കുകൾ മതി.\n\nസേവ് ചെയ്യൂ, മനസ്സിൽ ഭാരം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #dua #islamicreminder",
+   "yt_en_title": "The Dua the Prophet ﷺ Said So Often: Worry, Grief, Debt | Sahih al-Bukhari 6369 #Shorts",
+   "yt_ml_title": "ആശങ്കയിൽ നിന്നും ദുഃഖത്തിൽ നിന്നും രക്ഷ തേടുന്ന ദുആ | ബുഖാരി 6369 | Malayalam #Shorts",
+   "yt_en_description": "There's one dua the Prophet ﷺ said so often that the man who served him heard it again and again. 🤍\n\nAnas bin Malik reported that the Prophet ﷺ used to say:\n\"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" (Sahih al-Bukhari 6369; see also 6363)\n\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ\nAllahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-jubni wal-bukhl, wa dala'id-dayni wa ghalabatir-rijal\n\nEight things, in four pairs, and he sought Allah's refuge from every one of them. When your heart is heavy, you don't need perfect words. These are his.\n\nSave this, and send it to someone carrying a heavy heart.\n\n#islamicreminder #hadith #sunnah #dua #anxiety\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ ധാരാളമായി ചൊല്ലിയിരുന്ന ഒരു ദുആ. അവിടുത്തെ സേവകനായിരുന്ന അനസ്(റ) അത് വീണ്ടും വീണ്ടും കേട്ടു. 🤍\n\nഅനസ് ബിൻ മാലിക്(റ) പറയുന്നു: നബി ﷺ ഇങ്ങനെ പറയാറുണ്ടായിരുന്നു:\n\"അല്ലാഹുവേ, ആശങ്കയിൽ നിന്നും ദുഃഖത്തിൽ നിന്നും, കഴിവുകേടിൽ നിന്നും മടിയിൽ നിന്നും, ഭീരുത്വത്തിൽ നിന്നും പിശുക്കിൽ നിന്നും, കടത്തിന്റെ ഭാരത്തിൽ നിന്നും ആളുകൾ എന്നെ കീഴടക്കുന്നതിൽ നിന്നും ഞാൻ നിന്നോട് രക്ഷ തേടുന്നു.\" (സ്വഹീഹുൽ ബുഖാരി 6369; 6363 കൂടി കാണുക)\n\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ\nഅല്ലാഹുമ്മ ഇന്നീ അഊദു ബിക മിനൽ ഹമ്മി വൽ ഹസൻ, വൽ അജ്സി വൽ കസൽ, വൽ ജുബ്നി വൽ ബുഖ്ൽ, വ ളലഇദ്ദൈനി വ ഗലബതിർരിജാൽ\n\nനാല് ജോഡികളായി എട്ട് കാര്യങ്ങൾ. ഓരോന്നിൽ നിന്നും നബി ﷺ അല്ലാഹുവിനോട് രക്ഷ തേടി. മനസ്സ് ഭാരപ്പെടുമ്പോൾ മികച്ച വാക്കുകൾ തേടി അലയേണ്ട. അവിടുത്തെ ഈ വാക്കുകൾ മതി.\n\nസേവ് ചെയ്യൂ, മനസ്സിൽ ഭാരം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #dua #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "dua for anxiety",
+    "dua for worry",
+    "hadith",
+    "Sahih Bukhari",
+    "sunnah",
+    "Islamic reminder",
+    "Shorts"
+   ],
+   "yt_tags_ml": [
+    "Malayalam Islamic",
+    "Malayalam dua",
+    "hadith Malayalam",
+    "Sahih Bukhari",
+    "dua",
+    "Islamic reminder",
+    "Shorts"
+   ],
+   "ig_insights_checked": "2026-12-03 03:50Z"
   }
  ],
  "learnings": [
@@ -985,6 +1058,10 @@
   {
    "date": "2026-12-02",
    "note": "14-day IG (refreshed today): identical to yesterday because nothing has posted since the 28th (29th/30th/1st were never approved). Best still: EN curiosity hooks 24th 6.4s and 26th 6.1s; ML 27th 7.55s; ML 28th still 0 views/0 reach. Today is the first post after the approval period, so it is the clean read: hold the curiosity hook ('...Then he made a dua with no request in it'), EN ~41s spoken / ML ~44s, posting order EN first then ML +3h. The one change forced today is the new Orus voice (Adhil, 1 Dec) - watch avg watch time against the Kokoro/Charon reels. YT: Composio YouTube stats API still 403 quotaExceeded."
+  },
+  {
+   "date": "2026-12-03",
+   "note": "14-day IG (refreshed today): the 2nd (Ayyub, first Orus-voiced reels) split by language. ML posted 07:16Z did as usual (122 views, 5.8s avg watch at ~20h). EN posted 04:06Z is the weakest distributed EN reel so far (32 views, 25 reach, 2.7s at ~24h) vs the EN norm of 108-129 views and 4.5-6.4s when posted 06:30-13:50Z. Two things changed for EN at once (Orus voice and the earliest-ever post time); ML also switched to Orus and held, so the post time is the likelier cause. Apply today (one variable: EN post time): keep Orus and the curiosity hook, post IG EN at ~06:35Z (back inside the window that worked), IG ML +3h (~09:40Z), YT with EN. Length held: EN 42.9s / ML 41.4s spoken. YT: Composio YouTube API still 403 quotaExceeded, no fresh Shorts stats."
   }
  ]
 }
