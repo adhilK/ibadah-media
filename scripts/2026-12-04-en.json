@@ -1,0 +1,67 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "wus",
+ "end_bg": 15,
+ "endcard": "Save this for the days that feel too heavy",
+ "save": {
+  "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+  "tr": "“Allāh does not charge a soul except [with that within] its capacity.”",
+  "ref": "Qur'an 2 : 286"
+ },
+ "lines": [
+  {
+   "say": "Feeling like it's more than you can carry? There's a verse for that, and it gives you the words to say.",
+   "bg": 10
+  },
+  {
+   "say": "Allah does not charge a soul except with that within its capacity.",
+   "scene": "v1",
+   "cap": "“Allāh does not charge a soul except [with that within] its capacity.”",
+   "bg": 11
+  },
+  {
+   "say": "Ibn Kathir explains: Allah does not ask a soul what is beyond its ability. This shows His kindness, compassion and generosity.",
+   "bg": 12
+  },
+  {
+   "say": "Then, in the same verse, He teaches the believers what to ask:",
+   "bg": 12
+  },
+  {
+   "say": "Our Lord, and burden us not with that which we have no ability to bear. And pardon us, and forgive us, and have mercy upon us.",
+   "scene": "v2",
+   "cap": "“Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us.”",
+   "bg": 13
+  },
+  {
+   "say": "Ibn Kathir says Allah taught these words while promising to answer them.",
+   "bg": 14
+  },
+  {
+   "say": "So when it feels too heavy, say them.",
+   "bg": 14
+  },
+  {
+   "say": "Save this for the heavy days, and send it to someone who's carrying too much.",
+   "cap": "Save & send this to someone carrying too much 🤍",
+   "pause": 0.3,
+   "bg": 14
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+   "tr": "“Allāh does not charge a soul except [with that within] its capacity.”",
+   "ref": "Qur'an 2 : 286"
+  },
+  "v2": {
+   "ar": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ\nوَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ",
+   "tr": "“Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us.”",
+   "ref": "Qur'an 2 : 286"
+  }
+ }
+}
