@@ -1018,7 +1018,7 @@
    "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic phrases spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an (translations only).",
    "motion": "Theme 'wus' (engine/themes/wus.glsl): hook = a low heavy sky with dark streaks falling toward one small empty bowl on a night plain; verse 1 = NEW motion 'measured fill': a thin stream of light pours into the bowl and the level rises and stops exactly at the brim on 'capacity', then a shimmer runs round the rim; Ibn Kathir = warmth spreads out from the full bowl over the ground; the dua = the ceiling parts above the bowl, rays come down, and NEW motion 'three asks': one ring of light leaves the bowl on each of pardon / forgive / have mercy (word-timed); promise + CTA + end = first light, motes rising. Stream dimmed inside the caption band for legibility.",
    "visual_variant": "ML uses 'wus_ml' (mirrored, emerald night, lower horizon, emerald card; fill and rings retimed to the Malayalam narration).",
-   "status": "rendered and pushed; publishing scheduled: IG EN + YT EN/ML ~06:35Z, IG ML ~09:40Z",
+   "status": "IG EN posted 06:36Z; YT EN posted ~06:38Z (mkKvU9YzCdA); YT ML upload call timed out at 180s with unknown outcome and the YT read quota is exhausted, so it can't be checked yet (not re-uploaded, to avoid a duplicate); verify at ~09:40Z after the quota reset; IG ML scheduled ~09:40Z",
    "posting_plan": "IG EN ~06:35Z (learning: keep the time that worked), YT both with it, IG ML +3h",
    "video_urls": {
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-04/ibadah-daily.mp4",
@@ -1046,7 +1046,12 @@
     "dua",
     "Islamic reminder",
     "Shorts"
-   ]
+   ],
+   "en_media_id": "18040392416683559",
+   "en_url": "https://www.instagram.com/reel/DghEwaCsBtH/",
+   "posted_utc_en": "2026-12-04T06:36",
+   "yt_en_id": "mkKvU9YzCdA",
+   "posted_utc_yt": "2026-12-04T06:38 (EN)"
   }
  ],
  "learnings": [
