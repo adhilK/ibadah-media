@@ -12,7 +12,7 @@
    "ml_url": "https://www.instagram.com/reel/Df1y6G2EY_o/",
    "posted_utc": "2026-11-17T11:13",
    "metrics": {
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 115,
@@ -61,7 +61,7 @@
    "yt_en_id": "P7WnXWWnjKs",
    "yt_ml_id": "kzI18OlsZaA",
    "metrics": {
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 122,
      "reach": 103,
@@ -112,7 +112,7 @@
    "yt_en_id": "MEgFAt5TKwQ",
    "yt_ml_id": "55dpYloBSCk",
    "metrics": {
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 1,
      "reach": 2,
@@ -162,7 +162,7 @@
    "yt_en_id": "fI0AS8AGnro",
    "yt_ml_id": "K-YOtIHRSKg",
    "metrics": {
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 2,
      "reach": 2,
@@ -213,7 +213,7 @@
    "yt_ml_id": "gy0BsHgMGPI",
    "yt_en_title": "Think Your Sins Are Too Many for Allah to Forgive? | Qur'an 39:53 #Shorts",
    "metrics": {
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 109,
@@ -285,7 +285,7 @@
      "total_interactions": 4,
      "avg_watch_ms": 3308
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "yt_en": {
      "views": 367,
      "likes": 26
@@ -342,7 +342,7 @@
      "total_interactions": 7,
      "avg_watch_ms": 3330
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "yt_en": {
      "views": 70,
      "likes": 4
@@ -407,7 +407,7 @@
      "views": 190,
      "likes": 6
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -454,7 +454,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 6849
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -530,7 +530,7 @@
      "total_interactions": 6,
      "avg_watch_ms": 4767
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -579,7 +579,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 7550
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -658,7 +658,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -715,7 +715,8 @@
     "Islamic reminder",
     "Malayalam shorts"
    ],
-   "feedback": "Adhil (before approval, 2026-11-29): (1) 'breast' reads wrong -> EN voice, captions and 20:25-28 cards now use Tafsir Ibn Kathir's rendering 'O my Lord! Open for me my chest, and ease my task for me. And loosen the knot from my tongue, that they understand my speech.' (20:36 stays Saheeh). (2) 'Allah' sounded worse with ɐlˈlɑːh -> he picked option 4 'ˈɑllɑː' (AL-laa) from four Kokoro samples; KOKORO_PRON allah/allah's/allahu updated, cache tag pron4, PLAYBOOK noted. (3) Malayalam verse translation and Ibn Kathir line wrong -> spoken/caption verse lines now match the id 37 card text word for word (they had been shortened), stray ';' in 20:36 ('ഹേ; മൂസാ') dropped, the Ibn Kathir line now says it is Musa's meaning as Ibn Kathir explains it (it read as Ibn Kathir's own words), hook grammar fixed (ഒരു സൈന്യമല്ല). ML grew to 49.7s spoken."
+   "feedback": "Adhil (before approval, 2026-11-29): (1) 'breast' reads wrong -> EN voice, captions and 20:25-28 cards now use Tafsir Ibn Kathir's rendering 'O my Lord! Open for me my chest, and ease my task for me. And loosen the knot from my tongue, that they understand my speech.' (20:36 stays Saheeh). (2) 'Allah' sounded worse with ɐlˈlɑːh -> he picked option 4 'ˈɑllɑː' (AL-laa) from four Kokoro samples; KOKORO_PRON allah/allah's/allahu updated, cache tag pron4, PLAYBOOK noted. (3) Malayalam verse translation and Ibn Kathir line wrong -> spoken/caption verse lines now match the id 37 card text word for word (they had been shortened), stray ';' in 20:36 ('ഹേ; മൂസാ') dropped, the Ibn Kathir line now says it is Musa's meaning as Ibn Kathir explains it (it read as Ibn Kathir's own words), hook grammar fixed (ഒരു സൈന്യമല്ല). ML grew to 49.7s spoken.",
+   "metrics": {}
   },
   {
    "date": "2026-11-30",
@@ -771,7 +772,8 @@
     "Islamic reminder",
     "Alhamdulillah",
     "Malayalam shorts"
-   ]
+   ],
+   "metrics": {}
   },
   {
    "date": "2026-12-01",
@@ -827,7 +829,8 @@
     "shorts"
    ],
    "ig_insights_checked": "2026-12-01 (IG unchanged vs 30th; YT 403 quotaExceeded)",
-   "voices": "Adhil, 2026-12-01: Malayalam re-voiced in Google Chirp 3 HD ml-IN Orus (from his voice tests); English moved off Kokoro to Chirp 3 HD en-US Orus with Arabic phrases in the same speaker's ar-XA Orus voice, for a more natural read. Samples of en-US Orus/Charon/Iapetus vs Kokoro sent for comparison."
+   "voices": "Adhil, 2026-12-01: Malayalam re-voiced in Google Chirp 3 HD ml-IN Orus (from his voice tests); English moved off Kokoro to Chirp 3 HD en-US Orus with Arabic phrases in the same speaker's ar-XA Orus voice, for a more natural read. Samples of en-US Orus/Charon/Iapetus vs Kokoro sent for comparison.",
+   "metrics": {}
   },
   {
    "date": "2026-12-02",
@@ -908,7 +911,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 5808
     },
-    "checked": "2026-12-03 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
    }
   },
   {
@@ -963,7 +966,7 @@
     "Islamic reminder",
     "Shorts"
    ],
-   "ig_insights_checked": "2026-12-03 03:50Z",
+   "ig_insights_checked": "2026-12-04T03:50Z",
    "en_media_id": "18108315008018620",
    "en_url": "https://www.instagram.com/reel/DgegAZYKoYt/",
    "posted_utc_en": "2026-12-03T06:36:38Z",
@@ -972,7 +975,78 @@
    "posted_utc_yt": "2026-12-03T08:12Z",
    "ml_media_id": "17994133343867572",
    "ml_url": "https://www.instagram.com/reel/Dge1LOyhkbg/",
-   "posted_utc_ml": "2026-12-03T09:41:34Z"
+   "posted_utc_ml": "2026-12-03T09:41:34Z",
+   "metrics": {
+    "en": {
+     "views": 118,
+     "reach": 105,
+     "saved": 2,
+     "shares": 0,
+     "total_interactions": 9,
+     "avg_watch_ms": 10551
+    },
+    "ml": {
+     "views": 144,
+     "reach": 126,
+     "saved": 0,
+     "shares": 1,
+     "total_interactions": 11,
+     "avg_watch_ms": 8242
+    },
+    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "type": "ayah",
+   "topic": "Allah does not charge a soul except with that within its capacity, and the dua at the end of the same verse: 'Our Lord, and burden us not with that which we have no ability to bear...' (Qur'an 2:286)",
+   "rotation_note": "Rotation: ayah after the 3rd's dua_adhkar. 2:286 not used in the last 60 days (earlier ayahs: 94:5-6, 39:53-54, 13:28, 2:186, 2:152, 26:88-89). sunnah.com could not be opened today (WebFetch permission prompt timed out; 403 from the shell; the paid Composio scrape was refused by the permission classifier), so the hadith Ibn Kathir cites under this verse (Muslim: Allah answered 'I have done so') was left out; the reel uses only the Qur'an and Ibn Kathir.",
+   "source": "Qur'an 2:286 via api.quran.com v4, opened today (Uthmani; Saheeh International id 20; Malayalam id 37, Cheriyamundam & Parappoor, chillu normalised; card 1 = first clause, card 2 = 'Our Lord, and burden us not ... have mercy upon us'). Tafsir Ibn Kathir (Abridged, api.quran.com tafsir 169, 2:285-286) opened today: 'Allah does not ask a soul what is beyond its ability. This only demonstrates Allah's kindness, compassion and generosity towards His creation'; 'mentioning what the believers said while directing His servants to supplicate to Him, all the while promising them that He will answer their supplication'; on 'burden us not': 'of obligations, hardships and afflictions'.",
+   "hook": {
+    "en": "Feeling like it's more than you can carry? There's a verse for that, and it gives you the words to say.",
+    "ml": "താങ്ങാനാവാത്ത ഭാരം തോന്നുന്നുണ്ടോ? അതിനൊരു ആയത്തുണ്ട്. പറയേണ്ട വാക്കുകളും അതിലുണ്ട്."
+   },
+   "hook_style": "feeling + curiosity with a promised payoff (kept)",
+   "len_s": {
+    "en": 48.2,
+    "ml": 49.3
+   },
+   "spoken_s": {
+    "en": 42.3,
+    "ml": 43.3
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic phrases spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an (translations only).",
+   "motion": "Theme 'wus' (engine/themes/wus.glsl): hook = a low heavy sky with dark streaks falling toward one small empty bowl on a night plain; verse 1 = NEW motion 'measured fill': a thin stream of light pours into the bowl and the level rises and stops exactly at the brim on 'capacity', then a shimmer runs round the rim; Ibn Kathir = warmth spreads out from the full bowl over the ground; the dua = the ceiling parts above the bowl, rays come down, and NEW motion 'three asks': one ring of light leaves the bowl on each of pardon / forgive / have mercy (word-timed); promise + CTA + end = first light, motes rising. Stream dimmed inside the caption band for legibility.",
+   "visual_variant": "ML uses 'wus_ml' (mirrored, emerald night, lower horizon, emerald card; fill and rings retimed to the Malayalam narration).",
+   "status": "rendered and pushed; publishing scheduled: IG EN + YT EN/ML ~06:35Z, IG ML ~09:40Z",
+   "posting_plan": "IG EN ~06:35Z (learning: keep the time that worked), YT both with it, IG ML +3h",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-04/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-04/ibadah-malayalam.mp4"
+   },
+   "caption_en": "Feeling like it's more than you can carry? There's a verse for that, and it gives you the words to say. 🤍\n\n\"Allāh does not charge a soul except [with that within] its capacity.\" (Qur'an 2:286, Saheeh International)\n\nIbn Kathir explains: Allah does not ask a soul what is beyond its ability, and this shows His kindness, compassion and generosity towards His creation.\n\nIn the same verse, Allah teaches the believers to ask:\n\"Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us.\" (Qur'an 2:286)\n\nرَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ\n\nIbn Kathir notes that Allah taught these words while promising to answer them. So when it feels too heavy, say them.\n\nSave this for the heavy days, and send it to someone who's carrying too much.\n\n#islamicreminder #quran #dua #tafsir #islam",
+   "caption_ml": "താങ്ങാനാവാത്ത ഭാരം തോന്നുന്നുണ്ടോ? അതിനൊരു ആയത്തുണ്ട്. പറയേണ്ട വാക്കുകളും അതിലുണ്ട്. 🤍\n\n\"അല്ലാഹു ഒരാളോടും അയാളുടെ കഴിവിൽ പെട്ടതല്ലാതെ ചെയ്യാൻ നിർബന്ധിക്കുകയില്ല.\" (ഖുർആൻ 2:286)\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: കഴിവിന് അപ്പുറമുള്ളത് അല്ലാഹു ആരോടും ആവശ്യപ്പെടുന്നില്ല. അത് സൃഷ്ടികളോടുള്ള അവന്റെ ദയയും കാരുണ്യവും ഔദാര്യവുമാണ്.\n\nഅതേ ആയത്തിൽ തന്നെ, എന്ത് ചോദിക്കണമെന്ന് അല്ലാഹു പഠിപ്പിക്കുന്നു:\n\"ഞങ്ങളുടെ നാഥാ, ഞങ്ങൾക്ക് കഴിവില്ലാത്തത് ഞങ്ങളെ നീ വഹിപ്പിക്കരുതേ. ഞങ്ങൾക്ക് നീ മാപ്പുനൽകുകയും ഞങ്ങളോട് പൊറുക്കുകയും, കരുണ കാണിക്കുകയും ചെയ്യേണമേ.\" (ഖുർആൻ 2:286)\n\nرَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ\n\nഉത്തരം നൽകുമെന്ന വാഗ്ദാനത്തോടെയാണ് അല്ലാഹു ഈ വാക്കുകൾ പഠിപ്പിച്ചതെന്ന് ഇബ്നു കസീർ പറയുന്നു. ഭാരം കൂടുമ്പോൾ, ഈ ദുആ ചൊല്ലൂ.\n\nസേവ് ചെയ്യൂ, ഭാരം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder",
+   "yt_en_title": "Allah Does Not Burden a Soul Beyond Its Capacity | Qur'an 2:286 #Shorts",
+   "yt_ml_title": "കഴിവിനപ്പുറമുള്ളത് അല്ലാഹു ആരോടും ആവശ്യപ്പെടില്ല | ഖുർആൻ 2:286 | Malayalam #Shorts",
+   "yt_en_description": "Feeling like it's more than you can carry? There's a verse for that, and it gives you the words to say. 🤍\n\n\"Allāh does not charge a soul except [with that within] its capacity.\" (Qur'an 2:286, Saheeh International)\n\nIbn Kathir explains: Allah does not ask a soul what is beyond its ability, and this shows His kindness, compassion and generosity towards His creation.\n\nIn the same verse, Allah teaches the believers to ask:\n\"Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us.\" (Qur'an 2:286)\n\nرَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ\n\nIbn Kathir notes that Allah taught these words while promising to answer them. So when it feels too heavy, say them.\n\nSave this for the heavy days, and send it to someone who's carrying too much.\n\n#islamicreminder #quran #dua #tafsir #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "താങ്ങാനാവാത്ത ഭാരം തോന്നുന്നുണ്ടോ? അതിനൊരു ആയത്തുണ്ട്. പറയേണ്ട വാക്കുകളും അതിലുണ്ട്. 🤍\n\n\"അല്ലാഹു ഒരാളോടും അയാളുടെ കഴിവിൽ പെട്ടതല്ലാതെ ചെയ്യാൻ നിർബന്ധിക്കുകയില്ല.\" (ഖുർആൻ 2:286)\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: കഴിവിന് അപ്പുറമുള്ളത് അല്ലാഹു ആരോടും ആവശ്യപ്പെടുന്നില്ല. അത് സൃഷ്ടികളോടുള്ള അവന്റെ ദയയും കാരുണ്യവും ഔദാര്യവുമാണ്.\n\nഅതേ ആയത്തിൽ തന്നെ, എന്ത് ചോദിക്കണമെന്ന് അല്ലാഹു പഠിപ്പിക്കുന്നു:\n\"ഞങ്ങളുടെ നാഥാ, ഞങ്ങൾക്ക് കഴിവില്ലാത്തത് ഞങ്ങളെ നീ വഹിപ്പിക്കരുതേ. ഞങ്ങൾക്ക് നീ മാപ്പുനൽകുകയും ഞങ്ങളോട് പൊറുക്കുകയും, കരുണ കാണിക്കുകയും ചെയ്യേണമേ.\" (ഖുർആൻ 2:286)\n\nرَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ\n\nഉത്തരം നൽകുമെന്ന വാഗ്ദാനത്തോടെയാണ് അല്ലാഹു ഈ വാക്കുകൾ പഠിപ്പിച്ചതെന്ന് ഇബ്നു കസീർ പറയുന്നു. ഭാരം കൂടുമ്പോൾ, ഈ ദുആ ചൊല്ലൂ.\n\nസേവ് ചെയ്യൂ, ഭാരം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "Quran",
+    "Quran 2:286",
+    "Surah Al-Baqarah",
+    "dua",
+    "Ibn Kathir",
+    "Islamic reminder",
+    "Shorts"
+   ],
+   "yt_tags_ml": [
+    "Malayalam Islamic",
+    "Quran Malayalam",
+    "Surah Al-Baqarah",
+    "dua",
+    "Islamic reminder",
+    "Shorts"
+   ]
   }
  ],
  "learnings": [
@@ -1071,6 +1145,10 @@
   {
    "date": "2026-12-03",
    "note": "14-day IG (refreshed today): the 2nd (Ayyub, first Orus-voiced reels) split by language. ML posted 07:16Z did as usual (122 views, 5.8s avg watch at ~20h). EN posted 04:06Z is the weakest distributed EN reel so far (32 views, 25 reach, 2.7s at ~24h) vs the EN norm of 108-129 views and 4.5-6.4s when posted 06:30-13:50Z. Two things changed for EN at once (Orus voice and the earliest-ever post time); ML also switched to Orus and held, so the post time is the likelier cause. Apply today (one variable: EN post time): keep Orus and the curiosity hook, post IG EN at ~06:35Z (back inside the window that worked), IG ML +3h (~09:40Z), YT with EN. Length held: EN 42.9s / ML 41.4s spoken. YT: Composio YouTube API still 403 quotaExceeded, no fresh Shorts stats."
+  },
+  {
+   "date": "2026-12-04",
+   "note": "14-day IG (refreshed today): the post-time fix worked. 3 Dec EN posted 06:36Z: 118 views/105 reach (back to the EN norm vs 32 at 04:06Z on the 2nd) and 10.6s avg watch, the best distributed EN reel yet (prev best 6.4s), 2 saves. ML posted 09:41Z: 144 views, 8.2s avg watch, also its best (prev 7.55s). Both used Orus, a curiosity hook built on 'he said it often', and ~42s spoken. Apply today: change nothing that worked (EN at ~06:35Z, ML +3h, Orus, curiosity hook with a promised payoff, ~40-43s spoken); the only change is the rotation's topic type (ayah), so tomorrow shows whether the ayah format holds the new watch-time level. YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
   }
  ]
 }
