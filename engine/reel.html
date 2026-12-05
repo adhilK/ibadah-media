@@ -216,7 +216,7 @@ window.renderAt=function(t){
   once('top',TL.logo,v=>$('toplogo').src=v);
   const caps=TL.caps,endStart=caps[caps.length-1].end;
   const h=caps[0],hk=TL.hook_on_card?0:fade(t,Math.max(0,h.start-.35),h.end+.1,.5),hd=$('hook').firstChild;
-  once('hook',h.text,v=>{hd.textContent=v;fit(hd,ml?82:104,40,888,900)});
+  once('hook',h.text,v=>{hd.textContent=v;fit(hd,ml?82:104,40,888,560)});
   hd.style.opacity=hk;hd.style.transform=`translateY(${(1-hk)*30}px)`;hd.style.filter=`blur(${(1-hk)*8}px)`;
   const S=TL.scenes,span=S.length?[S[0].start,S[S.length-1].end]:[-9,-9],inS=t>=span[0]-.2&&t<span[1]+.2;
   const pre=TL.hook_on_card?1.8:0,ca=fade(t,span[0]-pre,span[1],.8);$('card').style.opacity=ca;$('card').style.transform=`translateY(${(1-ca)*40}px)`;

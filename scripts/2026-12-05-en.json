@@ -1,0 +1,64 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "talq",
+ "end_bg": 15,
+ "endcard": "Save this: no good deed is too small",
+ "save": {
+  "ar": "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا\nوَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ",
+  "tr": "“Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.”",
+  "ref": "Sahih Muslim 2626"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, gave Abu Dharr advice about small deeds. His example costs nothing at all.",
+   "cap": "The Prophet ﷺ gave Abu Dharr advice about small deeds. His example costs nothing at all.",
+   "bg": 10
+  },
+  {
+   "say": "Abu Dharr reported that the Prophet said to him: Don't consider anything insignificant out of good things, even if it is that you meet your brother with a cheerful countenance.",
+   "scene": "h1",
+   "cap": "“Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.”",
+   "bg": 11
+  },
+  {
+   "say": "Not money. Not a long night of prayer. Just a face that is glad to see someone.",
+   "bg": 12
+  },
+  {
+   "say": "And Allah says: So whoever does an atom's weight of good will see it.",
+   "scene": "v1",
+   "cap": "“So whoever does an atom's weight of good will see it,”",
+   "bg": 13
+  },
+  {
+   "say": "If an atom's weight of good is seen, then a cheerful face is not too small.",
+   "bg": 14
+  },
+  {
+   "say": "So meet the next person you see today with a cheerful face.",
+   "bg": 14
+  },
+  {
+   "say": "Save this, and send it to someone whose face always makes you glad.",
+   "cap": "Save & send this to someone whose face always makes you glad 🤍",
+   "pause": 0.3,
+   "bg": 14
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا\nوَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ",
+   "tr": "“Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.”",
+   "ref": "Sahih Muslim 2626"
+  },
+  "v1": {
+   "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ\nخَيْرًا يَرَهُۥ",
+   "tr": "“So whoever does an atom's weight of good will see it,”",
+   "ref": "Qur'an 99 : 7"
+  }
+ }
+}
