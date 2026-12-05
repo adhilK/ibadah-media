@@ -1079,7 +1079,7 @@
    "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an. Audio QA: loudness -16.4/-16.1 LUFS; automatic transcription unavailable (Hugging Face blocked), so pronunciation of 'Abu Dharr' not machine-checked.",
    "motion": "Theme 'talq' (engine/themes/talq.glsl): an old-town street at night, a row of shut houses with arched doors and dark windows. Hook = street asleep, one tiny mote; hadith = NEW motion 'the open door': the centre door opens from a widening slit on 'meet your brother', light spills on the cobbles, then NEW 'passed on': the windows light one after another outward on 'cheerful countenance'; 'not money...' = the spill breathes; Qur'an 99:7 = NEW motion 'atom's weight': the street hushes, a single speck sinks onto the doorstep and flares into a star with fine rays on 'will see it'; reflection + CTA + end = every window lit, first light over the roofs, motes. Engine fix: hook text now fits its 560px box (fit maxH 900->560) so long hooks no longer overlap the logo.",
    "visual_variant": "ML uses 'talq_ml' (mirrored, emerald night, wall set lower; door/windows/speck retimed to the Malayalam narration).",
-   "status": "published: IG EN 06:34Z, YT EN+ML 06:35Z; IG ML scheduled ~09:38Z (+3h)",
+   "status": "published: IG EN 06:34Z, YT EN+ML 06:35Z, IG ML 09:39Z (+3h stagger)",
    "posting_plan": "IG EN ~06:35Z (held), YT both with it, IG ML +3h",
    "video_urls": {
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-05/ibadah-daily.mp4",
@@ -1117,7 +1117,10 @@
    "posted_utc_en": "2026-12-05T06:34:42Z",
    "yt_en_id": "LeuvQHTjkQs",
    "yt_ml_id": "4hPBShwC4Iw",
-   "posted_utc_yt": "2026-12-05T06:35Z"
+   "posted_utc_yt": "2026-12-05T06:35Z",
+   "ml_media_id": "18358256620271434",
+   "ml_url": "https://www.instagram.com/reel/Dgj-hbaoYCX/",
+   "posted_utc_ml": "2026-12-05T09:39:27Z"
   }
  ],
  "learnings": [
