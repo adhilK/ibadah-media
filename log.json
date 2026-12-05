@@ -1056,6 +1056,62 @@
    "ml_media_id": "18121677835812671",
    "ml_url": "https://www.instagram.com/reel/DghZ7FvMT85/",
    "posted_utc_ml": "2026-12-04T09:41"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "hadith",
+   "topic": "Do not belittle any good deed, even meeting your brother with a cheerful face (Sahih Muslim 2626), with 'an atom's weight of good will see it' (Qur'an 99:7)",
+   "rotation_note": "Rotation: hadith after the 4th's ayah. Muslim 2626 and 99:7 not used in the last 60 days (earlier hadith: Muslim 2999, Bukhari 6114/6116, Bukhari 6465/Muslim 783, Muslim 2564, Bukhari 6369).",
+   "source": "Sahih Muslim 2626 on sunnah.com/muslim:2626 (opened today via fetch): Abu Dharr reported: Allah's Apostle (ﷺ) said to me: 'Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance'; Arabic matn لاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ; in-book Book 45 Hadith 187; chapter 'It Is Recommend To Show A Cheerful Countenance When Meeting Others'; no grade shown (Sahih Muslim). Grade cross-check: dorar.net refused every fetch (site client_error; dorar_api permission prompt withdrawn unattended); HadeethEnc (hadeethenc.com/en/browse/hadith/5348, opened today) grades it Authentic, narrated by Muslim 2626. Qur'an 99:7 via api.quran.com v4 opened today (Uthmani; Saheeh Intl id 20; Malayalam id 37, chillu normalised). No tafsir claim used; the reflection lines are framed as our own ('If an atom's weight of good is seen...').",
+   "hook": {
+    "en": "The Prophet ﷺ gave Abu Dharr advice about small deeds. His example costs nothing at all.",
+    "ml": "അബൂദർറ്(റ)വിന് നബി ﷺ നൽകിയ ഒരു ഉപദേശം. അതിലെ ഉദാഹരണത്തിന് ഒരു പൈസ പോലും ചെലവില്ല."
+   },
+   "hook_style": "curiosity hook naming a companion + a concrete promised payoff (like the 3rd), not a feeling question",
+   "len_s": {
+    "en": 46.2,
+    "ml": 47.7
+   },
+   "spoken_s": {
+    "en": 40.6,
+    "ml": 42.1
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an. Audio QA: loudness -16.4/-16.1 LUFS; automatic transcription unavailable (Hugging Face blocked), so pronunciation of 'Abu Dharr' not machine-checked.",
+   "motion": "Theme 'talq' (engine/themes/talq.glsl): an old-town street at night, a row of shut houses with arched doors and dark windows. Hook = street asleep, one tiny mote; hadith = NEW motion 'the open door': the centre door opens from a widening slit on 'meet your brother', light spills on the cobbles, then NEW 'passed on': the windows light one after another outward on 'cheerful countenance'; 'not money...' = the spill breathes; Qur'an 99:7 = NEW motion 'atom's weight': the street hushes, a single speck sinks onto the doorstep and flares into a star with fine rays on 'will see it'; reflection + CTA + end = every window lit, first light over the roofs, motes. Engine fix: hook text now fits its 560px box (fit maxH 900->560) so long hooks no longer overlap the logo.",
+   "visual_variant": "ML uses 'talq_ml' (mirrored, emerald night, wall set lower; door/windows/speck retimed to the Malayalam narration).",
+   "status": "rendered + pushed; scheduled: IG EN + YT EN/ML ~06:35Z, IG ML ~09:40Z",
+   "posting_plan": "IG EN ~06:35Z (held), YT both with it, IG ML +3h",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-05/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-05/ibadah-malayalam.mp4"
+   },
+   "caption_en": "The Prophet ﷺ gave Abu Dharr advice about small deeds. His example costs nothing at all. 🤍\n\nAbu Dharr reported that the Prophet ﷺ said to him:\n\"Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.\" (Sahih Muslim 2626)\n\nلَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ\n\n\"So whoever does an atom's weight of good will see it\" (Qur'an 99:7, Saheeh International)\n\nNot money. Not a long night of prayer. Just a face that is glad to see someone. If an atom's weight of good is seen, a cheerful face is not too small.\n\nSave this, and send it to someone whose face always makes you glad.\n\n#hadith #sunnah #islamicreminder #quran #islam",
+   "caption_ml": "അബൂദർറ്(റ)വിന് നബി ﷺ നൽകിയ ഒരു ഉപദേശം. അതിലെ ഉദാഹരണത്തിന് ഒരു പൈസ പോലും ചെലവില്ല. 🤍\n\nഅബൂദർറ്(റ) പറയുന്നു: നബി ﷺ എന്നോട് പറഞ്ഞു:\n\"നന്മയിൽ ഒന്നിനെയും നിസ്സാരമായി കാണരുത്; നിന്റെ സഹോദരനെ പ്രസന്നമായ മുഖത്തോടെ കണ്ടുമുട്ടുന്നതാണെങ്കിൽ പോലും.\" (സ്വഹീഹ് മുസ്‌ലിം 2626)\n\nلَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ\n\n\"അപ്പോൾ ആർ ഒരു അണുവിന്റെ തൂക്കം നന്മചെയ്തിരുന്നുവോ അവനത് കാണും.\" (ഖുർആൻ 99:7)\n\nപണം വേണ്ട, നീണ്ട രാത്രിനമസ്കാരം വേണ്ട. ഒരാളെ കാണുമ്പോൾ സന്തോഷം തെളിയുന്ന ഒരു മുഖം മാത്രം. ഒരു അണുവോളം നന്മ പോലും കാണുമെങ്കിൽ, പ്രസന്നമായ ഒരു മുഖം ഒട്ടും നിസ്സാരമല്ല.\n\nസേവ് ചെയ്യൂ, കാണുമ്പോൾ തന്നെ മനസ്സ് നിറയ്ക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #islamicreminder",
+   "yt_en_title": "Don't Belittle Any Good Deed, Even a Cheerful Face | Sahih Muslim 2626 #Shorts",
+   "yt_ml_title": "ഒരു നന്മയും നിസ്സാരമല്ല, പ്രസന്നമായ മുഖം പോലും | സ്വഹീഹ് മുസ്‌ലിം 2626 | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ gave Abu Dharr advice about small deeds. His example costs nothing at all. 🤍\n\nAbu Dharr reported that the Prophet ﷺ said to him:\n\"Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.\" (Sahih Muslim 2626)\n\nلَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ\n\n\"So whoever does an atom's weight of good will see it\" (Qur'an 99:7, Saheeh International)\n\nNot money. Not a long night of prayer. Just a face that is glad to see someone. If an atom's weight of good is seen, a cheerful face is not too small.\n\nSave this, and send it to someone whose face always makes you glad.\n\n#hadith #sunnah #islamicreminder #quran #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "അബൂദർറ്(റ)വിന് നബി ﷺ നൽകിയ ഒരു ഉപദേശം. അതിലെ ഉദാഹരണത്തിന് ഒരു പൈസ പോലും ചെലവില്ല. 🤍\n\nഅബൂദർറ്(റ) പറയുന്നു: നബി ﷺ എന്നോട് പറഞ്ഞു:\n\"നന്മയിൽ ഒന്നിനെയും നിസ്സാരമായി കാണരുത്; നിന്റെ സഹോദരനെ പ്രസന്നമായ മുഖത്തോടെ കണ്ടുമുട്ടുന്നതാണെങ്കിൽ പോലും.\" (സ്വഹീഹ് മുസ്‌ലിം 2626)\n\nلَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ\n\n\"അപ്പോൾ ആർ ഒരു അണുവിന്റെ തൂക്കം നന്മചെയ്തിരുന്നുവോ അവനത് കാണും.\" (ഖുർആൻ 99:7)\n\nപണം വേണ്ട, നീണ്ട രാത്രിനമസ്കാരം വേണ്ട. ഒരാളെ കാണുമ്പോൾ സന്തോഷം തെളിയുന്ന ഒരു മുഖം മാത്രം. ഒരു അണുവോളം നന്മ പോലും കാണുമെങ്കിൽ, പ്രസന്നമായ ഒരു മുഖം ഒട്ടും നിസ്സാരമല്ല.\n\nസേവ് ചെയ്യൂ, കാണുമ്പോൾ തന്നെ മനസ്സ് നിറയ്ക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "hadith",
+    "sunnah",
+    "Sahih Muslim",
+    "good deeds",
+    "smile",
+    "Islamic reminder",
+    "Quran 99:7",
+    "Islam"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "hadith malayalam",
+    "sunnah",
+    "Sahih Muslim",
+    "good deeds",
+    "Islamic reminder",
+    "Quran",
+    "ഇസ്ലാം"
+   ],
+   "ig_insights_checked": "2026-12-05T04:00Z"
   }
  ],
  "learnings": [
@@ -1158,6 +1214,10 @@
   {
    "date": "2026-12-04",
    "note": "14-day IG (refreshed today): the post-time fix worked. 3 Dec EN posted 06:36Z: 118 views/105 reach (back to the EN norm vs 32 at 04:06Z on the 2nd) and 10.6s avg watch, the best distributed EN reel yet (prev best 6.4s), 2 saves. ML posted 09:41Z: 144 views, 8.2s avg watch, also its best (prev 7.55s). Both used Orus, a curiosity hook built on 'he said it often', and ~42s spoken. Apply today: change nothing that worked (EN at ~06:35Z, ML +3h, Orus, curiosity hook with a promised payoff, ~40-43s spoken); the only change is the rotation's topic type (ayah), so tomorrow shows whether the ayah format holds the new watch-time level. YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
+  },
+  {
+   "date": "2026-12-05",
+   "note": "14-day IG (refreshed today): the 4th (ayah 2:286, feeling-question hook 'Feeling like it's more than you can carry?') split by language at ~21-24h: ML posted 09:41Z hit its best reach ever (339 views/293 reach, 7.4s avg watch, 4 saves, 16 interactions), but EN posted 06:36Z fell back to 67 views/55 reach and 4.6s (vs 119 views/10.5s on the 3rd with the same slot, voice and length). Same post time and setup, so the EN drop points to the hook: like the 25th (3.1s), a feeling question underperformed for EN, while the 3rd's curiosity hook built on a named person ('the man who served him heard it again and again') was EN's best. Apply today (one variable: EN hook back to a named-person curiosity hook with a concrete payoff: 'The Prophet ﷺ gave Abu Dharr advice about small deeds. His example costs nothing at all.'), keeping the 06:35Z EN slot, ML +3h, Orus and ~40-42s spoken. Watch whether ML's 339 holds (ML may be gaining momentum independent of format). YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
   }
  ]
 }
