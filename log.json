@@ -978,12 +978,12 @@
    "posted_utc_ml": "2026-12-03T09:41:34Z",
    "metrics": {
     "en": {
-     "views": 118,
-     "reach": 105,
+     "views": 119,
+     "reach": 106,
      "saved": 2,
      "shares": 0,
      "total_interactions": 9,
-     "avg_watch_ms": 10551
+     "avg_watch_ms": 10485
     },
     "ml": {
      "views": 144,
@@ -993,7 +993,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 8242
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
    }
   },
   {
@@ -1055,7 +1055,26 @@
    "yt_ml_id": "XYPUTtXDhYE",
    "ml_media_id": "18121677835812671",
    "ml_url": "https://www.instagram.com/reel/DghZ7FvMT85/",
-   "posted_utc_ml": "2026-12-04T09:41"
+   "posted_utc_ml": "2026-12-04T09:41",
+   "metrics": {
+    "en": {
+     "views": 69,
+     "reach": 57,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 4,
+     "avg_watch_ms": 4527
+    },
+    "ml": {
+     "views": 367,
+     "reach": 320,
+     "saved": 4,
+     "shares": 1,
+     "total_interactions": 16,
+     "avg_watch_ms": 7306
+    },
+    "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1120,7 +1139,80 @@
    "posted_utc_yt": "2026-12-05T06:35Z",
    "ml_media_id": "18358256620271434",
    "ml_url": "https://www.instagram.com/reel/Dgj-hbaoYCX/",
-   "posted_utc_ml": "2026-12-05T09:39:27Z"
+   "posted_utc_ml": "2026-12-05T09:39:27Z",
+   "metrics": {
+    "en": {
+     "views": 65,
+     "reach": 59,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 1,
+     "avg_watch_ms": 4973
+    },
+    "ml": {
+     "views": 160,
+     "reach": 144,
+     "saved": 2,
+     "shares": 0,
+     "total_interactions": 3,
+     "avg_watch_ms": 4791
+    },
+    "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "type": "prophet_story",
+   "topic": "Zakariyya's private call: 'never have I been in my supplication to You, my Lord, unhappy' and the answer (Qur'an 19:3-9)",
+   "rotation_note": "Rotation: prophet_story after the 5th's hadith. Zakariyya / 19:2-9 not used in the last 60 days (earlier prophet stories: Yunus 21:87-88, Musa 26:61-62, Ibrahim 21:68-70, Ayyub 21:83-84/38:44).",
+   "source": "Opened today via api.quran.com v4: Qur'an 19:2-9, 21:89-90, 3:38 with Saheeh International (id 20) and Cheriyamundam/Parappoor Malayalam (id 37), copied exactly on the cards (Saheeh footnote markers removed; ML 19:9 card trimmed with ellipses). Tafsir Ibn Kathir (Abridged, quran.com tafsir id 169) on 19:2-6: 'He only made his supplication secretly because it is more beloved to Allah'; on 19:4 'This means, \"I have not experienced from You except that You would respond to my supplication and that You would never refuse me in whatever I ask of You.\"' (basis of the Ibn Kathir line); on 19:7 'This statement implies ... that his supplication was answered', quoting 3:38-39 (standing in prayer in the mihrab, basis of the setting); on 19:8-9 Zakariyya's amazement and 'easy' = simple for Allah. No hadith used. Spoken lines paraphrase lightly ('my Lord' dropped from 19:4 in voice); cards are exact.",
+   "hook": {
+    "en": "Zakariyya was old, his wife was barren, and he still asked Allah for a son. Listen to the reason he gave.",
+    "ml": "സകരിയ്യാ നബി(അ) വൃദ്ധനായിരുന്നു, ഭാര്യ വന്ധ്യയും. എന്നിട്ടും അല്ലാഹുവോട് ഒരു മകനെ ചോദിച്ചു. പറഞ്ഞ കാരണം കേൾക്കൂ."
+   },
+   "hook_style": "named-person curiosity hook with a promised payoff (the reason he gave), kept from the 5th",
+   "len_s": {
+    "en": 47.6,
+    "ml": 47.8
+   },
+   "spoken_s": {
+    "en": 42.3,
+    "ml": 42.4
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an. Loudness -16.2/-16.2 LUFS. No automatic transcription available, so 'Zakariyya', 'Yahya', 'Ibn Kathir' in the English voice not machine-checked.",
+   "motion": "Theme 'nida' (engine/themes/nida.glsl): a stone mihrab at night with one small oil lamp (setting from 3:39). NEW motions: 'the private call' - a hair-thin wavering thread of light rises slowly from the lamp (19:3); 'white spreading' - pale flecks catch across the stone from the top down while the lamp burns low (19:4); 'answered before' - 13 small lamps light one by one round the arch on Ibn Kathir's line; 'the dry twig' - light pours into the niche and a bare twig beside the lamp puts out green-gold leaves on 'Yahya' (19:7); 'from nothing' - the niche sinks to black and scattered sparks gather into one new flame on 'I created you' (19:9); end: warm first light, all lamps lit, motes.",
+   "visual_variant": "ML uses 'nida_ml' (mirrored, emerald tint, wider/lower niche; motions retimed to the Malayalam narration).",
+   "posting_plan": "Learning applied (one variable, EN post time): IG EN ~08:05Z instead of 06:35Z, YT both with it; IG ML held at ~09:40Z (its slot of the last 4 days).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-06/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-06/ibadah-malayalam.mp4"
+   },
+   "caption_en": "Zakariyya was old, his wife was barren, and he still asked Allah for a son. Listen to the reason he gave. 🤍\n\n\"When he called to his Lord a private call [i.e., supplication].\" (Qur'an 19:3)\n\n\"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy [i.e., disappointed].\" (Qur'an 19:4)\n\nIbn Kathir explains: \"I have not experienced from You except that You would respond to my supplication and that You would never refuse me in whatever I ask of You.\"\n\n\"O Zechariah, indeed We give you good tidings of a boy whose name will be John.\" (Qur'an 19:7, Yahya in Arabic)\n\"Your Lord says, 'It is easy for Me, for I created you before, while you were nothing.'\" (Qur'an 19:9)\nTranslation: Saheeh International.\n\nWhen a dua feels too late, ask quietly, and remember every time He answered you before.\n\nSave this, and send it to someone who has stopped asking.\n\n#islamicreminder #quran #dua #prophetstories #zakariya #islam",
+   "caption_ml": "സകരിയ്യാ നബി(അ) വൃദ്ധനായിരുന്നു, ഭാര്യ വന്ധ്യയും. എന്നിട്ടും അല്ലാഹുവോട് ഒരു മകനെ ചോദിച്ചു. പറഞ്ഞ കാരണം കേൾക്കൂ. 🤍\n\n\"അദ്ദേഹം തന്‍റെ രക്ഷിതാവിനെ പതുക്കെ വിളിച്ച് പ്രാര്‍ത്ഥിച്ച സന്ദര്‍ഭം.\" (ഖുർആൻ 19:3)\n\n\"എന്‍റെ രക്ഷിതാവേ, എന്‍റെ എല്ലുകള്‍ ബലഹീനമായിക്കഴിഞ്ഞിരിക്കുന്നു. തലയാണെങ്കില്‍ നരച്ചു തിളങ്ങുന്നതായിരിക്കുന്നു. എന്‍റെ രക്ഷിതാവേ, നിന്നോട് പ്രാര്‍ത്ഥിച്ചിട്ട് ഞാന്‍ ഭാഗ്യം കെട്ടവനായിട്ടില്ല.\" (ഖുർആൻ 19:4)\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: നീ എന്റെ പ്രാർത്ഥനക്ക് എന്നും ഉത്തരം നൽകി; ഞാൻ ചോദിച്ചതൊന്നും ഒരിക്കലും നിരസിച്ചിട്ടില്ല.\n\n\"ഹേ, സകരിയ്യാ, തീര്‍ച്ചയായും നിനക്ക് നാം ഒരു ആണ്‍കുട്ടിയെപ്പറ്റി സന്തോഷവാര്‍ത്ത അറിയിക്കുന്നു. അവന്‍റെ പേര്‍ യഹ്‌യാ എന്നാകുന്നു.\" (ഖുർആൻ 19:7)\n\"മുമ്പ് നീ യാതൊന്നുമല്ലാതിരുന്നപ്പോള്‍ നിന്നെ ഞാന്‍ സൃഷ്ടിച്ചിരിക്കെ, ഇത് എന്നെ സംബന്ധിച്ചിടത്തോളം ഒരു നിസ്സാര കാര്യം മാത്രമാണ്.\" (ഖുർആൻ 19:9)\n\nദുആ വൈകിയെന്ന് തോന്നുമ്പോൾ പതുക്കെ ചോദിക്കുക, മുമ്പ് കിട്ടിയ ഉത്തരങ്ങൾ ഓർക്കുക.\n\nഇത് സേവ് ചെയ്യൂ, ചോദിക്കുന്നത് നിർത്തിയ ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder #prophetstories",
+   "yt_en_title": "Old, His Wife Barren, and He Still Asked: Zakariyya's Quiet Dua | Qur'an 19:4 #Shorts",
+   "yt_ml_title": "വാർദ്ധക്യത്തിലും അദ്ദേഹം ചോദിച്ചു: സകരിയ്യാ നബിയുടെ ദുആ | ഖുർആൻ 19:4 | Malayalam #Shorts",
+   "yt_en_description": "Zakariyya was old, his wife was barren, and he still asked Allah for a son. Listen to the reason he gave. 🤍\n\n\"When he called to his Lord a private call [i.e., supplication].\" (Qur'an 19:3)\n\n\"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy [i.e., disappointed].\" (Qur'an 19:4)\n\nIbn Kathir explains: \"I have not experienced from You except that You would respond to my supplication and that You would never refuse me in whatever I ask of You.\"\n\n\"O Zechariah, indeed We give you good tidings of a boy whose name will be John.\" (Qur'an 19:7, Yahya in Arabic)\n\"Your Lord says, 'It is easy for Me, for I created you before, while you were nothing.'\" (Qur'an 19:9)\nTranslation: Saheeh International.\n\nWhen a dua feels too late, ask quietly, and remember every time He answered you before.\n\nSave this, and send it to someone who has stopped asking.\n\n#islamicreminder #quran #dua #prophetstories #zakariya #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "സകരിയ്യാ നബി(അ) വൃദ്ധനായിരുന്നു, ഭാര്യ വന്ധ്യയും. എന്നിട്ടും അല്ലാഹുവോട് ഒരു മകനെ ചോദിച്ചു. പറഞ്ഞ കാരണം കേൾക്കൂ. 🤍\n\n\"അദ്ദേഹം തന്‍റെ രക്ഷിതാവിനെ പതുക്കെ വിളിച്ച് പ്രാര്‍ത്ഥിച്ച സന്ദര്‍ഭം.\" (ഖുർആൻ 19:3)\n\n\"എന്‍റെ രക്ഷിതാവേ, എന്‍റെ എല്ലുകള്‍ ബലഹീനമായിക്കഴിഞ്ഞിരിക്കുന്നു. തലയാണെങ്കില്‍ നരച്ചു തിളങ്ങുന്നതായിരിക്കുന്നു. എന്‍റെ രക്ഷിതാവേ, നിന്നോട് പ്രാര്‍ത്ഥിച്ചിട്ട് ഞാന്‍ ഭാഗ്യം കെട്ടവനായിട്ടില്ല.\" (ഖുർആൻ 19:4)\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: നീ എന്റെ പ്രാർത്ഥനക്ക് എന്നും ഉത്തരം നൽകി; ഞാൻ ചോദിച്ചതൊന്നും ഒരിക്കലും നിരസിച്ചിട്ടില്ല.\n\n\"ഹേ, സകരിയ്യാ, തീര്‍ച്ചയായും നിനക്ക് നാം ഒരു ആണ്‍കുട്ടിയെപ്പറ്റി സന്തോഷവാര്‍ത്ത അറിയിക്കുന്നു. അവന്‍റെ പേര്‍ യഹ്‌യാ എന്നാകുന്നു.\" (ഖുർആൻ 19:7)\n\"മുമ്പ് നീ യാതൊന്നുമല്ലാതിരുന്നപ്പോള്‍ നിന്നെ ഞാന്‍ സൃഷ്ടിച്ചിരിക്കെ, ഇത് എന്നെ സംബന്ധിച്ചിടത്തോളം ഒരു നിസ്സാര കാര്യം മാത്രമാണ്.\" (ഖുർആൻ 19:9)\n\nദുആ വൈകിയെന്ന് തോന്നുമ്പോൾ പതുക്കെ ചോദിക്കുക, മുമ്പ് കിട്ടിയ ഉത്തരങ്ങൾ ഓർക്കുക.\n\nഇത് സേവ് ചെയ്യൂ, ചോദിക്കുന്നത് നിർത്തിയ ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder #prophetstories\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "Quran",
+    "dua",
+    "Prophet Zakariya",
+    "stories of the prophets",
+    "Surah Maryam",
+    "Islamic reminder",
+    "Islam"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "dua malayalam",
+    "Prophet Zakariya",
+    "Surah Maryam",
+    "Quran",
+    "Islamic reminder",
+    "ഇസ്ലാം"
+   ],
+   "ig_insights_checked": "2026-12-06T03:50Z",
+   "status": "rendered and pushed; publishing scheduled"
   }
  ],
  "learnings": [
@@ -1227,6 +1319,10 @@
   {
    "date": "2026-12-05",
    "note": "14-day IG (refreshed today): the 4th (ayah 2:286, feeling-question hook 'Feeling like it's more than you can carry?') split by language at ~21-24h: ML posted 09:41Z hit its best reach ever (339 views/293 reach, 7.4s avg watch, 4 saves, 16 interactions), but EN posted 06:36Z fell back to 67 views/55 reach and 4.6s (vs 119 views/10.5s on the 3rd with the same slot, voice and length). Same post time and setup, so the EN drop points to the hook: like the 25th (3.1s), a feeling question underperformed for EN, while the 3rd's curiosity hook built on a named person ('the man who served him heard it again and again') was EN's best. Apply today (one variable: EN hook back to a named-person curiosity hook with a concrete payoff: 'The Prophet ﷺ gave Abu Dharr advice about small deeds. His example costs nothing at all.'), keeping the 06:35Z EN slot, ML +3h, Orus and ~40-42s spoken. Watch whether ML's 339 holds (ML may be gaining momentum independent of format). YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
+  },
+  {
+   "date": "2026-12-06",
+   "note": "14-day IG (refreshed today): the named-person hook did not lift EN. 5 Dec EN (Abu Dharr hook, 06:34Z) is at 65 views/59 reach, 5.0s at ~21h, same as the 4th's feeling-question hook (69 views, 4.5s). So the hook wasn't the cause. Looking at post time across all distributed EN reels: the four posted 06:32-06:36Z got 66, 119, 69, 65 views (the 3rd is the only exception), while those posted 06:51-13:51Z got 108-129 (18th 06:43Z: 122). ML keeps doing well at ~09:40Z (4th: 367 views/320 reach, its best; 5th: 160 at ~18h). Apply today (one variable, EN post time): keep the named-person curiosity hook, Orus and ~42s spoken; post IG EN at ~08:05Z (inside the 08:04-08:16Z slot that gave 112-129) with YT; hold IG ML at ~09:40Z. YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
   }
  ]
 }
