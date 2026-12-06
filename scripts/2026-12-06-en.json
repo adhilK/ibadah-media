@@ -1,0 +1,83 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "nida",
+ "end_bg": 17,
+ "endcard": "Save this for the dua that feels too late",
+ "save": {
+  "ar": "وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
+  "tr": "“…and never have I been in my supplication to You, my Lord, unhappy [i.e., disappointed].”",
+  "ref": "Qur'an 19 : 4"
+ },
+ "lines": [
+  {
+   "say": "Zakariyya was old, his wife was barren, and he still asked Allah for a son. Listen to the reason he gave.",
+   "bg": 10
+  },
+  {
+   "say": "Allah tells us: he called to his Lord a private call.",
+   "scene": "v1",
+   "cap": "He called to his Lord a private call.",
+   "bg": 11
+  },
+  {
+   "say": "My Lord, my bones have weakened, my head has filled with white, and never have I been in my supplication to You, unhappy.",
+   "scene": "v2",
+   "cap": "“My bones have weakened… and never have I been in my supplication to You, my Lord, unhappy.”",
+   "bg": 12
+  },
+  {
+   "say": "Ibn Kathir explains: You have always answered me. You never turned me away.",
+   "cap": "Ibn Kathir: “You have always answered me. You never turned me away.”",
+   "bg": 13
+  },
+  {
+   "say": "Then the answer came: We give you good tidings of a boy whose name will be Yahya.",
+   "scene": "v3",
+   "cap": "“We give you good tidings of a boy whose name will be Yahya.”",
+   "bg": 14
+  },
+  {
+   "say": "Your Lord says: It is easy for Me, for I created you before, while you were nothing.",
+   "scene": "v4",
+   "cap": "“It is easy for Me, for I created you before, while you were nothing.”",
+   "bg": 15
+  },
+  {
+   "say": "So when a dua feels too late, ask quietly, and remember every time He answered you before.",
+   "cap": "When a dua feels too late, ask quietly, and remember every time He answered you before.",
+   "bg": 16
+  },
+  {
+   "say": "Save this, and send it to someone who has stopped asking.",
+   "cap": "Save this & send it to someone who has stopped asking 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+   "tr": "“When he called to his Lord a private call [i.e., supplication].”",
+   "ref": "Qur'an 19 : 3"
+  },
+  "v2": {
+   "ar": "رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى\nوَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا\nوَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
+   "tr": "“My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy [i.e., disappointed].”",
+   "ref": "Qur'an 19 : 4"
+  },
+  "v3": {
+   "ar": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ",
+   "tr": "“O Zechariah, indeed We give you good tidings of a boy whose name will be John.”",
+   "ref": "Qur'an 19 : 7"
+  },
+  "v4": {
+   "ar": "قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌ\nوَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًٔا",
+   "tr": "“Your Lord says, ‘It is easy for Me, for I created you before, while you were nothing.’”",
+   "ref": "Qur'an 19 : 9"
+  }
+ }
+}
