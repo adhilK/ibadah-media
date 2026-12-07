@@ -1066,12 +1066,12 @@
      "avg_watch_ms": 4527
     },
     "ml": {
-     "views": 367,
+     "views": 368,
      "reach": 320,
      "saved": 4,
      "shares": 1,
      "total_interactions": 16,
-     "avg_watch_ms": 7306
+     "avg_watch_ms": 7287
     },
     "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
    }
@@ -1142,22 +1142,22 @@
    "posted_utc_ml": "2026-12-05T09:39:27Z",
    "metrics": {
     "en": {
-     "views": 65,
-     "reach": 59,
+     "views": 67,
+     "reach": 62,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "avg_watch_ms": 4973
+     "avg_watch_ms": 4777
     },
     "ml": {
-     "views": 160,
-     "reach": 144,
+     "views": 161,
+     "reach": 145,
      "saved": 2,
      "shares": 0,
      "total_interactions": 3,
-     "avg_watch_ms": 4791
+     "avg_watch_ms": 4773
     },
-    "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
+    "checked": "2026-12-07 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -1221,7 +1221,82 @@
    "posted_utc_yt": "2026-12-06T08:09Z",
    "ml_media_id": "18148960030596119",
    "ml_url": "https://www.instagram.com/reel/DgmjhBFu72i/",
-   "posted_utc_ml": "2026-12-06T09:41:11Z"
+   "posted_utc_ml": "2026-12-06T09:41:11Z",
+   "metrics": {
+    "en": {
+     "views": 115,
+     "reach": 101,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 6,
+     "avg_watch_ms": 7815
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-07 ~03:50Z (IG via API at ~20h EN / ~18h ML; ML returned all zeros, as the 18th and 28th ML did in later pulls, likely an insights gap rather than real zero; YT 403 quotaExceeded again)"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "type": "dua_adhkar",
+   "topic": "The dua Allah taught the Prophet ﷺ to ask for more knowledge: 'My Lord, increase me in knowledge' (Qur'an 20:114), after telling him not to hasten with the revelation",
+   "rotation_note": "Rotation: dua_adhkar after the 6th's prophet_story. 20:114 not used in the last 60 days (earlier duas: 2:201, 20:25-28, Bukhari 6369, 2:286, two light words). First choice Sayyid al-Istighfar (Bukhari 6306) dropped: sunnah.com unreachable today (shell 403; WebFetch permission prompt withdrawn unattended; Composio workbench fetch denied by the permission classifier), so per the rules a fully Qur'an/tafsir-sourced topic was chosen.",
+   "source": "Opened today via api.quran.com v4: Qur'an 20:114 (Uthmani; Saheeh International id 20, footnote markers removed; Malayalam id 37 Cheriyamundam & Parappoor, chillu normalised, card starts at the 'do not hasten' clause with an ellipsis). Tafsir Ibn Kathir (Abridged, api.quran.com tafsir 169, 20:113-114): 'whenever Jibril would say an Ayah, the Prophet would say it with him due to his eagerness to memorize it'; 'a command to the Prophet to listen quietly'; 'and say: My Lord! Increase me in knowledge, meaning, Give me more knowledge from You'; 'Ibn `Uyaynah said, The Prophet did not cease increasing (in knowledge) until Allah ... took him'. Arabic Ibn Kathir (tafsir 14) same. Tafsir al-Sa'di (tafsir 91) on 20:114: 'ولما كانت عجلته ... تدل على محبته التامة للعلم وحرصه عليه، أمره الله تعالى أن يسأله زيادة العلم، فإن العلم خير، وكثرة الخير مطلوبة، وهي من الله'. Left out: the Ibn Majah/Tirmidhi dua Ibn Kathir cites (Tirmidhi calls it gharib; not verifiable on sunnah.com today) and the Ibn Abbas hadith number (only Ibn Kathir's wording used).",
+   "hook": {
+    "en": "The Prophet ﷺ loved learning so much, Allah told him to slow down. Then He gave him a three-word dua.",
+    "ml": "നബി ﷺ അറിവിനെ അത്രമേൽ സ്നേഹിച്ചു, ധൃതി വേണ്ടെന്ന് അല്ലാഹു തന്നെ പറഞ്ഞു. പിന്നെ മൂന്ന് വാക്കുള്ള ഒരു ദുആ പഠിപ്പിച്ചു."
+   },
+   "hook_style": "named-person curiosity hook with a concrete payoff (a three-word dua), kept",
+   "len_s": {
+    "en": 48.3,
+    "ml": 50.1
+   },
+   "spoken_s": {
+    "en": 43.0,
+    "ml": 44.9
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic spoken (the dua is Qur'an, so the voice reads the translation only); ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -16.1/-16.5 LUFS. No speech-to-text available here, so 'Jibril', 'Ibn Kathir', 'Al-Sa'di', 'Ibn Uyaynah' in the English voice are not machine-checked.",
+   "motion": "Theme 'ilm' (engine/themes/ilm.glsl): an open book on a rihal by a small oil lamp under a high window. NEW motions: 'racing light' - a fast rain of gold streaks falls on the pages while the lines flicker (his eagerness); 'slow down' - the streaks ease to a calm fall on 'do not hasten', then one line writes itself right-to-left with a pen-tip spark on 'increase me in knowledge'; 'line by line' - fresh lines write onto both pages one after another on 'ask for more'; 'rising lines' - lines lift off the full pages and climb to the window, turning into stars (never stopped increasing); end: first light in the window, motes. Engine: new script option card_hold:false so a verse card leaves after its own line and the theme shows under the caption lines between cards.",
+   "visual_variant": "ML uses 'ilm_ml' (mirrored, emerald night, book lower/wider; slow-down and new-line timings retimed to the Malayalam narration).",
+   "posting_plan": "Learning applied: keep everything from the 6th (EN at ~08:05Z with YT, ML ~09:40Z, Orus, named-person hook, ~43s spoken); the only change is the rotation's topic type (dua).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-07/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-07/ibadah-malayalam.mp4"
+   },
+   "caption_en": "The Prophet ﷺ loved learning so much, Allah told him to slow down. Then He gave him a three-word dua. 🤍\n\n\"And, [O Muḥammad], do not hasten with [recitation of] the Qur'ān before its revelation is completed to you, and say, 'My Lord, increase me in knowledge.'\" (Qur'an 20:114, Saheeh International)\n\nرَّبِّ زِدْنِى عِلْمًا\nRabbi zidnī ʿilmā: \"My Lord, increase me in knowledge.\"\n\nIbn Kathir explains: whenever Jibril recited a verse, the Prophet ﷺ would say it along with him, eager to memorize it, so Allah told him to listen until the angel finished.\n\nAl-Sa'di explains: his haste showed his complete love of knowledge, so Allah commanded him to ask for more. Knowledge is good, more good is worth seeking, and it comes from Allah.\n\nIbn Uyaynah said (quoted by Ibn Kathir): the Prophet ﷺ never stopped increasing in knowledge until Allah took him.\n\nBefore you open a book, a class or the Qur'an, ask Him first.\n\nSave this, and send it to someone who is studying right now.\n\n#islamicreminder #quran #dua #tafsir #seekingknowledge #islam",
+   "caption_ml": "നബി ﷺ അറിവിനെ അത്രമേൽ സ്നേഹിച്ചു, ധൃതി വേണ്ടെന്ന് അല്ലാഹു തന്നെ പറഞ്ഞു. പിന്നെ മൂന്ന് വാക്കുള്ള ഒരു ദുആ പഠിപ്പിച്ചു. 🤍\n\n\"ഖുർആൻ- അത് നിനക്ക് ബോധനം നൽകപ്പെട്ടുകഴിയുന്നതിനുമുമ്പായി - പാരായണം ചെയ്യുന്നതിനു നീ ധൃതി കാണിക്കരുത്‌. എന്റെ രക്ഷിതാവേ, എനിക്കു നീ ജ്ഞാനം വർദ്ധിപ്പിച്ചു തരേണമേ എന്ന് നീ പറയുകയും ചെയ്യുക.\" (ഖുർആൻ 20:114)\n\nرَّبِّ زِدْنِى عِلْمًا\nറബ്ബി സിദ്നീ ഇൽമാ\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: ജിബ്‌രീൽ ആയത്ത് ഓതുമ്പോൾ, മനഃപാഠമാക്കാനുള്ള ആവേശത്തിൽ നബി ﷺ കൂടെ ചൊല്ലുമായിരുന്നു. ഓതിത്തീരും വരെ ശ്രദ്ധിച്ചു കേൾക്കാൻ അല്ലാഹു കൽപ്പിച്ചു.\n\nശൈഖ് സഅ്ദി വിശദീകരിക്കുന്നു: ആ ധൃതി അറിവിനോടുള്ള പൂർണ്ണമായ സ്നേഹമായിരുന്നു. അതിനാൽ കൂടുതൽ അറിവ് ചോദിക്കാൻ അല്ലാഹു കൽപ്പിച്ചു. അറിവ് നന്മയാണ്, കൂടുതൽ നന്മ തേടേണ്ടതാണ്, അത് അല്ലാഹുവിൽ നിന്നാണ്.\n\nഇബ്നു ഉയൈന പറഞ്ഞു (ഇബ്നു കസീർ ഉദ്ധരിക്കുന്നു): അല്ലാഹു തിരിച്ചുവിളിക്കുന്നത് വരെ നബി ﷺയുടെ അറിവ് വർദ്ധിച്ചുകൊണ്ടേയിരുന്നു.\n\nപുസ്തകമോ ക്ലാസോ ഖുർആനോ തുറക്കും മുമ്പ്, ആദ്യം അവനോട് ചോദിക്കൂ.\n\nഇത് സേവ് ചെയ്യൂ, ഇപ്പോൾ പഠിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder #tafsir",
+   "yt_en_title": "Allah Told Him to Slow Down, Then Gave Him This 3-Word Dua | Qur'an 20:114 #Shorts",
+   "yt_ml_title": "അറിവ് വർദ്ധിക്കാൻ മൂന്ന് വാക്കുള്ള ദുആ | ഖുർആൻ 20:114 | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ loved learning so much, Allah told him to slow down. Then He gave him a three-word dua. 🤍\n\n\"And, [O Muḥammad], do not hasten with [recitation of] the Qur'ān before its revelation is completed to you, and say, 'My Lord, increase me in knowledge.'\" (Qur'an 20:114, Saheeh International)\n\nرَّبِّ زِدْنِى عِلْمًا\nRabbi zidnī ʿilmā: \"My Lord, increase me in knowledge.\"\n\nIbn Kathir explains: whenever Jibril recited a verse, the Prophet ﷺ would say it along with him, eager to memorize it, so Allah told him to listen until the angel finished.\n\nAl-Sa'di explains: his haste showed his complete love of knowledge, so Allah commanded him to ask for more. Knowledge is good, more good is worth seeking, and it comes from Allah.\n\nIbn Uyaynah said (quoted by Ibn Kathir): the Prophet ﷺ never stopped increasing in knowledge until Allah took him.\n\nBefore you open a book, a class or the Qur'an, ask Him first.\n\nSave this, and send it to someone who is studying right now.\n\n#islamicreminder #quran #dua #tafsir #seekingknowledge #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ അറിവിനെ അത്രമേൽ സ്നേഹിച്ചു, ധൃതി വേണ്ടെന്ന് അല്ലാഹു തന്നെ പറഞ്ഞു. പിന്നെ മൂന്ന് വാക്കുള്ള ഒരു ദുആ പഠിപ്പിച്ചു. 🤍\n\n\"ഖുർആൻ- അത് നിനക്ക് ബോധനം നൽകപ്പെട്ടുകഴിയുന്നതിനുമുമ്പായി - പാരായണം ചെയ്യുന്നതിനു നീ ധൃതി കാണിക്കരുത്‌. എന്റെ രക്ഷിതാവേ, എനിക്കു നീ ജ്ഞാനം വർദ്ധിപ്പിച്ചു തരേണമേ എന്ന് നീ പറയുകയും ചെയ്യുക.\" (ഖുർആൻ 20:114)\n\nرَّبِّ زِدْنِى عِلْمًا\nറബ്ബി സിദ്നീ ഇൽമാ\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: ജിബ്‌രീൽ ആയത്ത് ഓതുമ്പോൾ, മനഃപാഠമാക്കാനുള്ള ആവേശത്തിൽ നബി ﷺ കൂടെ ചൊല്ലുമായിരുന്നു. ഓതിത്തീരും വരെ ശ്രദ്ധിച്ചു കേൾക്കാൻ അല്ലാഹു കൽപ്പിച്ചു.\n\nശൈഖ് സഅ്ദി വിശദീകരിക്കുന്നു: ആ ധൃതി അറിവിനോടുള്ള പൂർണ്ണമായ സ്നേഹമായിരുന്നു. അതിനാൽ കൂടുതൽ അറിവ് ചോദിക്കാൻ അല്ലാഹു കൽപ്പിച്ചു. അറിവ് നന്മയാണ്, കൂടുതൽ നന്മ തേടേണ്ടതാണ്, അത് അല്ലാഹുവിൽ നിന്നാണ്.\n\nഇബ്നു ഉയൈന പറഞ്ഞു (ഇബ്നു കസീർ ഉദ്ധരിക്കുന്നു): അല്ലാഹു തിരിച്ചുവിളിക്കുന്നത് വരെ നബി ﷺയുടെ അറിവ് വർദ്ധിച്ചുകൊണ്ടേയിരുന്നു.\n\nപുസ്തകമോ ക്ലാസോ ഖുർആനോ തുറക്കും മുമ്പ്, ആദ്യം അവനോട് ചോദിക്കൂ.\n\nഇത് സേവ് ചെയ്യൂ, ഇപ്പോൾ പഠിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder #tafsir\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "islamic reminder",
+    "quran",
+    "dua",
+    "rabbi zidni ilma",
+    "dua for knowledge",
+    "tafsir",
+    "ibn kathir",
+    "islam",
+    "shorts"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "islamic malayalam",
+    "quran malayalam",
+    "dua malayalam",
+    "rabbi zidni ilma",
+    "dua for knowledge",
+    "islam",
+    "shorts"
+   ],
+   "status": "rendered and pushed; publishing scheduled for IG EN + YT ~08:05Z, IG ML ~09:40Z"
   }
  ],
  "learnings": [
@@ -1332,6 +1407,10 @@
   {
    "date": "2026-12-06",
    "note": "14-day IG (refreshed today): the named-person hook did not lift EN. 5 Dec EN (Abu Dharr hook, 06:34Z) is at 65 views/59 reach, 5.0s at ~21h, same as the 4th's feeling-question hook (69 views, 4.5s). So the hook wasn't the cause. Looking at post time across all distributed EN reels: the four posted 06:32-06:36Z got 66, 119, 69, 65 views (the 3rd is the only exception), while those posted 06:51-13:51Z got 108-129 (18th 06:43Z: 122). ML keeps doing well at ~09:40Z (4th: 367 views/320 reach, its best; 5th: 160 at ~18h). Apply today (one variable, EN post time): keep the named-person curiosity hook, Orus and ~42s spoken; post IG EN at ~08:05Z (inside the 08:04-08:16Z slot that gave 112-129) with YT; hold IG ML at ~09:40Z. YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
+  },
+  {
+   "date": "2026-12-07",
+   "note": "14-day IG (refreshed today): the EN post-time change worked. 6 Dec EN posted 08:06Z: 115 views/101 reach and 7.8s avg watch at ~20h, vs 65-69 views and 4.5-5.0s for the 4th and 5th posted 06:34-06:36Z with the same voice, length and hook family. Across all distributed EN reels, 06:32-06:36Z slots average ~80 views and 08:04-08:16Z ~119. ML 6 Dec (09:41Z) returned all zeros at ~18h, the same insights gap seen on the 18th and 28th ML; recheck tomorrow before reading anything into it (5th ML: 161 views, 4th: 368). Apply today: change nothing (EN ~08:05Z with YT, ML ~09:40Z, Orus, named-person curiosity hook with a concrete payoff, ~43s spoken); the only variable is the rotation's topic type (dua, Qur'anic). YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
   }
  ]
 }
