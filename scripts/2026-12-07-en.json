@@ -1,0 +1,68 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "ilm",
+ "end_bg": 16,
+ "endcard": "Save this and say it before you study",
+ "save": {
+  "ar": "رَّبِّ زِدْنِى عِلْمًا",
+  "tr": "“My Lord, increase me in knowledge.”",
+  "ref": "Qur'an 20 : 114"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, loved learning so much, Allah told him to slow down. Then He gave him a three-word dua.",
+   "cap": "The Prophet ﷺ loved learning so much, Allah told him to slow down. Then He gave him a three-word dua.",
+   "bg": 10
+  },
+  {
+   "say": "Ibn Kathir explains: whenever Jibril recited a verse to him, he would say it along with him, eager to memorize it.",
+   "cap": "Ibn Kathir: whenever Jibril recited a verse, he would say it along with him, eager to memorize it.",
+   "bg": 11
+  },
+  {
+   "say": "So Allah said: Do not hasten with the Qur'an before its revelation is completed to you, and say, My Lord, increase me in knowledge.",
+   "scene": "v1",
+   "cap": "“Do not hasten with the Qur’ān before its revelation is completed to you, and say, ‘My Lord, increase me in knowledge.’”",
+   "bg": 12
+  },
+  {
+   "say": "Al-Sa'di explains: his haste showed his complete love of knowledge, so Allah commanded him to ask for more.",
+   "cap": "Al-Sa'di: his haste showed his complete love of knowledge, so Allah commanded him to ask for more.",
+   "bg": 13
+  },
+  {
+   "say": "Ibn Uyaynah said, as Ibn Kathir records: he never stopped increasing in knowledge until Allah took him.",
+   "cap": "Ibn Uyaynah (in Ibn Kathir): he never stopped increasing in knowledge until Allah took him.",
+   "bg": 14
+  },
+  {
+   "say": "So before you open a book, ask Him first: My Lord, increase me in knowledge.",
+   "scene": "v2",
+   "cap": "Before you open a book, ask Him first: “My Lord, increase me in knowledge.”",
+   "bg": 15
+  },
+  {
+   "say": "Save this, and send it to someone who is studying right now.",
+   "cap": "Save this & send it to someone who is studying right now 🤍",
+   "pause": 0.3,
+   "bg": 15
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "وَلَا تَعْجَلْ بِٱلْقُرْءَانِ\nمِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ\nوَقُل رَّبِّ زِدْنِى عِلْمًا",
+   "tr": "“…And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, ‘My Lord, increase me in knowledge.’”",
+   "ref": "Qur'an 20 : 114"
+  },
+  "v2": {
+   "ar": "رَّبِّ زِدْنِى عِلْمًا",
+   "tr": "“My Lord, increase me in knowledge.”",
+   "ref": "Qur'an 20 : 114"
+  }
+ },
+ "card_hold": false
+}

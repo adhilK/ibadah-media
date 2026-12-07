@@ -219,7 +219,7 @@ window.renderAt=function(t){
   once('hook',h.text,v=>{hd.textContent=v;fit(hd,ml?82:104,40,888,560)});
   hd.style.opacity=hk;hd.style.transform=`translateY(${(1-hk)*30}px)`;hd.style.filter=`blur(${(1-hk)*8}px)`;
   const S=TL.scenes,span=S.length?[S[0].start,S[S.length-1].end]:[-9,-9],inS=t>=span[0]-.2&&t<span[1]+.2;
-  const pre=TL.hook_on_card?1.8:0,ca=fade(t,span[0]-pre,span[1],.8);$('card').style.opacity=ca;$('card').style.transform=`translateY(${(1-ca)*40}px)`;
+  const pre=TL.hook_on_card?1.8:0,ca=TL.card_hold===false?Math.max(...S.map((x,i)=>fade(t,x.start-(i?0:pre),x.end,.8))):fade(t,span[0]-pre,span[1],.8);$('card').style.opacity=ca;$('card').style.transform=`translateY(${(1-ca)*40}px)`;
   const draw=ease((t-span[0]+pre)/1.8);
   for(const id of['archA','archB']){const L=$(id).getTotalLength();$(id).style.strokeDasharray=L;$(id).style.strokeDashoffset=L*(1-draw)}
   $('glassP').style.opacity=ease((t-span[0]+pre)/1.2);$('star').style.opacity=ease((t-span[0]+pre-1.2)/.6);

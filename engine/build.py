@@ -290,9 +290,12 @@ def main(d):
     for j, k in enumerate(keys):
         a, b = spans[k]
         a = (0.0 if S["lines"][0].get("scene") else a - .3) if j == 0 else a
-        b = spans[keys[j + 1]][0] if j + 1 < len(keys) else b + .6
+        # a card stays up until the next card, unless the script sets "card_hold": false (then it leaves after its
+        # own line, so the theme's scene shows under the caption lines in between; 2026-12-07)
+        hold = S.get("card_hold", True)
+        b = spans[keys[j + 1]][0] if (j + 1 < len(keys) and hold) else b + .6
         scenes.append({"start": round(a, 3), "end": round(b, 3), **S["scenes"][k]})
-    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "theme": S.get("theme"),
+    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"),
           "logo": (ROOT.parent / "brand" / ("logo-daily-gold.png" if lang == "en" else "logo-malayalam-gold.png")).as_uri()}
     (d / "timeline.json").write_text(json.dumps(TL, ensure_ascii=False, indent=1))
     render(d, TL)
