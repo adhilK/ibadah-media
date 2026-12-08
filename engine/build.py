@@ -17,7 +17,7 @@ VOICES = {  # override per script with "voice"
 FALLBACK = {"en": "en-US-Neural2-D", "ml": "ml-IN-Wavenet-D", "ar": "ar-XA-Wavenet-B"}
 # Arabic dhikr/dua phrases inside English lines are spoken by a native Arabic voice (Adhil, 2026-11-30: Kokoro
 # mangled SubhanAllah/Alhamdulillah). Same free Chirp 3 HD tier as Malayalam. Never used for Qur'an recitation.
-AR_VOICE = {"languageCode": "ar-XA", "name": "ar-XA-Chirp3-HD-Charon", "rate": 0.9}
+AR_VOICE = {"languageCode": "ar-XA", "name": "ar-XA-Chirp3-HD-Orus", "rate": 0.9}
 # Transliterations written in an English `say` line -> Arabic text the Arabic voice reads. Matched as whole words,
 # case-insensitive. For anything else, write {{Arabic text}} in `say` (and give the line a `cap`).
 ARABIC_SAY = {

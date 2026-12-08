@@ -1,0 +1,78 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "makhraj",
+ "end_bg": 18,
+ "endcard": "Save this for the day you can't see a way out",
+ "save": {
+  "ar": "وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا\nوَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+  "tr": "“And whoever fears Allāh - He will make for him a way out. And will provide for him from where he does not expect.”",
+  "ref": "Qur'an 65 : 2–3"
+ },
+ "lines": [
+  {
+   "say": "Ibn Mas'ud called it the greatest verse of relief in the Qur'an. And it sits among the verses on divorce.",
+   "bg": 10
+  },
+  {
+   "say": "And whoever fears Allah, He will make for him a way out, and will provide for him from where he does not expect.",
+   "scene": "v1",
+   "cap": "“…And whoever fears Allāh - He will make for him a way out. And will provide for him from where he does not expect.”",
+   "bg": 12
+  },
+  {
+   "say": "Ibn Kathir: whoever obeys Allah and avoids what He forbids, Allah gives him a way out from every difficulty.",
+   "cap": "Ibn Kathir: whoever obeys Allah and avoids what He forbids, Allah gives him a way out from every difficulty.",
+   "bg": 13
+  },
+  {
+   "say": "Al-Sa'di: it came about divorce, but it holds for everyone who fears Allah, in every hardship.",
+   "cap": "Al-Sa'di: it came in the context of divorce, but it holds for everyone who fears Allah, in every hardship.",
+   "bg": 14
+  },
+  {
+   "say": "And whoever relies upon Allah, then He is sufficient for him.",
+   "scene": "v2",
+   "cap": "“…And whoever relies upon Allāh - then He is sufficient for him.”",
+   "bg": 15
+  },
+  {
+   "say": "So why does it sometimes take long? Al-Sa'di: Allah's wisdom may delay it to its proper time.",
+   "cap": "Why does it sometimes take long? Al-Sa'di: Allah's wisdom may delay it to its proper time.",
+   "bg": 16
+  },
+  {
+   "say": "Allah has already set for everything a decreed extent.",
+   "scene": "v3",
+   "cap": "“…Allāh has already set for everything a [decreed] extent.”",
+   "bg": 16
+  },
+  {
+   "say": "Save this for the day you can't see a way out.",
+   "cap": "Save this for the day you can't see a way out 🤍",
+   "pause": 0.3,
+   "bg": 17
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا\nوَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+   "tr": "“…And whoever fears Allāh - He will make for him a way out. And will provide for him from where he does not expect.”",
+   "ref": "Qur'an 65 : 2–3"
+  },
+  "v2": {
+   "ar": "وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ",
+   "tr": "“…And whoever relies upon Allāh - then He is sufficient for him.”",
+   "ref": "Qur'an 65 : 3"
+  },
+  "v3": {
+   "ar": "قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+   "tr": "“…Allāh has already set for everything a [decreed] extent.”",
+   "ref": "Qur'an 65 : 3"
+  }
+ },
+ "card_hold": false
+}
