@@ -1317,13 +1317,16 @@
     "islam",
     "shorts"
    ],
-   "status": "IG EN 08:05Z, YT EN+ML ~08:08Z posted; IG ML scheduled ~11:05Z",
+   "status": "published: IG EN 08:05Z, YT EN+ML ~08:08Z, IG ML 11:05Z",
    "en_media_id": "17925083556465618",
    "en_url": "https://www.instagram.com/reel/DgriJrJhPAE/",
    "posted_utc_en": "2026-12-08T08:05:26Z",
    "yt_en_id": "pv7b8SZEG1o",
    "yt_ml_id": "POVMUs3ckrU",
-   "posted_utc_yt": "2026-12-08T~08:08Z"
+   "posted_utc_yt": "2026-12-08T~08:08Z",
+   "ml_media_id": "18379815967246555",
+   "ml_url": "https://www.instagram.com/reel/Dgr2t9Wwnvj/",
+   "posted_utc_ml": "2026-12-08T11:05:28Z"
   }
  ],
  "learnings": [
