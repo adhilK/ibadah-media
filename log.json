@@ -12,7 +12,6 @@
    "ml_url": "https://www.instagram.com/reel/Df1y6G2EY_o/",
    "posted_utc": "2026-11-17T11:13",
    "metrics": {
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 115,
@@ -29,14 +28,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 17509
     },
-    "yt_en": {
-     "views": 20,
-     "likes": 0
-    },
-    "yt_ml": {
-     "views": 1539,
-     "likes": 39
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    },
    "yt_en_id": "_xzaY7EzZ6Y",
    "yt_ml_id": "zOH3G2-hKfM",
@@ -61,7 +53,6 @@
    "yt_en_id": "P7WnXWWnjKs",
    "yt_ml_id": "kzI18OlsZaA",
    "metrics": {
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 122,
      "reach": 103,
@@ -78,14 +69,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "yt_en": {
-     "views": 65,
-     "likes": 12
-    },
-    "yt_ml": {
-     "views": 1193,
-     "likes": 18
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -112,7 +96,6 @@
    "yt_en_id": "MEgFAt5TKwQ",
    "yt_ml_id": "55dpYloBSCk",
    "metrics": {
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 1,
      "reach": 2,
@@ -129,14 +112,7 @@
      "total_interactions": 5,
      "avg_watch_ms": 5080
     },
-    "yt_en": {
-     "views": 19,
-     "likes": 0
-    },
-    "yt_ml": {
-     "views": 1313,
-     "likes": 29
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -162,7 +138,6 @@
    "yt_en_id": "fI0AS8AGnro",
    "yt_ml_id": "K-YOtIHRSKg",
    "metrics": {
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 2,
      "reach": 2,
@@ -179,14 +154,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 4680
     },
-    "yt_en": {
-     "views": 12,
-     "likes": 0
-    },
-    "yt_ml": {
-     "views": 2023,
-     "likes": 45
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -213,7 +181,6 @@
    "yt_ml_id": "gy0BsHgMGPI",
    "yt_en_title": "Think Your Sins Are Too Many for Allah to Forgive? | Qur'an 39:53 #Shorts",
    "metrics": {
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
     "en": {
      "views": 129,
      "reach": 109,
@@ -230,14 +197,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 1800
     },
-    "yt_en": {
-     "views": 487,
-     "likes": 47
-    },
-    "yt_ml": {
-     "views": 1190,
-     "likes": 17
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -285,15 +245,7 @@
      "total_interactions": 4,
      "avg_watch_ms": 3308
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
-    "yt_en": {
-     "views": 367,
-     "likes": 26
-    },
-    "yt_ml": {
-     "views": 916,
-     "likes": 12
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -342,15 +294,7 @@
      "total_interactions": 7,
      "avg_watch_ms": 3330
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)",
-    "yt_en": {
-     "views": 70,
-     "likes": 4
-    },
-    "yt_ml": {
-     "views": 157,
-     "likes": 4
-    }
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -391,10 +335,6 @@
      "total_interactions": 12,
      "avg_watch_ms": 6400
     },
-    "yt_en": {
-     "views": 114,
-     "likes": 11
-    },
     "ml": {
      "views": 142,
      "reach": 121,
@@ -403,11 +343,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 5713
     },
-    "yt_ml": {
-     "views": 190,
-     "likes": 6
-    },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -454,7 +390,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 6849
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -530,7 +466,7 @@
      "total_interactions": 6,
      "avg_watch_ms": 4767
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -579,7 +515,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 7550
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -658,7 +594,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -911,7 +847,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 5808
     },
-    "checked": "2026-12-04 (IG via API; YT 403 quotaExceeded again, YT numbers are from the last successful pull)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -993,7 +929,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 8242
     },
-    "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -1073,7 +1009,7 @@
      "total_interactions": 16,
      "avg_watch_ms": 7287
     },
-    "checked": "2026-12-06 (IG via API; YT 403 quotaExceeded again)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -1157,7 +1093,7 @@
      "total_interactions": 3,
      "avg_watch_ms": 4773
     },
-    "checked": "2026-12-07 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
    }
   },
   {
@@ -1224,12 +1160,12 @@
    "posted_utc_ml": "2026-12-06T09:41:11Z",
    "metrics": {
     "en": {
-     "views": 115,
-     "reach": 101,
+     "views": 116,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 7815
+     "avg_watch_ms": 7753
     },
     "ml": {
      "views": 0,
@@ -1239,7 +1175,8 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-07 ~03:50Z (IG via API at ~20h EN / ~18h ML; ML returned all zeros, as the 18th and 28th ML did in later pulls, likely an insights gap rather than real zero; YT 403 quotaExceeded again)"
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)",
+    "ml_note": "0 views AND 0 likes (like_count checked) - not distributed, not an insights gap"
    }
   },
   {
@@ -1305,7 +1242,82 @@
    "posted_utc_yt": "2026-12-07T~08:07Z",
    "ml_media_id": "18105861692418737",
    "ml_url": "https://www.instagram.com/reel/DgpITvmqcdY/",
-   "posted_utc_ml": "2026-12-07T09:41:30Z"
+   "posted_utc_ml": "2026-12-07T09:41:30Z",
+   "metrics": {
+    "en": {
+     "views": 123,
+     "reach": 101,
+     "saved": 4,
+     "shares": 1,
+     "total_interactions": 12,
+     "avg_watch_ms": 8633
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)",
+    "ml_note": "0 views AND 0 likes (like_count checked) - not distributed, not an insights gap"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "type": "ayah",
+   "topic": "'Whoever fears Allah, He will make for him a way out, and will provide for him from where he does not expect... whoever relies upon Allah, He is sufficient for him' (Qur'an 65:2-3), Ibn Mas'ud's 'greatest verse of relief'",
+   "rotation_note": "Rotation: ayah after the 7th's dua_adhkar. 65:2-3 not used in the last 60 days (earlier ayahs: 94:5-6, 39:53-54, 13:28, 2:186/40:60, 2:152/14:7, 26:88-89, 2:286, 99:7). No hadith used, so sunnah.com/dorar.net were not needed.",
+   "source": "Opened today via api.quran.com v4: Qur'an 65:2-3 (Uthmani; Saheeh International id 20, footnote marker removed (footnote 197564: 'i.e., relief from distress'); Malayalam id 37 Cheriyamundam & Parappoor, chillu normalised). Tafsir Ibn Kathir (Abridged, tafsir 169, 65:2-3): 'whoever has Taqwa of Allah in what He has commanded and avoids what He has forbidden, then Allah will make a way out for him from every difficulty and will provide for him from resources he never anticipated'; 'Ibn Abi Hatim recorded that Abdullah bin Mas'ud said ... The greatest Ayah in the Qur'an that contains relief is, (And whosoever has Taqwa of Allah, He will make a way for him to get out.)'. Tafsir al-Sa'di (tafsir 91) on 65:2: 'والآية، وإن كانت في سياق الطلاق والرجعة، فإن العبرة بعموم اللفظ، فكل من اتقى الله ... يجعل له فرجًا ومخرجًا من كل شدة ومشقة'; on 65:3: 'ولكن ربما أن الحكمة الإلهية اقتضت تأخيره إلى الوقت المناسب له ... قد جعل الله لكل شيء قدرا أي: وقتًا ومقدارًا'. Left out: the Ibn Abbas 'O boy' hadith Ibn Kathir quotes from Ahmad/Tirmidhi (not opened on sunnah.com today).",
+   "hook": {
+    "en": "Ibn Mas'ud called it the greatest verse of relief in the Qur'an. And it sits among the verses on divorce.",
+    "ml": "ഇബ്നു മസ്ഊദ് (റ) പറഞ്ഞു: ഖുർആനിലെ ഏറ്റവും വലിയ ആശ്വാസത്തിന്റെ ആയത്ത് ഇതാണ്. അതുള്ളതോ, ത്വലാഖിന്റെ ആയത്തുകൾക്കിടയിൽ."
+   },
+   "hook_style": "named-person curiosity hook with a surprising payoff (where the verse sits), kept",
+   "len_s": {
+    "en": 51.2,
+    "ml": 52.2
+   },
+   "spoken_s": {
+    "en": 45.8,
+    "ml": 46.9
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -15.8/-16.4 LUFS. engine AR_VOICE switched from Charon to ar-XA-Chirp3-HD-Orus to match the task's voice rule (unused today). No speech-to-text here, so 'Ibn Mas'ud', 'Ibn Kathir', 'Al-Sa'di' in the English voice are not machine-checked.",
+   "motion": "Theme 'makhraj' (engine/themes/makhraj.glsl): a narrow rock gorge at night with a sliver of sky. NEW motions: 'the opening' - on 'He will make for him a way out' the far walls part, a gold light rises in the gap and a path of light runs to the viewer; 'unexpected provision' - on 'from where he does not expect' gold specks fall from the sky seam above, not from the gap; 'flowing path' - light pulses down the path (Ibn Kathir); 'side paths' - faint branches join the path (al-Sa'di: for everyone, every hardship); 'enough' - a canopy ring of light settles over the path on 'He is sufficient for him'; 'measured dawn' - the sky warms in four even steps, each with a soft pulse, on 'Allah's wisdom may delay it... a decreed extent'; end: dawn through the open gap, motes.",
+   "visual_variant": "ML uses 'makhraj_ml' (mirrored, emerald night, horizon lower; opening retimed to the Malayalam narration).",
+   "posting_plan": "EN IG ~08:05Z with YT EN+ML; IG ML ~11:05Z (learning: restore the ~3h gap after two undistributed ML reels).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-08/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-08/ibadah-malayalam.mp4"
+   },
+   "caption_en": "Ibn Mas'ud called it the greatest verse of relief in the Qur'an. And it sits among the verses on divorce. 🤍\n\n\"And whoever fears Allāh - He will make for him a way out. And will provide for him from where he does not expect. And whoever relies upon Allāh - then He is sufficient for him. Indeed, Allāh will accomplish His purpose. Allāh has already set for everything a [decreed] extent.\" (Qur'an 65:2-3, Saheeh International)\n\nIbn Kathir explains: whoever fears Allah in what He commanded and avoids what He forbade, Allah makes a way out for him from every difficulty and provides for him from where he never expected. He records that Ibn Mas'ud called this the greatest verse of relief in the Qur'an.\n\nAl-Sa'di explains: the verse came in the context of divorce, but its lesson is general. Whoever fears Allah, Allah gives him relief and a way out from every hardship. And if it seems delayed, Allah's wisdom may be holding it for its proper time, because Allah has set for everything a time and a measure.\n\nIf you can't see the way out yet, it may not be its time yet.\n\nSave this for the day you can't see a way out, and send it to someone who needs it.\n\n#islamicreminder #quran #tawakkul #tafsir #islam #hope",
+   "caption_ml": "ഇബ്നു മസ്ഊദ് (റ) പറഞ്ഞു: ഖുർആനിലെ ഏറ്റവും വലിയ ആശ്വാസത്തിന്റെ ആയത്ത് ഇതാണ്. അതുള്ളതോ, ത്വലാഖിന്റെ ആയത്തുകൾക്കിടയിൽ. 🤍\n\n\"അല്ലാഹുവെ വല്ലവനും സൂക്ഷിക്കുന്ന പക്ഷം അല്ലാഹു അവന്നൊരു പോംവഴി ഉണ്ടാക്കികൊടുക്കുകയും, അവൻ കണക്കാക്കാത്ത വിധത്തിൽ അവന്ന് ഉപജീവനം നൽകുകയും ചെയ്യുന്നതാണ്‌. വല്ലവനും അല്ലാഹുവിൽ ഭരമേൽപിക്കുന്ന പക്ഷം അവന്ന് അല്ലാഹു തന്നെ മതിയാകുന്നതാണ്‌. തീർച്ചയായും അല്ലാഹു തന്റെ കാര്യം പ്രാപിക്കുന്നവനാകുന്നു. ഓരോ കാര്യത്തിനും അല്ലാഹു ഒരു ക്രമം ഏർപെടുത്തിയിട്ടുണ്ട്‌.\" (ഖുർആൻ 65:2-3)\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: അല്ലാഹു കൽപ്പിച്ചത് ചെയ്യുകയും വിലക്കിയത് ഉപേക്ഷിക്കുകയും ചെയ്യുന്നവന്, എല്ലാ പ്രയാസത്തിൽ നിന്നും അല്ലാഹു ഒരു വഴി തുറക്കും, പ്രതീക്ഷിക്കാത്തിടത്തു നിന്ന് ഉപജീവനം നൽകും. ഇത് ഖുർആനിലെ ഏറ്റവും വലിയ ആശ്വാസത്തിന്റെ ആയത്താണെന്ന് ഇബ്നു മസ്ഊദ് (റ) പറഞ്ഞതായി അദ്ദേഹം ഉദ്ധരിക്കുന്നു.\n\nശൈഖ് സഅ്ദി വിശദീകരിക്കുന്നു: ആയത്ത് ത്വലാഖിന്റെ സന്ദർഭത്തിലാണ്, പക്ഷേ പാഠം എല്ലാവർക്കുമുള്ളതാണ്. അല്ലാഹുവെ സൂക്ഷിക്കുന്നവന് എല്ലാ പ്രയാസത്തിൽ നിന്നും അല്ലാഹു ആശ്വാസവും വഴിയും നൽകും. അത് വൈകുന്നതായി തോന്നിയാൽ, അല്ലാഹുവിന്റെ ഹിക്മത്ത് അതിനെ അനുയോജ്യമായ സമയത്തേക്ക് വെച്ചതാകാം. ഓരോ കാര്യത്തിനും അല്ലാഹു ഒരു സമയവും അളവും നിശ്ചയിച്ചിട്ടുണ്ട്.\n\nവഴി ഇതുവരെ കാണുന്നില്ലെങ്കിൽ, അതിന്റെ സമയം ആയിട്ടില്ലായിരിക്കാം.\n\nവഴി കാണാത്ത ദിവസത്തേക്ക് ഇത് സേവ് ചെയ്യൂ, ആവശ്യമുള്ള ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #tawakkul #islamicreminder #tafsir",
+   "yt_en_title": "The Greatest Verse of Relief in the Qur'an | Qur'an 65:2-3 #Shorts",
+   "yt_ml_title": "ഖുർആനിലെ ഏറ്റവും വലിയ ആശ്വാസത്തിന്റെ ആയത്ത് | ഖുർആൻ 65:2-3 | Malayalam #Shorts",
+   "yt_en_description": "Ibn Mas'ud called it the greatest verse of relief in the Qur'an. And it sits among the verses on divorce. 🤍\n\n\"And whoever fears Allāh - He will make for him a way out. And will provide for him from where he does not expect. And whoever relies upon Allāh - then He is sufficient for him. Indeed, Allāh will accomplish His purpose. Allāh has already set for everything a [decreed] extent.\" (Qur'an 65:2-3, Saheeh International)\n\nIbn Kathir explains: whoever fears Allah in what He commanded and avoids what He forbade, Allah makes a way out for him from every difficulty and provides for him from where he never expected. He records that Ibn Mas'ud called this the greatest verse of relief in the Qur'an.\n\nAl-Sa'di explains: the verse came in the context of divorce, but its lesson is general. Whoever fears Allah, Allah gives him relief and a way out from every hardship. And if it seems delayed, Allah's wisdom may be holding it for its proper time, because Allah has set for everything a time and a measure.\n\nIf you can't see the way out yet, it may not be its time yet.\n\nSave this for the day you can't see a way out, and send it to someone who needs it.\n\n#islamicreminder #quran #tawakkul #tafsir #islam #hope\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ഇബ്നു മസ്ഊദ് (റ) പറഞ്ഞു: ഖുർആനിലെ ഏറ്റവും വലിയ ആശ്വാസത്തിന്റെ ആയത്ത് ഇതാണ്. അതുള്ളതോ, ത്വലാഖിന്റെ ആയത്തുകൾക്കിടയിൽ. 🤍\n\n\"അല്ലാഹുവെ വല്ലവനും സൂക്ഷിക്കുന്ന പക്ഷം അല്ലാഹു അവന്നൊരു പോംവഴി ഉണ്ടാക്കികൊടുക്കുകയും, അവൻ കണക്കാക്കാത്ത വിധത്തിൽ അവന്ന് ഉപജീവനം നൽകുകയും ചെയ്യുന്നതാണ്‌. വല്ലവനും അല്ലാഹുവിൽ ഭരമേൽപിക്കുന്ന പക്ഷം അവന്ന് അല്ലാഹു തന്നെ മതിയാകുന്നതാണ്‌. തീർച്ചയായും അല്ലാഹു തന്റെ കാര്യം പ്രാപിക്കുന്നവനാകുന്നു. ഓരോ കാര്യത്തിനും അല്ലാഹു ഒരു ക്രമം ഏർപെടുത്തിയിട്ടുണ്ട്‌.\" (ഖുർആൻ 65:2-3)\n\nഇബ്നു കസീർ വിശദീകരിക്കുന്നു: അല്ലാഹു കൽപ്പിച്ചത് ചെയ്യുകയും വിലക്കിയത് ഉപേക്ഷിക്കുകയും ചെയ്യുന്നവന്, എല്ലാ പ്രയാസത്തിൽ നിന്നും അല്ലാഹു ഒരു വഴി തുറക്കും, പ്രതീക്ഷിക്കാത്തിടത്തു നിന്ന് ഉപജീവനം നൽകും. ഇത് ഖുർആനിലെ ഏറ്റവും വലിയ ആശ്വാസത്തിന്റെ ആയത്താണെന്ന് ഇബ്നു മസ്ഊദ് (റ) പറഞ്ഞതായി അദ്ദേഹം ഉദ്ധരിക്കുന്നു.\n\nശൈഖ് സഅ്ദി വിശദീകരിക്കുന്നു: ആയത്ത് ത്വലാഖിന്റെ സന്ദർഭത്തിലാണ്, പക്ഷേ പാഠം എല്ലാവർക്കുമുള്ളതാണ്. അല്ലാഹുവെ സൂക്ഷിക്കുന്നവന് എല്ലാ പ്രയാസത്തിൽ നിന്നും അല്ലാഹു ആശ്വാസവും വഴിയും നൽകും. അത് വൈകുന്നതായി തോന്നിയാൽ, അല്ലാഹുവിന്റെ ഹിക്മത്ത് അതിനെ അനുയോജ്യമായ സമയത്തേക്ക് വെച്ചതാകാം. ഓരോ കാര്യത്തിനും അല്ലാഹു ഒരു സമയവും അളവും നിശ്ചയിച്ചിട്ടുണ്ട്.\n\nവഴി ഇതുവരെ കാണുന്നില്ലെങ്കിൽ, അതിന്റെ സമയം ആയിട്ടില്ലായിരിക്കാം.\n\nവഴി കാണാത്ത ദിവസത്തേക്ക് ഇത് സേവ് ചെയ്യൂ, ആവശ്യമുള്ള ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #tawakkul #islamicreminder #tafsir\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "islamic reminder",
+    "quran",
+    "tawakkul",
+    "way out",
+    "surah talaq",
+    "tafsir",
+    "ibn kathir",
+    "islam",
+    "shorts"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "islamic malayalam",
+    "quran malayalam",
+    "tawakkul",
+    "surah talaq",
+    "islam",
+    "shorts"
+   ],
+   "status": "rendered; publishing scheduled (EN+YT ~08:05Z, ML ~11:05Z)"
   }
  ],
  "learnings": [
@@ -1420,6 +1432,10 @@
   {
    "date": "2026-12-07",
    "note": "14-day IG (refreshed today): the EN post-time change worked. 6 Dec EN posted 08:06Z: 115 views/101 reach and 7.8s avg watch at ~20h, vs 65-69 views and 4.5-5.0s for the 4th and 5th posted 06:34-06:36Z with the same voice, length and hook family. Across all distributed EN reels, 06:32-06:36Z slots average ~80 views and 08:04-08:16Z ~119. ML 6 Dec (09:41Z) returned all zeros at ~18h, the same insights gap seen on the 18th and 28th ML; recheck tomorrow before reading anything into it (5th ML: 161 views, 4th: 368). Apply today: change nothing (EN ~08:05Z with YT, ML ~09:40Z, Orus, named-person curiosity hook with a concrete payoff, ~43s spoken); the only variable is the rotation's topic type (dua, Qur'anic). YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
+  },
+  {
+   "date": "2026-12-08",
+   "note": "14-day IG (refreshed today): EN held at the 08:05Z slot. 7 Dec EN (dua 20:114, named-person hook) 123 views/101 reach, 8.6s avg watch, 4 saves (most saves of any EN reel), 12 interactions at ~20h; 6 Dec EN now 116/7.8s. Since the move to 08:05Z both EN reels beat every 06:3xZ reel. ML problem: 6 Dec (09:41Z, ~42h) and 7 Dec (09:41Z, ~18h) are both 0 views/0 reach AND 0 likes, so they were not distributed at all (not an insights lag); 28 Nov ML was the same. ML did well on 3-5 Dec when posted ~3h after EN (EN 06:35Z, ML 09:41Z); since EN moved to 08:05Z the gap shrank to ~1.5h and both ML reels got nothing. Apply today (one variable, ML only): restore the ~3h gap, post IG ML at ~11:05Z; keep EN 08:05Z with YT, Orus, named-person curiosity hook ('Ibn Mas'ud called it the greatest verse of relief in the Qur'an'), card_hold false. Spoken length ran a bit long (EN 45.8s, ML 46.9s). Flagged to Adhil: check @ibadah.malayalam Account Status in the app for a restriction. YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
   }
  ]
 }
