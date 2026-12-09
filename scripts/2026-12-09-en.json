@@ -1,0 +1,78 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "qurb",
+ "end_bg": 18,
+ "endcard": "Save this for the days you feel far",
+ "save": {
+  "ar": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي\nوَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
+  "tr": "“I am just as My slave thinks I am… and if he comes to Me walking, I go to him running.”",
+  "ref": "Sahih al-Bukhari 7405"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, told us what Allah does when you take one small step towards Him.",
+   "cap": "The Prophet ﷺ told us what Allah does when you take one small step towards Him.",
+   "bg": 10
+  },
+  {
+   "say": "Allah says: I am just as My slave thinks I am, and I am with him if he remembers Me.",
+   "scene": "h1",
+   "cap": "“I am just as My slave thinks I am… and I am with him if he remembers Me…”",
+   "bg": 11
+  },
+  {
+   "say": "If he remembers Me in himself, I too remember him in Myself. If he remembers Me in a group of people, I remember him in a group that is better than they.",
+   "cap": "If he remembers Me in himself, I too remember him in Myself. In a group of people, I remember him in a group that is better than they.",
+   "bg": 12
+  },
+  {
+   "say": "If he comes one span nearer to Me, I go one cubit nearer to him. If he comes one cubit nearer, I go a distance of two outstretched arms.",
+   "scene": "h2",
+   "cap": "“…if he comes one span nearer to Me, I go one cubit nearer to him … if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him…”",
+   "bg": 13
+  },
+  {
+   "say": "And if he comes to Me walking, I go to him running.",
+   "scene": "h3",
+   "cap": "“…and if he comes to Me walking, I go to him running.”",
+   "bg": 14
+  },
+  {
+   "say": "Your step is always small. His answer is always bigger.",
+   "bg": 15
+  },
+  {
+   "say": "So think well of Allah, and take one small step towards Him today. Even one SubhanAllah.",
+   "cap": "So think well of Allah, and take one small step towards Him today. Even one SubhanAllah.",
+   "bg": 16
+  },
+  {
+   "say": "Save this, and send it to someone who feels too far from Allah.",
+   "cap": "Save & send this to someone who feels too far from Allah 🤍",
+   "pause": 0.3,
+   "bg": 17
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي\nوَأَنَا مَعَهُ إِذَا ذَكَرَنِي",
+   "tr": "“I am just as My slave thinks I am… and I am with him if he remembers Me…”",
+   "ref": "Sahih al-Bukhari 7405"
+  },
+  "h2": {
+   "ar": "وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ\nتَقَرَّبْتُ إِلَيْهِ ذِرَاعًا",
+   "tr": "“…if he comes one span nearer to Me, I go one cubit nearer to him…”",
+   "ref": "Sahih al-Bukhari 7405"
+  },
+  "h3": {
+   "ar": "وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
+   "tr": "“…and if he comes to Me walking, I go to him running.”",
+   "ref": "Sahih al-Bukhari 7405"
+  }
+ },
+ "card_hold": false
+}

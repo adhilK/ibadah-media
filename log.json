@@ -375,12 +375,12 @@
    "ml_url": "https://www.instagram.com/reel/DgKOW5ZgEy1/",
    "metrics": {
     "en": {
-     "views": 66,
-     "reach": 57,
+     "views": 67,
+     "reach": 58,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "avg_watch_ms": 3146
+     "avg_watch_ms": 3100
     },
     "ml": {
      "views": 134,
@@ -388,9 +388,13 @@
      "saved": 1,
      "shares": 0,
      "total_interactions": 2,
-     "avg_watch_ms": 6849
+     "avg_watch_ms": 6800
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 89,
+     "ml_views": 265
+    }
    }
   },
   {
@@ -451,12 +455,12 @@
    "posted_utc_ml": "2026-11-26T11:12",
    "metrics": {
     "en": {
-     "views": 112,
-     "reach": 104,
+     "views": 113,
+     "reach": 105,
      "saved": 1,
      "shares": 3,
      "total_interactions": 11,
-     "avg_watch_ms": 6113
+     "avg_watch_ms": 6100
     },
     "ml": {
      "views": 134,
@@ -464,9 +468,13 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 4767
+     "avg_watch_ms": 4800
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 255,
+     "ml_views": 1247
+    }
    }
   },
   {
@@ -500,12 +508,12 @@
    "ml_url": "https://www.instagram.com/reel/DgP574nBumK/",
    "metrics": {
     "en": {
-     "views": 108,
-     "reach": 103,
+     "views": 110,
+     "reach": 104,
      "saved": 1,
      "shares": 0,
      "total_interactions": 10,
-     "avg_watch_ms": 4505
+     "avg_watch_ms": 4500
     },
     "ml": {
      "views": 142,
@@ -513,9 +521,13 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 11,
-     "avg_watch_ms": 7550
+     "avg_watch_ms": 7500
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 707,
+     "ml_views": 1432
+    }
    }
   },
   {
@@ -579,12 +591,12 @@
    "posted_utc_ml": "2026-11-28T09:54:46Z",
    "metrics": {
     "en": {
-     "views": 118,
-     "reach": 99,
+     "views": 120,
+     "reach": 100,
      "saved": 1,
      "shares": 0,
      "total_interactions": 4,
-     "avg_watch_ms": 4879
+     "avg_watch_ms": 4900
     },
     "ml": {
      "views": 0,
@@ -594,7 +606,11 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 188,
+     "ml_views": 145
+    }
    }
   },
   {
@@ -832,12 +848,12 @@
    "posted_utc_ml": "2026-12-02T07:16",
    "metrics": {
     "en": {
-     "views": 32,
-     "reach": 25,
+     "views": 33,
+     "reach": 26,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 2662
+     "avg_watch_ms": 2600
     },
     "ml": {
      "views": 122,
@@ -845,9 +861,13 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 2,
-     "avg_watch_ms": 5808
+     "avg_watch_ms": 5800
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 561,
+     "ml_views": 1055
+    }
    }
   },
   {
@@ -914,12 +934,12 @@
    "posted_utc_ml": "2026-12-03T09:41:34Z",
    "metrics": {
     "en": {
-     "views": 119,
-     "reach": 106,
+     "views": 120,
+     "reach": 107,
      "saved": 2,
      "shares": 0,
      "total_interactions": 9,
-     "avg_watch_ms": 10485
+     "avg_watch_ms": 10400
     },
     "ml": {
      "views": 144,
@@ -927,9 +947,13 @@
      "saved": 0,
      "shares": 1,
      "total_interactions": 11,
-     "avg_watch_ms": 8242
+     "avg_watch_ms": 8200
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 34,
+     "ml_views": 3582
+    }
    }
   },
   {
@@ -994,12 +1018,12 @@
    "posted_utc_ml": "2026-12-04T09:41",
    "metrics": {
     "en": {
-     "views": 69,
-     "reach": 57,
+     "views": 70,
+     "reach": 58,
      "saved": 0,
      "shares": 0,
      "total_interactions": 4,
-     "avg_watch_ms": 4527
+     "avg_watch_ms": 4500
     },
     "ml": {
      "views": 368,
@@ -1007,9 +1031,13 @@
      "saved": 4,
      "shares": 1,
      "total_interactions": 16,
-     "avg_watch_ms": 7287
+     "avg_watch_ms": 7300
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 124,
+     "ml_views": 1039
+    }
    }
   },
   {
@@ -1078,12 +1106,12 @@
    "posted_utc_ml": "2026-12-05T09:39:27Z",
    "metrics": {
     "en": {
-     "views": 67,
-     "reach": 62,
+     "views": 69,
+     "reach": 64,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "avg_watch_ms": 4777
+     "avg_watch_ms": 4700
     },
     "ml": {
      "views": 161,
@@ -1091,9 +1119,13 @@
      "saved": 2,
      "shares": 0,
      "total_interactions": 3,
-     "avg_watch_ms": 4773
+     "avg_watch_ms": 4800
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "yt": {
+     "en_views": 74,
+     "ml_views": 729
+    }
    }
   },
   {
@@ -1160,23 +1192,27 @@
    "posted_utc_ml": "2026-12-06T09:41:11Z",
    "metrics": {
     "en": {
-     "views": 116,
-     "reach": 102,
+     "views": 119,
+     "reach": 104,
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 7753
+     "avg_watch_ms": 7700
     },
     "ml": {
-     "views": 0,
-     "reach": 0,
+     "views": 1,
+     "reach": 1,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 3000
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)",
-    "ml_note": "0 views AND 0 likes (like_count checked) - not distributed, not an insights gap"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "ml_note": "0-1 views, 0 likes: not distributed",
+    "yt": {
+     "en_views": 46,
+     "ml_views": 1190
+    }
    }
   },
   {
@@ -1245,12 +1281,12 @@
    "posted_utc_ml": "2026-12-07T09:41:30Z",
    "metrics": {
     "en": {
-     "views": 123,
-     "reach": 101,
+     "views": 125,
+     "reach": 103,
      "saved": 4,
      "shares": 1,
      "total_interactions": 12,
-     "avg_watch_ms": 8633
+     "avg_watch_ms": 8500
     },
     "ml": {
      "views": 0,
@@ -1260,8 +1296,12 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)",
-    "ml_note": "0 views AND 0 likes (like_count checked) - not distributed, not an insights gap"
+    "checked": "2026-12-09 (IG + YT via API)",
+    "ml_note": "0-1 views, 0 likes: not distributed",
+    "yt": {
+     "en_views": 144,
+     "ml_views": 1178
+    }
    }
   },
   {
@@ -1326,7 +1366,31 @@
    "posted_utc_yt": "2026-12-08T~08:08Z",
    "ml_media_id": "18379815967246555",
    "ml_url": "https://www.instagram.com/reel/Dgr2t9Wwnvj/",
-   "posted_utc_ml": "2026-12-08T11:05:28Z"
+   "posted_utc_ml": "2026-12-08T11:05:28Z",
+   "metrics": {
+    "en": {
+     "views": 332,
+     "reach": 279,
+     "saved": 11,
+     "shares": 4,
+     "total_interactions": 29,
+     "avg_watch_ms": 14000
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "yt": {
+     "en_views": 320,
+     "ml_views": 484
+    },
+    "checked": "2026-12-09 (IG + YT via API)",
+    "ml_note": "0-1 views, 0 likes: not distributed"
+   }
   }
  ],
  "learnings": [
