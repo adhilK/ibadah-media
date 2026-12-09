@@ -1391,6 +1391,59 @@
     "checked": "2026-12-09 (IG + YT via API)",
     "ml_note": "0-1 views, 0 likes: not distributed"
    }
+  },
+  {
+   "date": "2026-12-09",
+   "type": "hadith",
+   "topic": "Hadith qudsi: 'I am just as My slave thinks I am... if he comes one span nearer, I go one cubit nearer... if he comes to Me walking, I go to him running' (Sahih al-Bukhari 7405; also Muslim 2675)",
+   "rotation_note": "Rotation: hadith after the 8th's ayah. Bukhari 7405 not used in the last 60 days (earlier hadith: Muslim 2999, anger, Bukhari 6465/Muslim 783, Muslim 2564, Muslim 2626).",
+   "source": "sunnah.com/bukhari:7405 opened today (WebFetch): Sahih al-Bukhari 7405, Abu Huraira, in-book Book 97 Hadith 34 (Kitab at-Tawheed, ch. 15 '...And Allah warns you against Himself'); no separate grade shown (Sahih al-Bukhari). Verbatim clauses quoted from the page: 'I am just as My slave thinks I am' / أَنَا عِنْدَ ظَنِّ عَبْدِي بِي; 'and I am with him if He remembers Me' (page capitalises He; written 'he' on the card) / وَأَنَا مَعَهُ إِذَا ذَكَرَنِي; 'if he remembers Me in himself' + 'I too, remember him in Myself' / فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي; 'if he remembers Me in a group of people' + 'I remember him in a group that is better than they' / وَإِنْ ذَكَرَنِي فِي مَلإٍ ذَكَرْتُهُ فِي مَلإٍ خَيْرٍ مِنْهُمْ; 'if he comes one span nearer to Me, I go one cubit nearer to him' / وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا; 'if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him' / وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا; 'and if he comes to Me walking, I go to him running' / وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً. WebFetch would not return the whole text in one piece, so clauses are joined with ellipses on cards/captions. Grade cross-check: dorar.net pages refused fetch (client_error); dorar search result title lists it as محدث: البخاري - مصدر: صحيح البخاري; HadeethEnc (hadeethenc.com/en/browse/hadith/3636, opened today) grades it Authentic, agreed upon, Sahih Muslim 2675. sunnah.com/muslim:2675a permission prompt timed out (unattended), so Muslim's text was not opened; Muslim 2675 cited only as 'also in'. No tafsir or scholar claims; reflection lines are framed as our own reading of the hadith's numbers. Malayalam hadith text is a meaning translation.",
+   "hook": {
+    "en": "The Prophet ﷺ told us what Allah does when you take one small step towards Him.",
+    "ml": "അല്ലാഹുവിലേക്ക് നീ ഒരു ചെറിയ ചുവട് വെച്ചാൽ അല്ലാഹു എന്ത് ചെയ്യും? നബി ﷺ അത് പറഞ്ഞുതന്നിട്ടുണ്ട്."
+   },
+   "hook_style": "curiosity hook with a promised payoff (what Allah does), kept from the named-person family",
+   "len_s": {
+    "en": 51.9,
+    "ml": 53.0
+   },
+   "spoken_s": {
+    "en": 45.9,
+    "ml": 47.0
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0) with 'SubhanAllah' spoken by ar-XA-Chirp3-HD-Orus; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an. Loudness -15.8/-16.2 LUFS. No speech-to-text available here, so pronunciation not machine-checked.",
+   "motion": "Theme 'qurb' (engine/themes/qurb.glsl): a night plain with a straight path to the horizon, a distant gold light, small glowing stones for the servant's steps. NEW motions: 'with him' - a warm halo forms round the stone on 'I am with him'; 'echo' - the stone pulses and one star answers above (in Myself), then a ring of 7 ground lights is answered by a larger brighter ring of 12 stars (a better group); 'measured nearness' - each small step forward of the stone is answered by a wider bar of light (a cubit, then two outstretched arms opening sideways) while the far light comes down the path; 'running light' - stones light one by one (walking) as a streak rushes down the path to them (running); end: pre-dawn horizon, lit path, motes.",
+   "visual_variant": "ML uses 'qurb_ml' (emerald night, horizon lower; motions retimed to the Malayalam narration).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after (~08:10Z, before its YT twin), then YT EN+ML.",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-09/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-09/ibadah-malayalam.mp4"
+   },
+   "caption_en": "The Prophet ﷺ told us what Allah does when you take one small step towards Him. 🤍\n\nAllah says: \"I am just as My slave thinks I am… and I am with him if he remembers Me. If he remembers Me in himself, I too, remember him in Myself… if he remembers Me in a group of people, I remember him in a group that is better than they… if he comes one span nearer to Me, I go one cubit nearer to him… if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him… and if he comes to Me walking, I go to him running.\"\n(Sahih al-Bukhari 7405, from Abu Huraira; also in Sahih Muslim 2675)\n\nYour step is always small. His answer is always bigger. Think well of Allah, and take one step towards Him today.\n\nSave this, and send it to someone who feels too far from Allah.\n\n#islamicreminder #hadith #sunnah #hadithqudsi #dhikr #islam",
+   "caption_ml": "അല്ലാഹുവിലേക്ക് നീ ഒരു ചെറിയ ചുവട് വെച്ചാൽ അല്ലാഹു എന്ത് ചെയ്യും? നബി ﷺ അത് പറഞ്ഞുതന്നിട്ടുണ്ട്. 🤍\n\nഅല്ലാഹു പറയുന്നു: \"എന്റെ അടിമ എന്നെക്കുറിച്ച് വിചാരിക്കുന്നതു പോലെയാണ് ഞാൻ. അവൻ എന്നെ ഓർക്കുമ്പോൾ ഞാൻ അവനോടൊപ്പമുണ്ട്. അവൻ മനസ്സിൽ എന്നെ ഓർത്താൽ, ഞാനും എന്നിൽ തന്നെ അവനെ ഓർക്കും. ഒരു സദസ്സിൽ എന്നെ ഓർത്താൽ, അതിനേക്കാൾ ഉത്തമമായ ഒരു സദസ്സിൽ ഞാൻ അവനെ ഓർക്കും. അവൻ ഒരു ചാൺ എന്നിലേക്ക് അടുത്താൽ, ഞാൻ ഒരു മുഴം അവനിലേക്ക് അടുക്കും. ഒരു മുഴം അടുത്താൽ, ഇരുകൈകളും നീട്ടിയ ദൂരം ഞാൻ അടുക്കും. അവൻ നടന്നു വന്നാൽ, ഞാൻ അവനിലേക്ക് ഓടിച്ചെല്ലും.\"\n(സ്വഹീഹുൽ ബുഖാരി 7405, അബൂ ഹുറൈറ (റ) നിവേദനം; സ്വഹീഹ് മുസ്‌ലിം 2675ലും ഉണ്ട്. ആശയവിവർത്തനം)\n\nനിന്റെ ചുവട് എന്നും ചെറുതാണ്. അല്ലാഹുവിന്റെ മറുപടി എന്നും അതിനേക്കാൾ വലുതും. അല്ലാഹുവിനെക്കുറിച്ച് നല്ലത് വിചാരിക്കൂ, ഇന്ന് ഒരു ചുവട് വെക്കൂ.\n\nഅല്ലാഹുവിൽ നിന്ന് അകന്നുപോയെന്ന് തോന്നുന്ന ഒരാൾക്ക് ഇത് അയച്ചുകൊടുക്കൂ, സേവ് ചെയ്യൂ.\n\n#islamicreminder #hadith #sunnah #malayalamislamic #ഇസ്ലാം #ഹദീസ്",
+   "yt_en_title": "“If He Comes to Me Walking, I Go to Him Running” | Hadith Qudsi, Bukhari 7405 #Shorts",
+   "yt_ml_title": "“അവൻ നടന്നു വന്നാൽ, ഞാൻ ഓടിച്ചെല്ലും” | ഹദീസ് ഖുദ്സി | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ told us what Allah does when you take one small step towards Him. 🤍\n\nAllah says: \"I am just as My slave thinks I am… and I am with him if he remembers Me. If he remembers Me in himself, I too, remember him in Myself… if he remembers Me in a group of people, I remember him in a group that is better than they… if he comes one span nearer to Me, I go one cubit nearer to him… if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him… and if he comes to Me walking, I go to him running.\"\n(Sahih al-Bukhari 7405, from Abu Huraira; also in Sahih Muslim 2675)\n\nYour step is always small. His answer is always bigger. Think well of Allah, and take one step towards Him today.\n\nSave this, and send it to someone who feels too far from Allah.\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "അല്ലാഹുവിലേക്ക് നീ ഒരു ചെറിയ ചുവട് വെച്ചാൽ അല്ലാഹു എന്ത് ചെയ്യും? നബി ﷺ അത് പറഞ്ഞുതന്നിട്ടുണ്ട്. 🤍\n\nഅല്ലാഹു പറയുന്നു: \"എന്റെ അടിമ എന്നെക്കുറിച്ച് വിചാരിക്കുന്നതു പോലെയാണ് ഞാൻ. അവൻ എന്നെ ഓർക്കുമ്പോൾ ഞാൻ അവനോടൊപ്പമുണ്ട്. അവൻ മനസ്സിൽ എന്നെ ഓർത്താൽ, ഞാനും എന്നിൽ തന്നെ അവനെ ഓർക്കും. ഒരു സദസ്സിൽ എന്നെ ഓർത്താൽ, അതിനേക്കാൾ ഉത്തമമായ ഒരു സദസ്സിൽ ഞാൻ അവനെ ഓർക്കും. അവൻ ഒരു ചാൺ എന്നിലേക്ക് അടുത്താൽ, ഞാൻ ഒരു മുഴം അവനിലേക്ക് അടുക്കും. ഒരു മുഴം അടുത്താൽ, ഇരുകൈകളും നീട്ടിയ ദൂരം ഞാൻ അടുക്കും. അവൻ നടന്നു വന്നാൽ, ഞാൻ അവനിലേക്ക് ഓടിച്ചെല്ലും.\"\n(സ്വഹീഹുൽ ബുഖാരി 7405, അബൂ ഹുറൈറ (റ) നിവേദനം; സ്വഹീഹ് മുസ്‌ലിം 2675ലും ഉണ്ട്. ആശയവിവർത്തനം)\n\nനിന്റെ ചുവട് എന്നും ചെറുതാണ്. അല്ലാഹുവിന്റെ മറുപടി എന്നും അതിനേക്കാൾ വലുതും. അല്ലാഹുവിനെക്കുറിച്ച് നല്ലത് വിചാരിക്കൂ, ഇന്ന് ഒരു ചുവട് വെക്കൂ.\n\nഅല്ലാഹുവിൽ നിന്ന് അകന്നുപോയെന്ന് തോന്നുന്ന ഒരാൾക്ക് ഇത് അയച്ചുകൊടുക്കൂ, സേവ് ചെയ്യൂ.\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "hadith",
+    "hadith qudsi",
+    "islamic reminder",
+    "sahih bukhari",
+    "dhikr",
+    "allah",
+    "islam shorts"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "hadith malayalam",
+    "hadith qudsi",
+    "islamic reminder",
+    "sahih bukhari",
+    "dhikr",
+    "islam"
+   ],
+   "status": "rendered; publishing at ~08:05Z"
   }
  ],
  "learnings": [
@@ -1509,6 +1562,10 @@
   {
    "date": "2026-12-08",
    "note": "14-day IG (refreshed today): EN held at the 08:05Z slot. 7 Dec EN (dua 20:114, named-person hook) 123 views/101 reach, 8.6s avg watch, 4 saves (most saves of any EN reel), 12 interactions at ~20h; 6 Dec EN now 116/7.8s. Since the move to 08:05Z both EN reels beat every 06:3xZ reel. ML problem: 6 Dec (09:41Z, ~42h) and 7 Dec (09:41Z, ~18h) are both 0 views/0 reach AND 0 likes, so they were not distributed at all (not an insights lag); 28 Nov ML was the same. ML did well on 3-5 Dec when posted ~3h after EN (EN 06:35Z, ML 09:41Z); since EN moved to 08:05Z the gap shrank to ~1.5h and both ML reels got nothing. Apply today (one variable, ML only): restore the ~3h gap, post IG ML at ~11:05Z; keep EN 08:05Z with YT, Orus, named-person curiosity hook ('Ibn Mas'ud called it the greatest verse of relief in the Qur'an'), card_hold false. Spoken length ran a bit long (EN 45.8s, ML 46.9s). Flagged to Adhil: check @ibadah.malayalam Account Status in the app for a restriction. YT: Composio YouTube API still 403 quotaExceeded, no Shorts stats."
+  },
+  {
+   "date": "2026-12-09",
+   "note": "14-day refresh (IG + YT; Composio YouTube API works again): 8 Dec EN (65:2-3, named-scholar hook 'Ibn Mas'ud called it the greatest verse of relief', 08:05Z) is the best EN reel so far: 332 views/279 reach, 14.0s avg watch, 11 saves, 4 shares at ~20h (prior best 125). ML IG: 6, 7 and 8 Dec all got 0-1 views and 0 likes; the 8th was posted 11:05Z (3h gap) and still got nothing, so the gap was not the cause. Looks account-level; Adhil notified to check Account Status. YT Shorts (first stats since 2 Dec): Malayalam Shorts far outperform English on YT: ML 729-3582 views (3 Dec 3582, 7 Dec 1178, 6 Dec 1190) vs EN 34-561 (8 Dec 320). ML audience is there; the IG ML problem is the account, not the content. Apply today (one variable, ML order/timing): post IG ML right after IG EN (~08:10Z) and before its YouTube twin, instead of 3h later after YT. Keep EN 08:05Z, Orus, named-person curiosity hook with a concrete payoff, card_hold false. Rotation: hadith."
   }
  ]
 }
