@@ -460,7 +460,7 @@
      "saved": 1,
      "shares": 3,
      "total_interactions": 11,
-     "avg_watch_ms": 6100
+     "avg_watch_ms": 6067
     },
     "ml": {
      "views": 134,
@@ -468,9 +468,9 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 4800
+     "avg_watch_ms": 4767
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 255,
      "ml_views": 1247
@@ -513,7 +513,7 @@
      "saved": 1,
      "shares": 0,
      "total_interactions": 10,
-     "avg_watch_ms": 4500
+     "avg_watch_ms": 4484
     },
     "ml": {
      "views": 142,
@@ -521,9 +521,9 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 11,
-     "avg_watch_ms": 7500
+     "avg_watch_ms": 7550
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 707,
      "ml_views": 1432
@@ -596,7 +596,7 @@
      "saved": 1,
      "shares": 0,
      "total_interactions": 4,
-     "avg_watch_ms": 4900
+     "avg_watch_ms": 4854
     },
     "ml": {
      "views": 0,
@@ -606,7 +606,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 188,
      "ml_views": 145
@@ -853,7 +853,7 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 2600
+     "avg_watch_ms": 2609
     },
     "ml": {
      "views": 122,
@@ -861,9 +861,9 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 2,
-     "avg_watch_ms": 5800
+     "avg_watch_ms": 5808
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 561,
      "ml_views": 1055
@@ -947,9 +947,9 @@
      "saved": 0,
      "shares": 1,
      "total_interactions": 11,
-     "avg_watch_ms": 8200
+     "avg_watch_ms": 8242
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 34,
      "ml_views": 3582
@@ -1023,17 +1023,17 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 4,
-     "avg_watch_ms": 4500
+     "avg_watch_ms": 4481
     },
     "ml": {
-     "views": 368,
-     "reach": 320,
+     "views": 369,
+     "reach": 321,
      "saved": 4,
      "shares": 1,
      "total_interactions": 16,
-     "avg_watch_ms": 7300
+     "avg_watch_ms": 7268
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 124,
      "ml_views": 1039
@@ -1111,7 +1111,7 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "avg_watch_ms": 4700
+     "avg_watch_ms": 4712
     },
     "ml": {
      "views": 161,
@@ -1119,9 +1119,9 @@
      "saved": 2,
      "shares": 0,
      "total_interactions": 3,
-     "avg_watch_ms": 4800
+     "avg_watch_ms": 4773
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "yt": {
      "en_views": 74,
      "ml_views": 729
@@ -1197,7 +1197,7 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 7700
+     "avg_watch_ms": 7676
     },
     "ml": {
      "views": 1,
@@ -1205,9 +1205,9 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 3000
+     "avg_watch_ms": 3001
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
@@ -1281,12 +1281,12 @@
    "posted_utc_ml": "2026-12-07T09:41:30Z",
    "metrics": {
     "en": {
-     "views": 125,
-     "reach": 103,
+     "views": 126,
+     "reach": 104,
      "saved": 4,
      "shares": 1,
      "total_interactions": 12,
-     "avg_watch_ms": 8500
+     "avg_watch_ms": 8434
     },
     "ml": {
      "views": 0,
@@ -1296,7 +1296,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 144,
@@ -1369,12 +1369,12 @@
    "posted_utc_ml": "2026-12-08T11:05:28Z",
    "metrics": {
     "en": {
-     "views": 332,
-     "reach": 279,
+     "views": 345,
+     "reach": 285,
      "saved": 11,
      "shares": 4,
      "total_interactions": 29,
-     "avg_watch_ms": 14000
+     "avg_watch_ms": 13976
     },
     "ml": {
      "views": 0,
@@ -1388,7 +1388,7 @@
      "en_views": 320,
      "ml_views": 484
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
     "ml_note": "0-1 views, 0 likes: not distributed"
    }
   },
@@ -1452,7 +1452,80 @@
    "posted_utc_ml": "2026-12-09T08:06:53Z",
    "yt_en_id": "o_CCflWC7Y4",
    "yt_ml_id": "SMRO6pFA48s",
-   "posted_utc_yt": "2026-12-09T08:08:01Z"
+   "posted_utc_yt": "2026-12-09T08:08:01Z",
+   "metrics": {
+    "en": {
+     "views": 120,
+     "reach": 110,
+     "saved": 5,
+     "shares": 2,
+     "total_interactions": 16,
+     "avg_watch_ms": 8822
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "ml_note": "0 views, 0 likes: not distributed (4th ML reel in a row)"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "type": "prophet_story",
+   "topic": "Ya'qub's beautiful patience: 'patience is most fitting' (Qur'an 12:18, 12:83), 'I only complain of my suffering and my grief to Allah' (12:86), 'despair not of relief from Allah' (12:87), and his sight returned (12:96)",
+   "rotation_note": "Rotation: prophet_story after the 9th's hadith. Ya'qub / Surah Yusuf 12:18-96 not used in the last 60 days (earlier prophet stories: Yunus 21:87-88, Musa 26:61-62, Ibrahim 21:68-70, Ayyub 21:83-84, Zakariyya 19:3-9). No hadith used, so sunnah.com/dorar.net were not needed.",
+   "source": "Opened today via api.quran.com v4: Qur'an 12:18, 12:83, 12:84, 12:85, 12:86, 12:87, 12:93, 12:94, 12:96 (Uthmani; Saheeh International id 20; Malayalam Cheriyamundam/Parappoor id 37), copied exactly on cards (footnote markers removed; cards trimmed with ellipses; 'Allāh' written 'Allah'). Saheeh footnotes 196533 ('i.e., he lost his sight.') and 196532 ('He did not express the extent of his grief or his anger ... but was patient, depending only upon Allāh for help.') opened today. Tafsir Ibn Kathir (Abridged, quran.com tafsir id 169) on 12:86 and 12:96 opened today: the second loss = Binyamin (with Rubil staying in Egypt); 'Ya`qub suppressed his sorrow and did not complain to a created being, according to Qatadah'; his sons feared he would die of grief; 12:96 bearer brought Yusuf's shirt and placed it on his father's face, 'His father's sight was restored to him.' 12:93: Yusuf's own instruction 'Take this, my shirt, and cast it over the face of my father; he will become seeing.' Reflection line ('grieve if you must, but take it to Allah, and never give up on His relief') is our own reading of 12:86-87.",
+   "hook": {
+    "en": "Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said.",
+    "ml": "യഅ്ഖൂബ് നബി(അ)ക്ക് ആദ്യം യൂസുഫിനെ നഷ്ടപ്പെട്ടു, പിന്നെ മറ്റൊരു മകനെ, പിന്നെ കാഴ്ചയും. അദ്ദേഹം പറഞ്ഞത് കേൾക്കൂ."
+   },
+   "hook_style": "stacked concrete stakes about a named prophet (three losses) + 'listen to what he said'",
+   "len_s": {
+    "en": 52.5,
+    "ml": 56.3
+   },
+   "spoken_s": {
+    "en": 46.6,
+    "ml": 50.9
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0); ML ml-IN-Chirp3-HD-Orus (rate 1.05). No Arabic phrase spoken; voice never recites Qur'an. Loudness -16.1/-16.1 LUFS. No speech-to-text available here, so pronunciation of Ya'qub/Yusuf not machine-checked.",
+   "motion": "Theme 'sabr' (engine/themes/sabr.glsl): night desert with the caravan road, one oil-lamp flame near the viewer and small lights beside it. NEW motions: 'going out' - three small lights go out one by one on each loss in the hook; 'steady flame' - a gust of sand bends the flame, then it stands calm (12:18); two faint lights return (12:83); 'white veil' - pale mist drains the scene of colour, only the flame stays warm (12:84); 'rising complaint' - a thread of light rises from the flame into the sky, parting the mist, a star answers (12:86); breeze of gold dust (12:87); 'the veil lifts' - the mist opens outward like an opening eye, colour and pre-dawn return, all lights together (12:96); end: dawn over the road.",
+   "visual_variant": "ML uses 'sabr_ml' (mirrored, emerald night, horizon lower; motions retimed to the Malayalam narration).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after, then YT EN+ML (YT API quota resets 08:00Z).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-10/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-10/ibadah-malayalam.mp4"
+   },
+   "caption_en": "Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said. 🤍\n\n“…so patience is most fitting. And Allah is the one sought for help against that which you describe.” (Qur'an 12:18)\n“…so patience is most fitting. Perhaps Allah will bring them to me all together.” (Qur'an 12:83)\n“I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.” (Qur'an 12:86)\n“…and despair not of relief from Allah.” (Qur'an 12:87)\n“And when the bearer of good tidings arrived, he cast it over his face, and he returned [once again] seeing.” (Qur'an 12:96)\n(Saheeh International)\n\nHis eyes turned white from grief, yet he complained to no one but Allah. Grieve if you must, but take it to Allah, and never give up on His relief.\n\nSave this, and send it to someone carrying a quiet grief.\n\n#islamicreminder #quran #prophetstories #surahyusuf #sabr #islam",
+   "caption_ml": "യഅ്ഖൂബ് നബി(അ)ക്ക് ആദ്യം യൂസുഫിനെ നഷ്ടപ്പെട്ടു, പിന്നെ മറ്റൊരു മകനെ, പിന്നെ കാഴ്ചയും. അദ്ദേഹം പറഞ്ഞത് കേൾക്കൂ. 🤍\n\n“…അതിനാല്‍ നല്ല ക്ഷമ കൈക്കൊള്ളുക തന്നെ. നിങ്ങളീ പറഞ്ഞുണ്ടാക്കുന്ന കാര്യത്തില്‍ (എനിക്ക്‌) സഹായം തേടാനുള്ളത് അല്ലാഹുവോടത്രെ.” (ഖുർആൻ 12:18)\n“…അതിനാല്‍ നന്നായി ക്ഷമിക്കുക തന്നെ. അവരെല്ലാവരെയും അല്ലാഹു എന്‍റെ അടുത്ത് കൊണ്ടുവന്നു തന്നേക്കാവുന്നതാണ്‌…” (ഖുർആൻ 12:83)\n“എന്‍റെ വേവലാതിയും വ്യസനവും ഞാന്‍ അല്ലാഹുവോട് മാത്രമാണ് ബോധിപ്പിക്കുന്നത്‌. അല്ലാഹുവിങ്കല്‍ നിന്നും നിങ്ങള്‍ അറിയാത്ത ചിലത് ഞാനറിയുന്നുമുണ്ട്‌.” (ഖുർആൻ 12:86)\n“…അല്ലാഹുവിങ്കല്‍ നിന്നുള്ള ആശ്വാസത്തെപ്പറ്റി നിങ്ങള്‍ നിരാശപ്പെടരുത്‌.” (ഖുർആൻ 12:87)\n“അനന്തരം സന്തോഷവാര്‍ത്ത അറിയിക്കുന്ന ആള്‍ വന്നപ്പോള്‍ അയാള്‍ ആ കുപ്പായം അദ്ദേഹത്തിന്‍റെ മുഖത്ത് വെച്ച് കൊടുത്തു. അപ്പോള്‍ അദ്ദേഹം കാഴ്ചയുള്ളവനായി മാറി.” (ഖുർആൻ 12:96)\n(വിവ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ)\n\nദുഃഖത്താൽ കണ്ണുകൾ വെളുത്തുപോയിട്ടും അല്ലാഹുവിനോടല്ലാതെ ആരോടും അദ്ദേഹം പരാതി പറഞ്ഞില്ല. സങ്കടപ്പെട്ടോളൂ, പക്ഷേ അത് അല്ലാഹുവിനോട് പറയൂ. അവന്റെ ആശ്വാസത്തെപ്പറ്റി നിരാശപ്പെടരുത്.\n\nഉള്ളിൽ ഒരു സങ്കടം ഒതുക്കി നടക്കുന്ന ഒരാൾക്ക് ഇത് അയച്ചുകൊടുക്കൂ, സേവ് ചെയ്യൂ.\n\n#islamicreminder #quran #sabr #malayalamislamic #ഇസ്ലാം #ഖുർആൻ",
+   "yt_en_title": "“I Only Complain of My Grief to Allah” | Prophet Ya'qub, Qur'an 12:86 #Shorts",
+   "yt_ml_title": "യഅ്ഖൂബ് നബി(അ)യുടെ ക്ഷമ | സൂറ യൂസുഫ് 12:86 | Malayalam #Shorts",
+   "yt_en_description": "Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said. 🤍\n\n“…so patience is most fitting. And Allah is the one sought for help against that which you describe.” (Qur'an 12:18)\n“…so patience is most fitting. Perhaps Allah will bring them to me all together.” (Qur'an 12:83)\n“I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.” (Qur'an 12:86)\n“…and despair not of relief from Allah.” (Qur'an 12:87)\n“And when the bearer of good tidings arrived, he cast it over his face, and he returned [once again] seeing.” (Qur'an 12:96)\n(Saheeh International)\n\nHis eyes turned white from grief, yet he complained to no one but Allah. Grieve if you must, but take it to Allah, and never give up on His relief.\n\nSave this, and send it to someone carrying a quiet grief.\n\n#islamicreminder #quran #prophetstories #surahyusuf #sabr #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "യഅ്ഖൂബ് നബി(അ)ക്ക് ആദ്യം യൂസുഫിനെ നഷ്ടപ്പെട്ടു, പിന്നെ മറ്റൊരു മകനെ, പിന്നെ കാഴ്ചയും. അദ്ദേഹം പറഞ്ഞത് കേൾക്കൂ. 🤍\n\n“…അതിനാല്‍ നല്ല ക്ഷമ കൈക്കൊള്ളുക തന്നെ. നിങ്ങളീ പറഞ്ഞുണ്ടാക്കുന്ന കാര്യത്തില്‍ (എനിക്ക്‌) സഹായം തേടാനുള്ളത് അല്ലാഹുവോടത്രെ.” (ഖുർആൻ 12:18)\n“…അതിനാല്‍ നന്നായി ക്ഷമിക്കുക തന്നെ. അവരെല്ലാവരെയും അല്ലാഹു എന്‍റെ അടുത്ത് കൊണ്ടുവന്നു തന്നേക്കാവുന്നതാണ്‌…” (ഖുർആൻ 12:83)\n“എന്‍റെ വേവലാതിയും വ്യസനവും ഞാന്‍ അല്ലാഹുവോട് മാത്രമാണ് ബോധിപ്പിക്കുന്നത്‌. അല്ലാഹുവിങ്കല്‍ നിന്നും നിങ്ങള്‍ അറിയാത്ത ചിലത് ഞാനറിയുന്നുമുണ്ട്‌.” (ഖുർആൻ 12:86)\n“…അല്ലാഹുവിങ്കല്‍ നിന്നുള്ള ആശ്വാസത്തെപ്പറ്റി നിങ്ങള്‍ നിരാശപ്പെടരുത്‌.” (ഖുർആൻ 12:87)\n“അനന്തരം സന്തോഷവാര്‍ത്ത അറിയിക്കുന്ന ആള്‍ വന്നപ്പോള്‍ അയാള്‍ ആ കുപ്പായം അദ്ദേഹത്തിന്‍റെ മുഖത്ത് വെച്ച് കൊടുത്തു. അപ്പോള്‍ അദ്ദേഹം കാഴ്ചയുള്ളവനായി മാറി.” (ഖുർആൻ 12:96)\n(വിവ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ)\n\nദുഃഖത്താൽ കണ്ണുകൾ വെളുത്തുപോയിട്ടും അല്ലാഹുവിനോടല്ലാതെ ആരോടും അദ്ദേഹം പരാതി പറഞ്ഞില്ല. സങ്കടപ്പെട്ടോളൂ, പക്ഷേ അത് അല്ലാഹുവിനോട് പറയൂ. അവന്റെ ആശ്വാസത്തെപ്പറ്റി നിരാശപ്പെടരുത്.\n\nഉള്ളിൽ ഒരു സങ്കടം ഒതുക്കി നടക്കുന്ന ഒരാൾക്ക് ഇത് അയച്ചുകൊടുക്കൂ, സേവ് ചെയ്യൂ.\n\n#islamicreminder #quran #sabr #malayalamislamic #ഇസ്ലാം #ഖുർആൻ\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "prophet stories",
+    "yaqub",
+    "surah yusuf",
+    "quran",
+    "sabr",
+    "islamic reminder",
+    "islam shorts"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "prophet stories malayalam",
+    "yaqub nabi",
+    "surah yusuf",
+    "quran malayalam",
+    "sabr",
+    "islam"
+   ],
+   "status": "rendered; scheduled to post ~08:05Z"
   }
  ],
  "learnings": [
@@ -1575,6 +1648,10 @@
   {
    "date": "2026-12-09",
    "note": "14-day refresh (IG + YT; Composio YouTube API works again): 8 Dec EN (65:2-3, named-scholar hook 'Ibn Mas'ud called it the greatest verse of relief', 08:05Z) is the best EN reel so far: 332 views/279 reach, 14.0s avg watch, 11 saves, 4 shares at ~20h (prior best 125). ML IG: 6, 7 and 8 Dec all got 0-1 views and 0 likes; the 8th was posted 11:05Z (3h gap) and still got nothing, so the gap was not the cause. Looks account-level; Adhil notified to check Account Status. YT Shorts (first stats since 2 Dec): Malayalam Shorts far outperform English on YT: ML 729-3582 views (3 Dec 3582, 7 Dec 1178, 6 Dec 1190) vs EN 34-561 (8 Dec 320). ML audience is there; the IG ML problem is the account, not the content. Apply today (one variable, ML order/timing): post IG ML right after IG EN (~08:10Z) and before its YouTube twin, instead of 3h later after YT. Keep EN 08:05Z, Orus, named-person curiosity hook with a concrete payoff, card_hold false. Rotation: hadith."
+  },
+  {
+   "date": "2026-12-10",
+   "note": "14-day refresh (IG; YouTube Data API returned quotaExceeded via Composio this morning, so no new YT stats; its quota resets 08:00Z, before posting). 9 Dec EN (hadith qudsi, general curiosity hook 'what Allah does when you take one small step', 08:05Z) settled at 120 views/110 reach, 8.8s avg watch, 5 saves at ~22h: back to the EN norm (115-126) after the 8th's 345 views/14.0s outlier, so the 08:05Z slot holds the floor but the hook decides the ceiling. The 8th's hook gave concrete, high stakes up front (a named authority and 'the greatest verse of relief'); the 9th's was an abstract promise. ML IG: 9 Dec, posted 08:06Z right after EN, is again 0 views/0 likes: 4 undistributed ML reels in a row (6-9 Dec) across three different timings (09:41Z, 11:05Z, 08:06Z), so timing is ruled out; it is account-level (Adhil asked yesterday to check @ibadah.malayalam Account Status). Apply today (one variable, EN hook): open with stacked concrete stakes about a named prophet ('Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said.') instead of an abstract promise. Keep EN 08:05Z, IG ML right after (no more ML timing changes until the account issue is resolved), YT after, Orus, card_hold false. Rotation: prophet_story."
   }
  ]
 }

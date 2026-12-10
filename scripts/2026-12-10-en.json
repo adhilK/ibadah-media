@@ -1,0 +1,96 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "sabr",
+ "end_bg": 18,
+ "card_hold": false,
+ "endcard": "Save this for the days grief is heavy",
+ "save": {
+  "ar": "إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ",
+  "tr": "“I only complain of my suffering and my grief to Allah…”",
+  "ref": "Qur'an 12 : 86"
+ },
+ "lines": [
+  {
+   "say": "Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said.",
+   "cap": "Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said.",
+   "bg": 10
+  },
+  {
+   "say": "When his sons brought Yusuf's shirt with false blood, he said: patience is most fitting.",
+   "scene": "v1",
+   "cap": "“…so patience is most fitting. And Allah is the one sought for help…”",
+   "bg": 11
+  },
+  {
+   "say": "Then he lost a second son, and said it again: perhaps Allah will bring them to me all together.",
+   "scene": "v2",
+   "cap": "“…so patience is most fitting. Perhaps Allah will bring them to me all together.”",
+   "bg": 12
+  },
+  {
+   "say": "His eyes turned white from grief. Yet he held it in, and complained to no one but Allah.",
+   "cap": "His eyes turned white from grief. Yet he held it in, and complained to no one but Allah.",
+   "bg": 13
+  },
+  {
+   "say": "I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.",
+   "scene": "v3",
+   "cap": "“I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.”",
+   "bg": 14
+  },
+  {
+   "say": "And he told his sons: despair not of relief from Allah.",
+   "scene": "v4",
+   "cap": "“…and despair not of relief from Allah.”",
+   "bg": 15
+  },
+  {
+   "say": "Then Yusuf's shirt was cast over his face, and he could see again.",
+   "scene": "v5",
+   "cap": "“…he cast it over his face, and he returned [once again] seeing.”",
+   "bg": 16
+  },
+  {
+   "say": "So grieve if you must, but take it to Allah, and never give up on His relief.",
+   "cap": "So grieve if you must, but take it to Allah, and never give up on His relief.",
+   "bg": 17
+  },
+  {
+   "say": "Save this, and send it to someone carrying a quiet grief.",
+   "cap": "Save & send this to someone carrying a quiet grief 🤍",
+   "pause": 0.3,
+   "bg": 17
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "فَصَبْرٌ جَمِيلٌ ۖ\nوَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+   "tr": "“…so patience is most fitting. And Allah is the one sought for help against that which you describe.”",
+   "ref": "Qur'an 12 : 18"
+  },
+  "v2": {
+   "ar": "فَصَبْرٌ جَمِيلٌ ۖ\nعَسَى ٱللَّهُ أَن يَأْتِيَنِى بِهِمْ جَمِيعًا",
+   "tr": "“…so patience is most fitting. Perhaps Allah will bring them to me all together.”",
+   "ref": "Qur'an 12 : 83"
+  },
+  "v3": {
+   "ar": "إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ\nوَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+   "tr": "“I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.”",
+   "ref": "Qur'an 12 : 86"
+  },
+  "v4": {
+   "ar": "وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ",
+   "tr": "“…and despair not of relief from Allah.”",
+   "ref": "Qur'an 12 : 87"
+  },
+  "v5": {
+   "ar": "فَلَمَّآ أَن جَآءَ ٱلْبَشِيرُ\nأَلْقَىٰهُ عَلَىٰ وَجْهِهِۦ فَٱرْتَدَّ بَصِيرًا",
+   "tr": "“And when the bearer of good tidings arrived, he cast it over his face, and he returned [once again] seeing.”",
+   "ref": "Qur'an 12 : 96"
+  }
+ }
+}
