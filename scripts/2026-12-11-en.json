@@ -1,0 +1,80 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "istighfar",
+ "end_bg": 18,
+ "endcard": "Sayyid al-Istighfar · say it morning and evening",
+ "save": {
+  "ar": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ\nوَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ\nأَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي\nفَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+  "tr": "“O Allah, You are my Lord… So forgive me, for none forgives sins except You.”",
+  "ref": "Sahih al-Bukhari 6306"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, called it {{سَيِّدُ الاسْتِغْفَارِ}}, the master of seeking forgiveness. Say it by day with firm faith, die before evening, and you are from the people of Paradise.",
+   "cap": "The Prophet ﷺ called it the master of seeking forgiveness. Say it by day with firm faith, die before evening, and you are from the people of Paradise.",
+   "bg": 10
+  },
+  {
+   "say": "O Allah, You are my Lord. There is none worthy of worship except You. You have created me, and I am Your servant.",
+   "scene": "d1",
+   "cap": "“O Allah, You are my Lord, there is none worthy of worship except You. You have created me, and I am Your servant…”",
+   "bg": 11
+  },
+  {
+   "say": "I am faithful to Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done.",
+   "scene": "d2",
+   "cap": "“…I am faithful to Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done…”",
+   "bg": 12
+  },
+  {
+   "say": "I acknowledge Your blessings upon me, and I admit my sins. So forgive me, for none forgives sins except You.",
+   "scene": "d3",
+   "cap": "“…I acknowledge Your blessings upon me, and I admit my sins. So forgive me, for none forgives sins except You.”",
+   "bg": 13
+  },
+  {
+   "say": "And the Qur'an asks the same: who can forgive sins except Allah?",
+   "scene": "q1",
+   "cap": "And the Qur'an asks the same: “…and who can forgive sins except Allah?…”",
+   "bg": 14
+  },
+  {
+   "say": "Say it at night with firm faith, die before morning, and you are from the people of Paradise.",
+   "cap": "Say it at night with firm faith, die before morning, and you are from the people of Paradise.",
+   "bg": 15
+  },
+  {
+   "say": "Save this, say it every morning and evening, and send it to someone you love.",
+   "cap": "Save this, say it every morning & evening, and send it to someone you love 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "d1": {
+   "ar": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ\nخَلَقْتَنِي وَأَنَا عَبْدُكَ",
+   "tr": "“O Allah, You are my Lord, there is none worthy of worship except You. You have created me, and I am Your servant…”",
+   "ref": "Sahih al-Bukhari 6306"
+  },
+  "d2": {
+   "ar": "وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ\nأَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ",
+   "tr": "“…I am faithful to Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done…”",
+   "ref": "Sahih al-Bukhari 6306"
+  },
+  "d3": {
+   "ar": "أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي\nفَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+   "tr": "“…I acknowledge Your blessings upon me, and I admit my sins. So forgive me, for none forgives sins except You.”",
+   "ref": "Sahih al-Bukhari 6306"
+  },
+  "q1": {
+   "ar": "ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ\nوَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ",
+   "tr": "“…remember Allah and seek forgiveness for their sins – and who can forgive sins except Allah?…”",
+   "ref": "Qur'an 3 : 135"
+  }
+ },
+ "card_hold": false
+}

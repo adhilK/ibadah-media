@@ -523,7 +523,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 7550
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "yt": {
      "en_views": 707,
      "ml_views": 1432
@@ -606,7 +606,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "yt": {
      "en_views": 188,
      "ml_views": 145
@@ -863,7 +863,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 5808
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "yt": {
      "en_views": 561,
      "ml_views": 1055
@@ -949,7 +949,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 8242
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "yt": {
      "en_views": 34,
      "ml_views": 3582
@@ -1033,7 +1033,7 @@
      "total_interactions": 16,
      "avg_watch_ms": 7268
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "yt": {
      "en_views": 124,
      "ml_views": 1039
@@ -1121,7 +1121,7 @@
      "total_interactions": 3,
      "avg_watch_ms": 4773
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "yt": {
      "en_views": 74,
      "ml_views": 729
@@ -1207,7 +1207,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 3001
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
@@ -1296,7 +1296,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 144,
@@ -1369,12 +1369,12 @@
    "posted_utc_ml": "2026-12-08T11:05:28Z",
    "metrics": {
     "en": {
-     "views": 345,
+     "views": 346,
      "reach": 285,
      "saved": 11,
      "shares": 4,
      "total_interactions": 29,
-     "avg_watch_ms": 13976
+     "avg_watch_ms": 13932
     },
     "ml": {
      "views": 0,
@@ -1388,7 +1388,7 @@
      "en_views": 320,
      "ml_views": 484
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
     "ml_note": "0-1 views, 0 likes: not distributed"
    }
   },
@@ -1455,12 +1455,12 @@
    "posted_utc_yt": "2026-12-09T08:08:01Z",
    "metrics": {
     "en": {
-     "views": 120,
-     "reach": 110,
+     "views": 124,
+     "reach": 111,
      "saved": 5,
      "shares": 2,
      "total_interactions": 16,
-     "avg_watch_ms": 8822
+     "avg_watch_ms": 8839
     },
     "ml": {
      "views": 0,
@@ -1470,8 +1470,8 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
-    "ml_note": "0 views, 0 likes: not distributed (4th ML reel in a row)"
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "ml_note": "0-1 views, 0 likes: not distributed"
    }
   },
   {
@@ -1534,7 +1534,81 @@
    "posted_utc_ml": "2026-12-10T08:06:32Z",
    "yt_en_id": "zJJOuzl276s",
    "yt_ml_id": "cgo3dXouS5s",
-   "posted_utc_yt": "2026-12-10T08:08Z"
+   "posted_utc_yt": "2026-12-10T08:08Z",
+   "metrics": {
+    "en": {
+     "views": 117,
+     "reach": 108,
+     "saved": 3,
+     "shares": 0,
+     "total_interactions": 7,
+     "avg_watch_ms": 8472
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "ml_note": "0-1 views, 0 likes: not distributed"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "type": "dua_adhkar",
+   "topic": "Sayyid al-Istighfar, the master of seeking forgiveness: 'O Allah, You are my Lord ... So forgive me, for none forgives sins except You', with its morning/evening promise (Sahih al-Bukhari 6306), and 'who can forgive sins except Allah?' (Qur'an 3:135)",
+   "rotation_note": "Rotation: dua_adhkar after the 10th's prophet_story. Bukhari 6306 / Sayyid al-Istighfar and Qur'an 3:135 not used in the last 60 days (earlier duas: 2:201, 20:25-28, Bukhari 6369/6363, 20:114; dhikr: SubhanAllahi wa bihamdihi).",
+   "source": "Sunnah.com: Sahih al-Bukhari 6306 (Shaddad bin Aws; Book 80 Invocations, Hadith 3, ch. 'Afdal al-Istighfar'; USC-MSA 8/75/318), opened today via WebFetch; no separate grade shown (Sahih al-Bukhari). English clauses quoted verbatim from the page: 'The most superior way of asking for forgiveness from Allah is: O Allah, You are my Lord' / 'there is none worthy of worship except You. You have created me, and I am Your servant' / 'I am faithful to Your covenant and promise as much as I can' / 'I seek refuge in You from the evil of what I have done' / 'I acknowledge Your blessings upon me' / 'and I admit my sins' / 'So forgive me, for none forgives sins except You.' / day: 'If somebody recites it during the day with firm faith in it, and dies on the same day before the evening' + 'he will be from the people of Paradise'; night: 'if somebody recites it at night with firm faith in it, and dies before the morning'. Arabic matn copied from sunnah.com in pieces. dorar.net/hadith/sharh/9073 opened today: grade صحيح (al-Bukhari 6306, not in Muslim); sharh: called sayyid as the most excellent istighfar gathering the meanings of repentance; أبوء = أعترف; reward for one who says it موقنًا بها by day/night. Qur'an 3:135 via api.quran.com v4 (Uthmani; Saheeh Intl id 20 excerpt '…remember Allah and seek forgiveness for their sins - and who can forgive sins except Allah?…'; Malayalam id 37 excerpt, chillu normalised). The link 'the Qur'an asks the same' is our own observation of identical wording, not a tafsir claim. Malayalam hadith text is a meaning translation.",
+   "hook": {
+    "en": "The Prophet ﷺ called it the master of seeking forgiveness. Say it by day with firm faith, die before evening, and you are from the people of Paradise.",
+    "ml": "നബി ﷺ ഇതിനെ സയ്യിദുൽ ഇസ്തിഗ്ഫാർ എന്ന് വിളിച്ചു. ഉറച്ച വിശ്വാസത്തോടെ പകലിൽ ഇത് ചൊല്ലി, സന്ധ്യക്ക് മുമ്പ് മരിച്ചാൽ, അവൻ സ്വർഗവാസികളിൽ പെട്ടവനാണ്."
+   },
+   "hook_style": "named authority (the Prophet ﷺ) + superlative title ('the master of seeking forgiveness') + concrete reward up front",
+   "len_s": {
+    "en": 55.6,
+    "ml": 57.1
+   },
+   "spoken_s": {
+    "en": 49.6,
+    "ml": 51.2
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0) with the Arabic name سَيِّدُ الاسْتِغْفَارِ spoken by ar-XA-Chirp3-HD-Orus in the hook ({{...}} splice); the dua itself is read in English translation; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an (3:135 read in translation only). Loudness -16.5/-16.4 LUFS. No speech-to-text available here, so the splice and 'Qur'an' were not machine-checked by ear.",
+   "motion": "Theme 'istighfar' (engine/themes/istighfar.glsl): a still sea under the sky, from one day's end to the next morning. NEW motions: 'a day passes' - in the hook the sun crosses the sky and sets as 'before evening' is said; 'gathered into one' - drifting specks gather into one small light on the water on 'You have created me, and I am Your servant'; ring of gold closes round the light and creeping smoke is held back on 'I seek refuge'; 'washed clean' - gold specks fall on 'blessings', grey-rimmed stains spread on 'my sins', and on 'forgive me' light ripples run out and wash them to gold; 3:135: a wide light above the horizon lays a path over the sea; night clause: moonlit night then the first line of dawn on 'before morning'; CTA/end: sunrise. Full dua on the save card.",
+   "visual_variant": "ML uses 'istighfar_ml' (mirrored, emerald tint, horizon lower; motions retimed to the Malayalam narration; ref pill letter-spacing 1px so Malayalam doesn't break apart).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after, then YT EN+ML (YT API quota resets 08:00Z).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-11/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-11/ibadah-malayalam.mp4"
+   },
+   "caption_en": "The Prophet ﷺ called it the master of seeking forgiveness: Sayyid al-Istighfar. 🤍\n\n“O Allah, You are my Lord, there is none worthy of worship except You. You have created me, and I am Your servant. I am faithful to Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me, and I admit my sins. So forgive me, for none forgives sins except You.”\n\nWhoever says it during the day with firm faith and dies before evening, or at night and dies before morning, is from the people of Paradise. (Sahih al-Bukhari 6306)\n\n“…and who can forgive sins except Allah?” (Qur'an 3:135, Saheeh International)\n\nSave this, say it every morning and evening, and send it to someone you love.\n\n#islamicreminder #dua #sunnah #hadith #istighfar #islam",
+   "caption_ml": "നബി ﷺ ഇതിനെ സയ്യിദുൽ ഇസ്തിഗ്ഫാർ എന്ന് വിളിച്ചു: പാപമോചനപ്രാർത്ഥനകളുടെ നേതാവ്. 🤍\n\nاللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ\n\n“അല്ലാഹുവേ, നീയാണ് എന്റെ റബ്ബ്. നീയല്ലാതെ ആരാധനക്കർഹനായി ആരുമില്ല. നീ എന്നെ സൃഷ്ടിച്ചു, ഞാൻ നിന്റെ അടിമയാണ്. എനിക്ക് കഴിയുന്നിടത്തോളം നിന്നോടുള്ള കരാറിലും വാഗ്ദാനത്തിലും ഞാൻ ഉറച്ചുനിൽക്കുന്നു. ഞാൻ ചെയ്തുപോയതിന്റെ തിന്മയിൽ നിന്ന് നിന്നോട് ഞാൻ കാവൽ തേടുന്നു. നീ എനിക്ക് ചെയ്ത അനുഗ്രഹങ്ങൾ ഞാൻ സമ്മതിക്കുന്നു, എന്റെ പാപങ്ങളും ഞാൻ ഏറ്റുപറയുന്നു. അതിനാൽ എനിക്ക് പൊറുത്തുതരേണമേ, നീയല്ലാതെ പാപങ്ങൾ പൊറുക്കുന്നവനില്ല.”\n\nഉറച്ച വിശ്വാസത്തോടെ പകലിൽ ഇത് ചൊല്ലി സന്ധ്യക്ക് മുമ്പ് മരിക്കുന്നവനും, രാത്രിയിൽ ചൊല്ലി പ്രഭാതത്തിന് മുമ്പ് മരിക്കുന്നവനും സ്വർഗവാസികളിൽ പെട്ടവനാണ്. (സ്വഹീഹുൽ ബുഖാരി 6306)\n\n“…പാപങ്ങൾ പൊറുക്കുവാൻ അല്ലാഹുവല്ലാതെ ആരാണുള്ളത്‌?…” (ഖുർആൻ 3:135, വിവ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ)\n\nഇത് സേവ് ചെയ്യൂ, എല്ലാ രാവിലെയും വൈകുന്നേരവും ചൊല്ലൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#islamicreminder #dua #istighfar #malayalamislamic #ഇസ്ലാം #ദുആ",
+   "yt_en_title": "Sayyid al-Istighfar: The Master of Seeking Forgiveness | Sahih al-Bukhari 6306 #Shorts",
+   "yt_ml_title": "സയ്യിദുൽ ഇസ്തിഗ്ഫാർ | പാപമോചനത്തിന്റെ ഏറ്റവും ശ്രേഷ്ഠമായ ദുആ | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ called it the master of seeking forgiveness: Sayyid al-Istighfar. 🤍\n\n“O Allah, You are my Lord, there is none worthy of worship except You. You have created me, and I am Your servant. I am faithful to Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me, and I admit my sins. So forgive me, for none forgives sins except You.”\n\nWhoever says it during the day with firm faith and dies before evening, or at night and dies before morning, is from the people of Paradise. (Sahih al-Bukhari 6306)\n\n“…and who can forgive sins except Allah?” (Qur'an 3:135, Saheeh International)\n\nSave this, say it every morning and evening, and send it to someone you love.\n\n#islamicreminder #dua #sunnah #hadith #istighfar #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ ഇതിനെ സയ്യിദുൽ ഇസ്തിഗ്ഫാർ എന്ന് വിളിച്ചു: പാപമോചനപ്രാർത്ഥനകളുടെ നേതാവ്. 🤍\n\nاللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ\n\n“അല്ലാഹുവേ, നീയാണ് എന്റെ റബ്ബ്. നീയല്ലാതെ ആരാധനക്കർഹനായി ആരുമില്ല. നീ എന്നെ സൃഷ്ടിച്ചു, ഞാൻ നിന്റെ അടിമയാണ്. എനിക്ക് കഴിയുന്നിടത്തോളം നിന്നോടുള്ള കരാറിലും വാഗ്ദാനത്തിലും ഞാൻ ഉറച്ചുനിൽക്കുന്നു. ഞാൻ ചെയ്തുപോയതിന്റെ തിന്മയിൽ നിന്ന് നിന്നോട് ഞാൻ കാവൽ തേടുന്നു. നീ എനിക്ക് ചെയ്ത അനുഗ്രഹങ്ങൾ ഞാൻ സമ്മതിക്കുന്നു, എന്റെ പാപങ്ങളും ഞാൻ ഏറ്റുപറയുന്നു. അതിനാൽ എനിക്ക് പൊറുത്തുതരേണമേ, നീയല്ലാതെ പാപങ്ങൾ പൊറുക്കുന്നവനില്ല.”\n\nഉറച്ച വിശ്വാസത്തോടെ പകലിൽ ഇത് ചൊല്ലി സന്ധ്യക്ക് മുമ്പ് മരിക്കുന്നവനും, രാത്രിയിൽ ചൊല്ലി പ്രഭാതത്തിന് മുമ്പ് മരിക്കുന്നവനും സ്വർഗവാസികളിൽ പെട്ടവനാണ്. (സ്വഹീഹുൽ ബുഖാരി 6306)\n\n“…പാപങ്ങൾ പൊറുക്കുവാൻ അല്ലാഹുവല്ലാതെ ആരാണുള്ളത്‌?…” (ഖുർആൻ 3:135, വിവ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ)\n\nഇത് സേവ് ചെയ്യൂ, എല്ലാ രാവിലെയും വൈകുന്നേരവും ചൊല്ലൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#islamicreminder #dua #istighfar #malayalamislamic #ഇസ്ലാം #ദുആ\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "sayyid al istighfar",
+    "istighfar",
+    "dua",
+    "morning evening adhkar",
+    "hadith",
+    "sahih bukhari",
+    "islamic reminder",
+    "islam shorts"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "sayyidul istighfar",
+    "istighfar malayalam",
+    "dua malayalam",
+    "hadith malayalam",
+    "adhkar",
+    "islam"
+   ],
+   "status": "rendered; publishing at ~08:05Z"
   }
  ],
  "learnings": [
@@ -1661,6 +1735,10 @@
   {
    "date": "2026-12-10",
    "note": "14-day refresh (IG; YouTube Data API returned quotaExceeded via Composio this morning, so no new YT stats; its quota resets 08:00Z, before posting). 9 Dec EN (hadith qudsi, general curiosity hook 'what Allah does when you take one small step', 08:05Z) settled at 120 views/110 reach, 8.8s avg watch, 5 saves at ~22h: back to the EN norm (115-126) after the 8th's 345 views/14.0s outlier, so the 08:05Z slot holds the floor but the hook decides the ceiling. The 8th's hook gave concrete, high stakes up front (a named authority and 'the greatest verse of relief'); the 9th's was an abstract promise. ML IG: 9 Dec, posted 08:06Z right after EN, is again 0 views/0 likes: 4 undistributed ML reels in a row (6-9 Dec) across three different timings (09:41Z, 11:05Z, 08:06Z), so timing is ruled out; it is account-level (Adhil asked yesterday to check @ibadah.malayalam Account Status). Apply today (one variable, EN hook): open with stacked concrete stakes about a named prophet ('Ya'qub lost his son Yusuf, then a second son, then his eyesight. Listen to what he said.') instead of an abstract promise. Keep EN 08:05Z, IG ML right after (no more ML timing changes until the account issue is resolved), YT after, Orus, card_hold false. Rotation: prophet_story."
+  },
+  {
+   "date": "2026-12-11",
+   "note": "14-day refresh (IG; YouTube Data API again quotaExceeded via Composio at ~04:00Z, no new YT stats). 10 Dec EN (Ya'qub, stacked-losses hook, 08:05Z) settled at 117 views/108 reach, 8.5s avg watch, 3 saves at ~20h: same as the EN norm (115-126), so stacked concrete stakes about a story did NOT recreate the 8th's 346 views/13.9s. What the 8th had and the 9th/10th lacked: a named authority giving a superlative verdict ('the greatest verse of relief'). ML IG: 10 Dec is the 5th undistributed reel in a row (6-10 Dec, 0 views/0 likes); still account-level, Adhil to check @ibadah.malayalam Account Status. Apply today (one variable, EN hook): authority + superlative + a concrete reward up front - 'The Prophet ﷺ called it the master of seeking forgiveness (Sayyid al-Istighfar). Say it by day with firm faith, die before evening, and you are from the people of Paradise.' Keep 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: dua_adhkar."
   }
  ]
 }
