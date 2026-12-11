@@ -863,10 +863,10 @@
      "total_interactions": 2,
      "avg_watch_ms": 5808
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "yt": {
      "en_views": 561,
-     "ml_views": 1055
+     "ml_views": 1058
     }
    }
   },
@@ -949,10 +949,10 @@
      "total_interactions": 11,
      "avg_watch_ms": 8242
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "yt": {
      "en_views": 34,
-     "ml_views": 3582
+     "ml_views": 3586
     }
    }
   },
@@ -1033,10 +1033,10 @@
      "total_interactions": 16,
      "avg_watch_ms": 7268
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "yt": {
      "en_views": 124,
-     "ml_views": 1039
+     "ml_views": 1040
     }
    }
   },
@@ -1121,10 +1121,10 @@
      "total_interactions": 3,
      "avg_watch_ms": 4773
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "yt": {
      "en_views": 74,
-     "ml_views": 729
+     "ml_views": 732
     }
    }
   },
@@ -1207,11 +1207,11 @@
      "total_interactions": 0,
      "avg_watch_ms": 3001
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
-     "ml_views": 1190
+     "ml_views": 1240
     }
    }
   },
@@ -1296,11 +1296,11 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
-     "en_views": 144,
-     "ml_views": 1178
+     "en_views": 146,
+     "ml_views": 1196
     }
    }
   },
@@ -1385,10 +1385,10 @@
      "avg_watch_ms": 0
     },
     "yt": {
-     "en_views": 320,
-     "ml_views": 484
+     "en_views": 368,
+     "ml_views": 650
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
     "ml_note": "0-1 views, 0 likes: not distributed"
    }
   },
@@ -1470,8 +1470,12 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
-    "ml_note": "0-1 views, 0 likes: not distributed"
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "ml_note": "0-1 views, 0 likes: not distributed",
+    "yt": {
+     "en_views": 960,
+     "ml_views": 1051
+    }
    }
   },
   {
@@ -1552,8 +1556,12 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
-    "ml_note": "0-1 views, 0 likes: not distributed"
+    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "ml_note": "0-1 views, 0 likes: not distributed",
+    "yt": {
+     "en_views": 595,
+     "ml_views": 964
+    }
    }
   },
   {
@@ -1608,7 +1616,16 @@
     "adhkar",
     "islam"
    ],
-   "status": "rendered; publishing at ~08:05Z"
+   "status": "published: IG EN 08:04Z, IG ML 08:06Z, YT EN+ML ~08:09Z",
+   "en_media_id": "18136024297870232",
+   "en_url": "https://www.instagram.com/reel/DgzQaszh0ff/",
+   "posted_utc_en": "2026-12-11T08:04:45Z",
+   "ml_media_id": "18121015334597847",
+   "ml_url": "https://www.instagram.com/reel/DgzQn41BIZW/",
+   "posted_utc_ml": "2026-12-11T08:06:33Z",
+   "yt_en_id": "FCpvVCqqVsg",
+   "yt_ml_id": "wHcadHUXaS0",
+   "posted_utc_yt": "2026-12-11T08:09Z"
   }
  ],
  "learnings": [
@@ -1738,7 +1755,7 @@
   },
   {
    "date": "2026-12-11",
-   "note": "14-day refresh (IG; YouTube Data API again quotaExceeded via Composio at ~04:00Z, no new YT stats). 10 Dec EN (Ya'qub, stacked-losses hook, 08:05Z) settled at 117 views/108 reach, 8.5s avg watch, 3 saves at ~20h: same as the EN norm (115-126), so stacked concrete stakes about a story did NOT recreate the 8th's 346 views/13.9s. What the 8th had and the 9th/10th lacked: a named authority giving a superlative verdict ('the greatest verse of relief'). ML IG: 10 Dec is the 5th undistributed reel in a row (6-10 Dec, 0 views/0 likes); still account-level, Adhil to check @ibadah.malayalam Account Status. Apply today (one variable, EN hook): authority + superlative + a concrete reward up front - 'The Prophet ﷺ called it the master of seeking forgiveness (Sayyid al-Istighfar). Say it by day with firm faith, die before evening, and you are from the people of Paradise.' Keep 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: dua_adhkar."
+   "note": "14-day refresh (IG; YouTube Data API again quotaExceeded via Composio at ~04:00Z, no new YT stats). 10 Dec EN (Ya'qub, stacked-losses hook, 08:05Z) settled at 117 views/108 reach, 8.5s avg watch, 3 saves at ~20h: same as the EN norm (115-126), so stacked concrete stakes about a story did NOT recreate the 8th's 346 views/13.9s. What the 8th had and the 9th/10th lacked: a named authority giving a superlative verdict ('the greatest verse of relief'). ML IG: 10 Dec is the 5th undistributed reel in a row (6-10 Dec, 0 views/0 likes); still account-level, Adhil to check @ibadah.malayalam Account Status. Apply today (one variable, EN hook): authority + superlative + a concrete reward up front - 'The Prophet ﷺ called it the master of seeking forgiveness (Sayyid al-Istighfar). Say it by day with firm faith, die before evening, and you are from the people of Paradise.' Keep 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: dua_adhkar. YT addendum (stats at 08:10Z after quota reset): EN Shorts are climbing - 9 Dec 960, 10 Dec 595 views (vs 34-146 for 3-7 Dec); ML Shorts steady at 650-1240 (3 Dec 3586). On YT the Malayalam audience is healthy, so the IG ML zero-distribution is specific to the @ibadah.malayalam IG account."
   }
  ]
 }
