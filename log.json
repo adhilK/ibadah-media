@@ -294,7 +294,7 @@
      "total_interactions": 7,
      "avg_watch_ms": 3330
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
    }
   },
   {
@@ -343,7 +343,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 5713
     },
-    "checked": "2026-12-08 (IG via API; YT 403 quotaExceeded)"
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
    }
   },
   {
@@ -380,7 +380,7 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "avg_watch_ms": 3100
+     "avg_watch_ms": 3115
     },
     "ml": {
      "views": 134,
@@ -388,9 +388,9 @@
      "saved": 1,
      "shares": 0,
      "total_interactions": 2,
-     "avg_watch_ms": 6800
+     "avg_watch_ms": 6849
     },
-    "checked": "2026-12-09 (IG + YT via API)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 89,
      "ml_views": 265
@@ -470,7 +470,7 @@
      "total_interactions": 6,
      "avg_watch_ms": 4767
     },
-    "checked": "2026-12-10 (IG via API; YT quotaExceeded, YT figures kept from last check)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 255,
      "ml_views": 1247
@@ -523,7 +523,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 7550
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 707,
      "ml_views": 1432
@@ -606,7 +606,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG via API; YT quotaExceeded at 04:00Z, YT figures kept from last check)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 188,
      "ml_views": 145
@@ -863,7 +863,7 @@
      "total_interactions": 2,
      "avg_watch_ms": 5808
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 561,
      "ml_views": 1058
@@ -949,7 +949,7 @@
      "total_interactions": 11,
      "avg_watch_ms": 8242
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 34,
      "ml_views": 3586
@@ -1033,7 +1033,7 @@
      "total_interactions": 16,
      "avg_watch_ms": 7268
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 124,
      "ml_views": 1040
@@ -1121,7 +1121,7 @@
      "total_interactions": 3,
      "avg_watch_ms": 4773
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 74,
      "ml_views": 732
@@ -1207,7 +1207,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 3001
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
@@ -1296,7 +1296,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 146,
@@ -1370,7 +1370,7 @@
    "metrics": {
     "en": {
      "views": 346,
-     "reach": 285,
+     "reach": 286,
      "saved": 11,
      "shares": 4,
      "total_interactions": 29,
@@ -1388,7 +1388,7 @@
      "en_views": 368,
      "ml_views": 650
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed"
    }
   },
@@ -1470,7 +1470,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 960,
@@ -1541,12 +1541,12 @@
    "posted_utc_yt": "2026-12-10T08:08Z",
    "metrics": {
     "en": {
-     "views": 117,
+     "views": 118,
      "reach": 108,
      "saved": 3,
      "shares": 0,
      "total_interactions": 7,
-     "avg_watch_ms": 8472
+     "avg_watch_ms": 8400
     },
     "ml": {
      "views": 0,
@@ -1556,7 +1556,7 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-11 (IG ~04:00Z; YT at 08:10Z after quota reset)",
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 595,
@@ -1625,7 +1625,80 @@
    "posted_utc_ml": "2026-12-11T08:06:33Z",
    "yt_en_id": "FCpvVCqqVsg",
    "yt_ml_id": "wHcadHUXaS0",
-   "posted_utc_yt": "2026-12-11T08:09Z"
+   "posted_utc_yt": "2026-12-11T08:09Z",
+   "metrics": {
+    "en": {
+     "views": 7,
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 844
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "type": "ayah",
+   "topic": "Ayat al-Kursi (Qur'an 2:255), the greatest verse in the Book of Allah: Ubayy ibn Ka'b's answer and the Prophet's 'May knowledge be pleasant for you, O Abu'l-Mundhir!' (Sahih Muslim 810); 'neither drowsiness overtakes Him nor sleep' and 'His Kursi extends over the heavens and the earth', with Ibn Kathir",
+   "rotation_note": "Rotation: ayah after the 11th's dua_adhkar. Qur'an 2:255 and Muslim 810 never used before (grep of log/scripts).",
+   "source": "Opened today: api.quran.com v4 verses/by_key/2:255 (Uthmani; Saheeh Intl id 20, footnote markers removed; Malayalam id 37, chillu normalised). sunnah.com/muslim:810 and beta.sunnah.com/muslim:810 via WebFetch (Book 6 Hadith 313, USC-MSA 4/1768; no grade shown; English quoted: 'I said: Allah, there is no god but He, the Living, the Eternal.' / 'Thereupon he struck me on my breast and said: May knowledge be pleasant for you, O Abu'l-Mundhir!'; Arabic pieces copied). dorar.net/hadith/sharh/64099: صحيح, Muslim 810 (not in Bukhari); sharh (Ibn Taymiyyah, Majmu' al-Fatawa 17/130): greatest because it gathers Allah's names and attributes. quran.com tafsir 169 (Ibn Kathir abridged) on 2:255: 'the authentic Hadith describes it as the greatest Ayah in the Book of Allah'; 'no shortcoming, unawareness or ignorance ever touches Allah ... has perfect watch over everything'. Left out: the bedtime-guard hadith (Bukhari 2311/3275/5010), because dorar grades it mu'allaq, not sahih/hasan. Malayalam hadith card text is a meaning translation.",
+   "hook": {
+    "en": "The Prophet ﷺ asked a companion: which verse in the Book of Allah is the greatest?",
+    "ml": "നബി ﷺ ഒരു സ്വഹാബിയോട് ചോദിച്ചു: അല്ലാഹുവിന്റെ ഗ്രന്ഥത്തിലെ ഏറ്റവും മഹത്തായ ആയത്ത് ഏതാണ്?"
+   },
+   "hook_style": "named authority (the Prophet ﷺ) + superlative ('the greatest verse') posed as a question; answer withheld one line",
+   "len_s": {
+    "en": 48.8,
+    "ml": 50.2
+   },
+   "spoken_s": {
+    "en": 43.2,
+    "ml": 44.6
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), 'Ayat al-Kursi' spoken by ar-XA-Chirp3-HD-Orus via {{آيَةُ الْكُرْسِيِّ}}; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice reads translations only. Loudness -16.2/-16.5 LUFS. No speech-to-text here, so 'Ubayy ibn Ka'b' and 'Kursi' in the English voice were not machine-checked by ear.",
+   "motion": "Theme 'kursi' (engine/themes/kursi.glsl): a plain under the night sky. Stars come out one by one and a gold star brightens on the question; NEW 'knowledge blooms' - rings of light open from the star on 'May knowledge be pleasant for you'; NEW 'the sky that never sleeps' - star trails sweep round the pole while the homes' lights go out one by one on 'neither drowsiness overtakes Him nor sleep'; NEW 'pull back' - the camera rises until the plain curves into a small globe in the heavens with the galaxy band and steady orbits on 'His Kursi extends over the heavens and the earth'; a wave of light reaches every point on 'perfect watch over everything'; dawn on the CTA/end card. Kursi itself is not depicted.",
+   "visual_variant": "ML uses 'kursi_ml' (mirrored, emerald tint, horizon lower; bloom retimed to the Malayalam narration).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after, then YT EN+ML (YT API quota resets 08:00Z).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-12/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-12/ibadah-malayalam.mp4"
+   },
+   "caption_en": "The Prophet ﷺ asked Ubayy ibn Ka‘b: which verse in the Book of Allah is the greatest? He answered with Ayat al-Kursi, and the Prophet ﷺ struck his chest and said: “May knowledge be pleasant for you, O Abu'l-Mundhir!” (Sahih Muslim 810) 🤍\n\n“Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursī extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.” (Qur'an 2:255, Saheeh International)\n\nIbn Kathir: no shortcoming, unawareness or ignorance ever touches Allah; He has perfect watch over everything.\n\nSave this, learn it by heart, and send it to someone you love.\n\n#islamicreminder #quran #ayatalkursi #hadith #sunnah #islam",
+   "caption_ml": "നബി ﷺ ഉബയ്യ് ബ്നു കഅ്ബിനോട് (റ) ചോദിച്ചു: അല്ലാഹുവിന്റെ ഗ്രന്ഥത്തിലെ ഏറ്റവും മഹത്തായ ആയത്ത് ഏതാണ്? അദ്ദേഹം ആയത്തുൽ കുർസിയ്യ് പറഞ്ഞു. നബി ﷺ അദ്ദേഹത്തിന്റെ നെഞ്ചിൽ തട്ടി പറഞ്ഞു: “അബുൽ മുൻദിർ, ഈ അറിവ് നിനക്ക് സന്തോഷമേകട്ടെ!” (സ്വഹീഹ് മുസ്‌ലിം 810) 🤍\n\nٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ\n\n“അല്ലാഹു - അവനല്ലാതെ ദൈവമില്ല. എന്നെന്നും ജീവിച്ചിരിക്കുന്നവൻ. എല്ലാം നിയന്ത്രിക്കുന്നവൻ. മയക്കമോ ഉറക്കമോ അവനെ ബാധിക്കുകയില്ല. അവന്റേതാണ് ആകാശഭൂമികളിലുള്ളതെല്ലാം. അവന്റെ അനുവാദപ്രകാരമല്ലാതെ അവന്റെയടുക്കൽ ശുപാർശ നടത്താനാരുണ്ട്? അവരുടെ മുമ്പിലുള്ളതും അവർക്ക് പിന്നിലുള്ളതും അവൻ അറിയുന്നു. അവന്റെ അറിവിൽ നിന്ന് അവൻ ഇച്ഛിക്കുന്നതല്ലാതെ (മറ്റൊന്നും) അവർക്ക് സൂക്ഷ്മമായി അറിയാൻ കഴിയില്ല. അവന്റെ അധികാരപീഠം ആകാശഭൂമികളെ മുഴുവൻ ഉൾകൊള്ളുന്നതാകുന്നു. അവയുടെ സംരക്ഷണം അവന്ന് ഒട്ടും ഭാരമുള്ളതല്ല. അവൻ ഉന്നതനും മഹാനുമത്രെ.” (ഖുർആൻ 2:255, വിവ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ)\n\nഇബ്നു കസീർ: ഒരു കുറവോ അശ്രദ്ധയോ അറിവില്ലായ്മയോ ഒരിക്കലും അല്ലാഹുവിനെ ബാധിക്കില്ല; എല്ലാറ്റിനെയും അവൻ പൂർണമായി നിരീക്ഷിക്കുന്നു.\n\nഇത് സേവ് ചെയ്യൂ, മനഃപാഠമാക്കൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#islamicreminder #quran #ayatulkursi #malayalamislamic #ഇസ്ലാം #ഖുർആൻ",
+   "yt_en_title": "Ayat al-Kursi: The Greatest Verse in the Qur'an | Sahih Muslim 810 #Shorts",
+   "yt_ml_title": "ആയത്തുൽ കുർസിയ്യ് | ഖുർആനിലെ ഏറ്റവും മഹത്തായ ആയത്ത് | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ asked Ubayy ibn Ka‘b: which verse in the Book of Allah is the greatest? He answered with Ayat al-Kursi, and the Prophet ﷺ struck his chest and said: “May knowledge be pleasant for you, O Abu'l-Mundhir!” (Sahih Muslim 810) 🤍\n\n“Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursī extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.” (Qur'an 2:255, Saheeh International)\n\nIbn Kathir: no shortcoming, unawareness or ignorance ever touches Allah; He has perfect watch over everything.\n\nSave this, learn it by heart, and send it to someone you love.\n\n#islamicreminder #quran #ayatalkursi #hadith #sunnah #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ ഉബയ്യ് ബ്നു കഅ്ബിനോട് (റ) ചോദിച്ചു: അല്ലാഹുവിന്റെ ഗ്രന്ഥത്തിലെ ഏറ്റവും മഹത്തായ ആയത്ത് ഏതാണ്? അദ്ദേഹം ആയത്തുൽ കുർസിയ്യ് പറഞ്ഞു. നബി ﷺ അദ്ദേഹത്തിന്റെ നെഞ്ചിൽ തട്ടി പറഞ്ഞു: “അബുൽ മുൻദിർ, ഈ അറിവ് നിനക്ക് സന്തോഷമേകട്ടെ!” (സ്വഹീഹ് മുസ്‌ലിം 810) 🤍\n\nٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ\n\n“അല്ലാഹു - അവനല്ലാതെ ദൈവമില്ല. എന്നെന്നും ജീവിച്ചിരിക്കുന്നവൻ. എല്ലാം നിയന്ത്രിക്കുന്നവൻ. മയക്കമോ ഉറക്കമോ അവനെ ബാധിക്കുകയില്ല. അവന്റേതാണ് ആകാശഭൂമികളിലുള്ളതെല്ലാം. അവന്റെ അനുവാദപ്രകാരമല്ലാതെ അവന്റെയടുക്കൽ ശുപാർശ നടത്താനാരുണ്ട്? അവരുടെ മുമ്പിലുള്ളതും അവർക്ക് പിന്നിലുള്ളതും അവൻ അറിയുന്നു. അവന്റെ അറിവിൽ നിന്ന് അവൻ ഇച്ഛിക്കുന്നതല്ലാതെ (മറ്റൊന്നും) അവർക്ക് സൂക്ഷ്മമായി അറിയാൻ കഴിയില്ല. അവന്റെ അധികാരപീഠം ആകാശഭൂമികളെ മുഴുവൻ ഉൾകൊള്ളുന്നതാകുന്നു. അവയുടെ സംരക്ഷണം അവന്ന് ഒട്ടും ഭാരമുള്ളതല്ല. അവൻ ഉന്നതനും മഹാനുമത്രെ.” (ഖുർആൻ 2:255, വിവ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ)\n\nഇബ്നു കസീർ: ഒരു കുറവോ അശ്രദ്ധയോ അറിവില്ലായ്മയോ ഒരിക്കലും അല്ലാഹുവിനെ ബാധിക്കില്ല; എല്ലാറ്റിനെയും അവൻ പൂർണമായി നിരീക്ഷിക്കുന്നു.\n\nഇത് സേവ് ചെയ്യൂ, മനഃപാഠമാക്കൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#islamicreminder #quran #ayatulkursi #malayalamislamic #ഇസ്ലാം #ഖുർആൻ\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "ayat al kursi",
+    "ayatul kursi",
+    "greatest verse quran",
+    "quran 2 255",
+    "sahih muslim",
+    "islamic reminder",
+    "quran shorts",
+    "islam"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "ayatul kursi malayalam",
+    "ആയത്തുൽ കുർസിയ്യ്",
+    "quran malayalam",
+    "hadith malayalam",
+    "islamic speech malayalam",
+    "islam"
+   ],
+   "status": "rendered and pushed; posting at ~08:05Z"
   }
  ],
  "learnings": [
@@ -1756,6 +1829,10 @@
   {
    "date": "2026-12-11",
    "note": "14-day refresh (IG; YouTube Data API again quotaExceeded via Composio at ~04:00Z, no new YT stats). 10 Dec EN (Ya'qub, stacked-losses hook, 08:05Z) settled at 117 views/108 reach, 8.5s avg watch, 3 saves at ~20h: same as the EN norm (115-126), so stacked concrete stakes about a story did NOT recreate the 8th's 346 views/13.9s. What the 8th had and the 9th/10th lacked: a named authority giving a superlative verdict ('the greatest verse of relief'). ML IG: 10 Dec is the 5th undistributed reel in a row (6-10 Dec, 0 views/0 likes); still account-level, Adhil to check @ibadah.malayalam Account Status. Apply today (one variable, EN hook): authority + superlative + a concrete reward up front - 'The Prophet ﷺ called it the master of seeking forgiveness (Sayyid al-Istighfar). Say it by day with firm faith, die before evening, and you are from the people of Paradise.' Keep 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: dua_adhkar. YT addendum (stats at 08:10Z after quota reset): EN Shorts are climbing - 9 Dec 960, 10 Dec 595 views (vs 34-146 for 3-7 Dec); ML Shorts steady at 650-1240 (3 Dec 3586). On YT the Malayalam audience is healthy, so the IG ML zero-distribution is specific to the @ibadah.malayalam IG account."
+  },
+  {
+   "date": "2026-12-12",
+   "note": "14-day IG (refreshed ~04:00Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). Alarm: 11 Dec EN (Sayyid al-Istighfar, 08:04Z) has only 7 views/7 reach, 0 likes, 0.8s avg watch at ~20h, vs the EN floor of 115-126 for every 08:05Z reel since 6 Dec (10 Dec settled 118, 9 Dec 124, 8 Dec 346). That is the same not-distributed signature as @ibadah.malayalam since 6 Dec (ML 11 Dec: 0/0 again, 6th in a row). One reel can't separate an account-level limit spreading to @ibadah.daily from a reel-level issue, but the 11th was also the longest EN reel ever (49.6s spoken, 55.6s total) with a dua-text-heavy caption. Apply today (one variable): spoken length back to ~43s (EN 43.2s, ML 44.6s) while keeping the authority + superlative hook (as a question: 'which verse in the Book of Allah is the greatest?'), 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: ayah. Check tomorrow: if 12 Dec EN also stays under ~20 views, treat @ibadah.daily as limited too and ask Adhil to check its Account Status."
   }
  ]
 }
