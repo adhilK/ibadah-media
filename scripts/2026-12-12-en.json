@@ -1,0 +1,69 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "kursi",
+ "end_bg": 18,
+ "endcard": "The greatest verse in the Book of Allah · learn it by heart",
+ "save": {
+  "ar": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ\nلَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ",
+  "tr": "“Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining…”",
+  "ref": "Qur'an 2 : 255 · Ayat al-Kursi"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, asked a companion: which verse in the Book of Allah is the greatest?",
+   "cap": "The Prophet ﷺ asked a companion: which verse in the Book of Allah is the greatest?",
+   "bg": 10
+  },
+  {
+   "say": "Ubayy ibn Ka'b named this verse. And the Prophet struck him on his chest and said: May knowledge be pleasant for you!",
+   "scene": "h1",
+   "cap": "Ubayy ibn Ka‘b named this verse. The Prophet ﷺ struck him on his chest and said: “May knowledge be pleasant for you!”",
+   "bg": 11
+  },
+  {
+   "say": "{{آيَةُ الْكُرْسِيِّ}}: Allah, there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep.",
+   "scene": "v1",
+   "cap": "Ayat al-Kursi: “Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep…”",
+   "bg": 12
+  },
+  {
+   "say": "His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+   "scene": "v3",
+   "cap": "“…His Kursī extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.”",
+   "bg": 14
+  },
+  {
+   "say": "Ibn Kathir explains: no shortcoming, unawareness or ignorance ever touches Allah. He has perfect watch over everything.",
+   "cap": "Ibn Kathir: no shortcoming, unawareness or ignorance ever touches Allah. He has perfect watch over everything.",
+   "bg": 15
+  },
+  {
+   "say": "Save this, learn it by heart, and send it to someone you love.",
+   "cap": "Save this, learn it by heart, and send it to someone you love 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "قُلْتُ اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ\nفَضَرَبَ فِي صَدْرِي وَقَالَ\nوَاللَّهِ لِيَهْنِكَ الْعِلْمُ أَبَا الْمُنْذِرِ",
+   "tr": "“…I said: Allah, there is no god but He, the Living, the Eternal. Thereupon he struck me on my breast and said: May knowledge be pleasant for you, O Abu'l-Mundhir!”",
+   "ref": "Sahih Muslim 810"
+  },
+  "v1": {
+   "ar": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ\nلَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ",
+   "tr": "“Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep…”",
+   "ref": "Qur'an 2 : 255"
+  },
+  "v3": {
+   "ar": "وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ\nوَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+   "tr": "“…His Kursī extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.”",
+   "ref": "Qur'an 2 : 255"
+  }
+ },
+ "card_hold": false
+}
