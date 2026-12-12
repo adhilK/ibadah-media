@@ -610,6 +610,11 @@
     "yt": {
      "en_views": 188,
      "ml_views": 145
+    },
+    "yt_views": {
+     "en": 190,
+     "ml": 145,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -867,6 +872,11 @@
     "yt": {
      "en_views": 561,
      "ml_views": 1058
+    },
+    "yt_views": {
+     "en": 561,
+     "ml": 1058,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -953,6 +963,11 @@
     "yt": {
      "en_views": 34,
      "ml_views": 3586
+    },
+    "yt_views": {
+     "en": 34,
+     "ml": 3592,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1037,6 +1052,11 @@
     "yt": {
      "en_views": 124,
      "ml_views": 1040
+    },
+    "yt_views": {
+     "en": 124,
+     "ml": 1040,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1125,6 +1145,11 @@
     "yt": {
      "en_views": 74,
      "ml_views": 732
+    },
+    "yt_views": {
+     "en": 74,
+     "ml": 733,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1212,6 +1237,11 @@
     "yt": {
      "en_views": 46,
      "ml_views": 1240
+    },
+    "yt_views": {
+     "en": 46,
+     "ml": 1241,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1301,6 +1331,11 @@
     "yt": {
      "en_views": 146,
      "ml_views": 1196
+    },
+    "yt_views": {
+     "en": 147,
+     "ml": 1197,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1389,7 +1424,12 @@
      "ml_views": 650
     },
     "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
-    "ml_note": "0-1 views, 0 likes: not distributed"
+    "ml_note": "0-1 views, 0 likes: not distributed",
+    "yt_views": {
+     "en": 370,
+     "ml": 673,
+     "checked": "2026-12-12 08:10Z"
+    }
    }
   },
   {
@@ -1475,6 +1515,11 @@
     "yt": {
      "en_views": 960,
      "ml_views": 1051
+    },
+    "yt_views": {
+     "en": 1008,
+     "ml": 1090,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1561,6 +1606,11 @@
     "yt": {
      "en_views": 595,
      "ml_views": 964
+    },
+    "yt_views": {
+     "en": 658,
+     "ml": 979,
+     "checked": "2026-12-12 08:10Z"
     }
    }
   },
@@ -1643,7 +1693,12 @@
      "total_interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "yt_views": {
+     "en": 657,
+     "ml": 1888,
+     "checked": "2026-12-12 08:10Z"
+    }
    }
   },
   {
@@ -1698,7 +1753,16 @@
     "islamic speech malayalam",
     "islam"
    ],
-   "status": "rendered and pushed; posting at ~08:05Z"
+   "status": "published: IG EN 08:05Z, IG ML 08:06Z, YT EN+ML ~08:09Z",
+   "en_media_id": "18133955387311593",
+   "en_url": "https://www.instagram.com/reel/Dg11Sn0xNky/",
+   "posted_utc_en": "2026-12-12T08:05:27Z",
+   "ml_media_id": "18006957305809805",
+   "ml_url": "https://www.instagram.com/reel/Dg11ZCExihO/",
+   "posted_utc_ml": "2026-12-12T08:05:59Z",
+   "yt_en_id": "oAKa-bnsT-k",
+   "yt_ml_id": "1kIENlOSJc8",
+   "posted_utc_yt": "2026-12-12T08:09Z"
   }
  ],
  "learnings": [
@@ -1832,7 +1896,7 @@
   },
   {
    "date": "2026-12-12",
-   "note": "14-day IG (refreshed ~04:00Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). Alarm: 11 Dec EN (Sayyid al-Istighfar, 08:04Z) has only 7 views/7 reach, 0 likes, 0.8s avg watch at ~20h, vs the EN floor of 115-126 for every 08:05Z reel since 6 Dec (10 Dec settled 118, 9 Dec 124, 8 Dec 346). That is the same not-distributed signature as @ibadah.malayalam since 6 Dec (ML 11 Dec: 0/0 again, 6th in a row). One reel can't separate an account-level limit spreading to @ibadah.daily from a reel-level issue, but the 11th was also the longest EN reel ever (49.6s spoken, 55.6s total) with a dua-text-heavy caption. Apply today (one variable): spoken length back to ~43s (EN 43.2s, ML 44.6s) while keeping the authority + superlative hook (as a question: 'which verse in the Book of Allah is the greatest?'), 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: ayah. Check tomorrow: if 12 Dec EN also stays under ~20 views, treat @ibadah.daily as limited too and ask Adhil to check its Account Status."
+   "note": "14-day IG (refreshed ~04:00Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). Alarm: 11 Dec EN (Sayyid al-Istighfar, 08:04Z) has only 7 views/7 reach, 0 likes, 0.8s avg watch at ~20h, vs the EN floor of 115-126 for every 08:05Z reel since 6 Dec (10 Dec settled 118, 9 Dec 124, 8 Dec 346). That is the same not-distributed signature as @ibadah.malayalam since 6 Dec (ML 11 Dec: 0/0 again, 6th in a row). One reel can't separate an account-level limit spreading to @ibadah.daily from a reel-level issue, but the 11th was also the longest EN reel ever (49.6s spoken, 55.6s total) with a dua-text-heavy caption. Apply today (one variable): spoken length back to ~43s (EN 43.2s, ML 44.6s) while keeping the authority + superlative hook (as a question: 'which verse in the Book of Allah is the greatest?'), 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: ayah. Check tomorrow: if 12 Dec EN also stays under ~20 views, treat @ibadah.daily as limited too and ask Adhil to check its Account Status. YT addendum (08:10Z after quota reset): the 11 Dec reel did normally on YouTube (EN Short 657 views, ML Short 1888, the ML's 2nd best after 3 Dec's 3592), so the 11 Dec content/length is not what killed the IG EN reel: the IG-side zero distribution now looks account-level on @ibadah.daily too. EN Shorts keep climbing (9 Dec 1008, 10 Dec 658, 11 Dec 657 vs 34-190 before 8 Dec)."
   }
  ]
 }
