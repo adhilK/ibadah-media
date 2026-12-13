@@ -878,7 +878,7 @@
     "yt_views": {
      "en": 561,
      "ml": 1058,
-     "checked": "2026-12-12 08:10Z"
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -970,8 +970,8 @@
     },
     "yt_views": {
      "en": 34,
-     "ml": 3592,
-     "checked": "2026-12-12 08:10Z"
+     "ml": 3593,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1062,7 +1062,7 @@
     "yt_views": {
      "en": 124,
      "ml": 1040,
-     "checked": "2026-12-12 08:10Z"
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1157,7 +1157,7 @@
     "yt_views": {
      "en": 74,
      "ml": 733,
-     "checked": "2026-12-12 08:10Z"
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1250,8 +1250,8 @@
     },
     "yt_views": {
      "en": 46,
-     "ml": 1241,
-     "checked": "2026-12-12 08:10Z"
+     "ml": 1242,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1346,8 +1346,8 @@
     },
     "yt_views": {
      "en": 147,
-     "ml": 1197,
-     "checked": "2026-12-12 08:10Z"
+     "ml": 1211,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1441,8 +1441,8 @@
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
      "en": 370,
-     "ml": 673,
-     "checked": "2026-12-12 08:10Z"
+     "ml": 675,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1533,9 +1533,9 @@
      "ml_views": 1051
     },
     "yt_views": {
-     "en": 1008,
-     "ml": 1090,
-     "checked": "2026-12-12 08:10Z"
+     "en": 1012,
+     "ml": 1094,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1626,9 +1626,9 @@
      "ml_views": 964
     },
     "yt_views": {
-     "en": 658,
-     "ml": 979,
-     "checked": "2026-12-12 08:10Z"
+     "en": 678,
+     "ml": 981,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1715,9 +1715,9 @@
     },
     "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
-     "en": 657,
-     "ml": 1888,
-     "checked": "2026-12-12 08:10Z"
+     "en": 857,
+     "ml": 3237,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1802,6 +1802,11 @@
      "total_interactions": 5,
      "avg_watch_ms": 7156,
      "likes": 3
+    },
+    "yt_views": {
+     "en": 820,
+     "ml": 1196,
+     "checked": "2026-12-13 08:08Z"
     }
    }
   },
@@ -1856,7 +1861,16 @@
     "പാപ്പരായവൻ",
     "islam"
    ],
-   "status": "rendered"
+   "status": "published: IG EN 08:05Z, IG ML 08:06Z, YT EN+ML ~08:08Z",
+   "en_media_id": "18121171910144888",
+   "en_url": "https://www.instagram.com/reel/Dg4aIJ6tpnT/",
+   "posted_utc_en": "2026-12-13T08:05:27Z",
+   "ml_media_id": "17962026471320435",
+   "ml_url": "https://www.instagram.com/reel/Dg4aM1WJ5su/",
+   "posted_utc_ml": "2026-12-13T08:06:07Z",
+   "yt_en_id": "Pilgwc78RDU",
+   "yt_ml_id": "zwYMxOjKBXs",
+   "posted_utc_yt": "2026-12-13T08:08Z"
   }
  ],
  "learnings": [
@@ -1994,7 +2008,7 @@
   },
   {
    "date": "2026-12-13",
-   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, stats retried after the 08:00Z reset). Recovery on both IG accounts: 12 Dec EN (Ayat al-Kursi, authority+superlative hook as a question, 43.2s spoken, 08:05Z) at 134 views/105 reach, 11.8s avg watch (2nd best watch after the 8th's 13.9s), 10 likes, 2 saves at ~20h; and 12 Dec ML is the first distributed @ibadah.malayalam reel since 5 Dec: 160 views/143 reach, 7.2s avg watch, 3 likes. So the 11th's 7-view EN reel was a one-off (or the long 49.6s/dua-heavy version), not an account limit, and the ML zero-distribution streak (6-11 Dec) has ended without any timing change. What worked on the 12th: the Prophet ﷺ asks a question with a superlative, answer withheld one line, ~43s. Apply today (replicate, change nothing else but topic): same question-form authority hook on a hadith ('The Prophet ﷺ asked his companions: do you know who is truly bankrupt?'), spoken length ~43s, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: hadith."
+   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, stats retried after the 08:00Z reset). Recovery on both IG accounts: 12 Dec EN (Ayat al-Kursi, authority+superlative hook as a question, 43.2s spoken, 08:05Z) at 134 views/105 reach, 11.8s avg watch (2nd best watch after the 8th's 13.9s), 10 likes, 2 saves at ~20h; and 12 Dec ML is the first distributed @ibadah.malayalam reel since 5 Dec: 160 views/143 reach, 7.2s avg watch, 3 likes. So the 11th's 7-view EN reel was a one-off (or the long 49.6s/dua-heavy version), not an account limit, and the ML zero-distribution streak (6-11 Dec) has ended without any timing change. What worked on the 12th: the Prophet ﷺ asks a question with a superlative, answer withheld one line, ~43s. Apply today (replicate, change nothing else but topic): same question-form authority hook on a hadith ('The Prophet ﷺ asked his companions: do you know who is truly bankrupt?'), spoken length ~43s, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: hadith. YT addendum (08:08Z after quota reset): 12 Dec EN Short 820 views, ML 1196 at ~24h; 11 Dec ML Short kept climbing to 3237 (2nd best ever after 3 Dec's 3593), EN 11 Dec 857. EN Shorts holding 660-1010 since 9 Dec (vs 34-370 before 8 Dec); ML Shorts 980-3240."
   }
  ]
 }
