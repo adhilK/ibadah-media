@@ -858,7 +858,8 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 2609
+     "avg_watch_ms": 2609,
+     "likes": 0
     },
     "ml": {
      "views": 122,
@@ -866,9 +867,10 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 2,
-     "avg_watch_ms": 5808
+     "avg_watch_ms": 5808,
+     "likes": 1
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 561,
      "ml_views": 1058
@@ -949,7 +951,8 @@
      "saved": 2,
      "shares": 0,
      "total_interactions": 9,
-     "avg_watch_ms": 10400
+     "avg_watch_ms": 10400,
+     "likes": 7
     },
     "ml": {
      "views": 144,
@@ -957,9 +960,10 @@
      "saved": 0,
      "shares": 1,
      "total_interactions": 11,
-     "avg_watch_ms": 8242
+     "avg_watch_ms": 8242,
+     "likes": 10
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 34,
      "ml_views": 3586
@@ -1038,7 +1042,8 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 4,
-     "avg_watch_ms": 4481
+     "avg_watch_ms": 4481,
+     "likes": 3
     },
     "ml": {
      "views": 369,
@@ -1046,9 +1051,10 @@
      "saved": 4,
      "shares": 1,
      "total_interactions": 16,
-     "avg_watch_ms": 7268
+     "avg_watch_ms": 7268,
+     "likes": 9
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 124,
      "ml_views": 1040
@@ -1131,7 +1137,8 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "avg_watch_ms": 4712
+     "avg_watch_ms": 4712,
+     "likes": 1
     },
     "ml": {
      "views": 161,
@@ -1139,9 +1146,10 @@
      "saved": 2,
      "shares": 0,
      "total_interactions": 3,
-     "avg_watch_ms": 4773
+     "avg_watch_ms": 4773,
+     "likes": 1
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 74,
      "ml_views": 732
@@ -1222,7 +1230,8 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 7676
+     "avg_watch_ms": 7676,
+     "likes": 6
     },
     "ml": {
      "views": 1,
@@ -1230,9 +1239,10 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 3001
+     "avg_watch_ms": 3001,
+     "likes": 0
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
@@ -1316,7 +1326,8 @@
      "saved": 4,
      "shares": 1,
      "total_interactions": 12,
-     "avg_watch_ms": 8434
+     "avg_watch_ms": 8434,
+     "likes": 7
     },
     "ml": {
      "views": 0,
@@ -1324,9 +1335,10 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "likes": 0
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 146,
@@ -1409,7 +1421,8 @@
      "saved": 11,
      "shares": 4,
      "total_interactions": 29,
-     "avg_watch_ms": 13932
+     "avg_watch_ms": 13932,
+     "likes": 14
     },
     "ml": {
      "views": 0,
@@ -1417,13 +1430,14 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "likes": 0
     },
     "yt": {
      "en_views": 368,
      "ml_views": 650
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
      "en": 370,
@@ -1500,7 +1514,8 @@
      "saved": 5,
      "shares": 2,
      "total_interactions": 16,
-     "avg_watch_ms": 8839
+     "avg_watch_ms": 8839,
+     "likes": 9
     },
     "ml": {
      "views": 0,
@@ -1508,9 +1523,10 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "likes": 0
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 960,
@@ -1591,7 +1607,8 @@
      "saved": 3,
      "shares": 0,
      "total_interactions": 7,
-     "avg_watch_ms": 8400
+     "avg_watch_ms": 8400,
+     "likes": 4
     },
     "ml": {
      "views": 0,
@@ -1599,9 +1616,10 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "likes": 0
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 595,
@@ -1683,7 +1701,8 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 844
+     "avg_watch_ms": 844,
+     "likes": 0
     },
     "ml": {
      "views": 0,
@@ -1691,9 +1710,10 @@
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "likes": 0
     },
-    "checked": "2026-12-12 ~04:00Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 657,
      "ml": 1888,
@@ -1762,7 +1782,81 @@
    "posted_utc_ml": "2026-12-12T08:05:59Z",
    "yt_en_id": "oAKa-bnsT-k",
    "yt_ml_id": "1kIENlOSJc8",
-   "posted_utc_yt": "2026-12-12T08:09Z"
+   "posted_utc_yt": "2026-12-12T08:09Z",
+   "metrics": {
+    "en": {
+     "views": 134,
+     "reach": 105,
+     "saved": 2,
+     "shares": 1,
+     "total_interactions": 14,
+     "avg_watch_ms": 11754,
+     "likes": 10
+    },
+    "checked": "2026-12-13 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "ml": {
+     "views": 160,
+     "reach": 143,
+     "saved": 1,
+     "shares": 0,
+     "total_interactions": 5,
+     "avg_watch_ms": 7156,
+     "likes": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "type": "hadith",
+   "topic": "The bankrupt (al-muflis) of the Ummah: the Prophet ﷺ asked 'Do you know who is the bankrupt?' - the one who comes with prayer, fasting and zakat but had reviled, slandered, devoured wealth, shed blood and beaten others; his good deeds go to them, then their sins are thrown on him (Sahih Muslim 2581)",
+   "rotation_note": "Rotation: hadith after the 12th's ayah. Muslim 2581 / 'bankrupt' never used before (grep of log/scripts). Last hadith posts: 9 Dec (hadith qudsi), 5 Dec (Muslim 2626).",
+   "source": "Opened today: sunnah.com/muslim:2581 via WebFetch (Book 45 Hadith 77; USC-MSA 32/6251; chapter 'The Prohibition Of Oppression'; no grade shown; English (Siddiqui) and Arabic pieces quoted: أَتَدْرُونَ مَا الْمُفْلِسُ / قَالُوا الْمُفْلِسُ فِينَا مَنْ لاَ دِرْهَمَ لَهُ وَلاَ مَتَاعَ / إِنَّ الْمُفْلِسَ مِنْ أُمَّتِي يَأْتِي يَوْمَ الْقِيَامَةِ بِصَلاَةٍ وَصِيَامٍ وَزَكَاةٍ / وَيَأْتِي قَدْ شَتَمَ هَذَا وَقَذَفَ هَذَا وَأَكَلَ مَالَ هَذَا وَسَفَكَ دَمَ هَذَا وَضَرَبَ هَذَا / فَيُعْطَى هَذَا مِنْ حَسَنَاتِهِ / فَإِنْ فَنِيَتْ حَسَنَاتُهُ قَبْلَ أَنْ يُقْضَى مَا عَلَيْهِ / أُخِذَ مِنْ خَطَايَاهُمْ فَطُرِحَتْ عَلَيْهِ ثُمَّ طُرِحَ فِي النَّارِ). sunnah.com/riyadussalihin/introduction/218 (same narration, attributed [Muslim]): English card/caption wording taken from this translation ('Do you know who is the bankrupt?' ... 'thrown in the (Hell) Fire'), since it renders al-muflis as 'bankrupt' and 'their sins' (خطاياهم) correctly; note it renders زكاة as 'Sadaqah (charity)', so the EN narration says 'charity'. dorar.net/h/kwlXLxcl: Abu Hurairah, Muslim 2581, صحيح, من أفراد مسلم على البخاري. Reflection line ('your prayer and fasting are a treasure; don't let your tongue and hands give it away') is our own reading. Malayalam card/caption text is a meaning translation.",
+   "hook": {
+    "en": "The Prophet ﷺ asked his companions: “Do you know who is the bankrupt?”",
+    "ml": "നബി ﷺ സ്വഹാബികളോട് ചോദിച്ചു: “ആരാണ് പാപ്പരായവൻ എന്ന് നിങ്ങൾക്കറിയാമോ?”"
+   },
+   "hook_style": "replication of the 12th: named authority (the Prophet ﷺ) asks a question, answer withheld; here a reversal ('bankrupt' redefined)",
+   "len_s": {
+    "en": 44.7,
+    "ml": 50.9
+   },
+   "spoken_s": {
+    "en": 38.8,
+    "ml": 45.0
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0), no Arabic phrase spoken; ML ml-IN-Chirp3-HD-Orus (rate 1.05). Voice never recites Qur'an (no verse used). Loudness -16.1/-16.7 LUFS. No speech-to-text here; English has no transliterated names except 'Ummah'.",
+   "motion": "Theme 'muflis' (engine/themes/muflis.glsl): a night plain with a small 'treasury of light' (good deeds). Coin glints on the hook go out one by one on 'neither money nor property'; NEW 'three pillars' - three beams come down on prayer / fasting / charity and the treasury grows with each; NEW 'draining streams' - with each of the five wrongs a stream of gold particles leaves the treasury and flows away; the streams run until it is empty, then dull ash drifts onto the empty place and the night darkens (Fire not depicted); NEW 'the seal' - the treasury grows back and a ring of light closes round it on 'guard your tongue and hands'; dawn on the CTA/end card. Also fixed: ﷺ in hook/captions now falls back to Amiri (the Serif font drew it as a pixelated glyph).",
+   "visual_variant": "ML uses 'muflis_ml' (mirrored, emerald tint, horizon lower; beats retimed to the Malayalam narration).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after, then YT EN+ML (YT API quota resets 08:00Z).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-13/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-13/ibadah-malayalam.mp4"
+   },
+   "caption_en": "The Prophet ﷺ asked his companions: “Do you know who is the bankrupt?” They said: “The bankrupt among us is one who has neither money with him nor any property.” 🤍\n\nHe said: “The real bankrupt of my Ummah would be he who would come on the Day of Resurrection with Salat, Saum and Sadaqah (charity), (but he will find himself bankrupt on that day as he will have exhausted the good deeds) because he reviled others, brought calumny against others, unlawfully devoured the wealth of others, shed the blood of others and beat others; so his good deeds would be credited to the account of those (who suffered at his hand). If his good deeds fall short to clear the account, their sins would be entered in his account and he would be thrown in the (Hell) Fire.”\n(Sahih Muslim 2581 · Riyad as-Salihin 218)\n\nYour prayer and fasting are a treasure. Don't let your tongue and your hands give it away.\n\nSave this, and send it to someone you love.\n\n#islamicreminder #hadith #sunnah #islam #muslim #prophetmuhammad",
+   "caption_ml": "നബി ﷺ സ്വഹാബികളോട് ചോദിച്ചു: “പാപ്പരായവൻ (മുഫ്‌ലിസ്) ആരാണെന്ന് നിങ്ങൾക്കറിയാമോ?” അവർ പറഞ്ഞു: “ദിർഹമോ സമ്പത്തോ ഇല്ലാത്തവനാണ് ഞങ്ങൾക്കിടയിലെ പാപ്പരായവൻ.” 🤍\n\nനബി ﷺ പറഞ്ഞു: “എന്റെ ഉമ്മത്തിലെ പാപ്പരായവൻ ഖിയാമത്ത് നാളിൽ നിസ്കാരവും നോമ്പും സകാത്തുമായി വരും. എന്നാൽ അവൻ ഒരാളെ ചീത്ത പറഞ്ഞിട്ടുണ്ടാകും, ഒരാളെക്കുറിച്ച് അപവാദം പറഞ്ഞിട്ടുണ്ടാകും, ഒരാളുടെ സമ്പത്ത് തിന്നിട്ടുണ്ടാകും, ഒരാളുടെ രക്തം ചിന്തിയിട്ടുണ്ടാകും, ഒരാളെ അടിച്ചിട്ടുണ്ടാകും. അപ്പോൾ അവന്റെ നന്മകൾ അവർക്ക് നൽകപ്പെടും. ബാധ്യതകൾ തീരും മുമ്പ് നന്മകൾ തീർന്നുപോയാൽ, അവരുടെ പാപങ്ങൾ എടുത്ത് അവന്റെ മേൽ ഇടപ്പെടും; പിന്നെ അവൻ നരകത്തിൽ എറിയപ്പെടും.” (സ്വഹീഹ് മുസ്‌ലിം 2581)\n\nനിസ്കാരവും നോമ്പും ഒരു നിധിയാണ്. നാവും കൈയും കൊണ്ട് അത് മറ്റുള്ളവർക്ക് കൊടുത്തുതീർക്കരുത്.\n\nഇത് സേവ് ചെയ്യൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #sunnah #islam",
+   "yt_en_title": "Who Is Truly Bankrupt? The Prophet ﷺ Answered | Sahih Muslim 2581 #Shorts",
+   "yt_ml_title": "യഥാർത്ഥ പാപ്പരായവൻ ആര്? | സ്വഹീഹ് മുസ്‌ലിം 2581 | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ asked his companions: “Do you know who is the bankrupt?” They said: “The bankrupt among us is one who has neither money with him nor any property.” 🤍\n\nHe said: “The real bankrupt of my Ummah would be he who would come on the Day of Resurrection with Salat, Saum and Sadaqah (charity), (but he will find himself bankrupt on that day as he will have exhausted the good deeds) because he reviled others, brought calumny against others, unlawfully devoured the wealth of others, shed the blood of others and beat others; so his good deeds would be credited to the account of those (who suffered at his hand). If his good deeds fall short to clear the account, their sins would be entered in his account and he would be thrown in the (Hell) Fire.”\n(Sahih Muslim 2581 · Riyad as-Salihin 218)\n\nYour prayer and fasting are a treasure. Don't let your tongue and your hands give it away.\n\nSave this, and send it to someone you love.\n\n#islamicreminder #hadith #sunnah #islam #muslim #prophetmuhammad\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ സ്വഹാബികളോട് ചോദിച്ചു: “പാപ്പരായവൻ (മുഫ്‌ലിസ്) ആരാണെന്ന് നിങ്ങൾക്കറിയാമോ?” അവർ പറഞ്ഞു: “ദിർഹമോ സമ്പത്തോ ഇല്ലാത്തവനാണ് ഞങ്ങൾക്കിടയിലെ പാപ്പരായവൻ.” 🤍\n\nനബി ﷺ പറഞ്ഞു: “എന്റെ ഉമ്മത്തിലെ പാപ്പരായവൻ ഖിയാമത്ത് നാളിൽ നിസ്കാരവും നോമ്പും സകാത്തുമായി വരും. എന്നാൽ അവൻ ഒരാളെ ചീത്ത പറഞ്ഞിട്ടുണ്ടാകും, ഒരാളെക്കുറിച്ച് അപവാദം പറഞ്ഞിട്ടുണ്ടാകും, ഒരാളുടെ സമ്പത്ത് തിന്നിട്ടുണ്ടാകും, ഒരാളുടെ രക്തം ചിന്തിയിട്ടുണ്ടാകും, ഒരാളെ അടിച്ചിട്ടുണ്ടാകും. അപ്പോൾ അവന്റെ നന്മകൾ അവർക്ക് നൽകപ്പെടും. ബാധ്യതകൾ തീരും മുമ്പ് നന്മകൾ തീർന്നുപോയാൽ, അവരുടെ പാപങ്ങൾ എടുത്ത് അവന്റെ മേൽ ഇടപ്പെടും; പിന്നെ അവൻ നരകത്തിൽ എറിയപ്പെടും.” (സ്വഹീഹ് മുസ്‌ലിം 2581)\n\nനിസ്കാരവും നോമ്പും ഒരു നിധിയാണ്. നാവും കൈയും കൊണ്ട് അത് മറ്റുള്ളവർക്ക് കൊടുത്തുതീർക്കരുത്.\n\nഇത് സേവ് ചെയ്യൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #sunnah #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "hadith",
+    "the bankrupt hadith",
+    "sahih muslim",
+    "islamic reminder",
+    "backbiting",
+    "prophet muhammad",
+    "hadith shorts",
+    "islam"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "hadith malayalam",
+    "islamic speech malayalam",
+    "sahih muslim malayalam",
+    "പാപ്പരായവൻ",
+    "islam"
+   ],
+   "status": "rendered"
   }
  ],
  "learnings": [
@@ -1897,6 +1991,10 @@
   {
    "date": "2026-12-12",
    "note": "14-day IG (refreshed ~04:00Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). Alarm: 11 Dec EN (Sayyid al-Istighfar, 08:04Z) has only 7 views/7 reach, 0 likes, 0.8s avg watch at ~20h, vs the EN floor of 115-126 for every 08:05Z reel since 6 Dec (10 Dec settled 118, 9 Dec 124, 8 Dec 346). That is the same not-distributed signature as @ibadah.malayalam since 6 Dec (ML 11 Dec: 0/0 again, 6th in a row). One reel can't separate an account-level limit spreading to @ibadah.daily from a reel-level issue, but the 11th was also the longest EN reel ever (49.6s spoken, 55.6s total) with a dua-text-heavy caption. Apply today (one variable): spoken length back to ~43s (EN 43.2s, ML 44.6s) while keeping the authority + superlative hook (as a question: 'which verse in the Book of Allah is the greatest?'), 08:05Z, IG ML right after, YT after, Orus, card_hold false. Rotation: ayah. Check tomorrow: if 12 Dec EN also stays under ~20 views, treat @ibadah.daily as limited too and ask Adhil to check its Account Status. YT addendum (08:10Z after quota reset): the 11 Dec reel did normally on YouTube (EN Short 657 views, ML Short 1888, the ML's 2nd best after 3 Dec's 3592), so the 11 Dec content/length is not what killed the IG EN reel: the IG-side zero distribution now looks account-level on @ibadah.daily too. EN Shorts keep climbing (9 Dec 1008, 10 Dec 658, 11 Dec 657 vs 34-190 before 8 Dec)."
+  },
+  {
+   "date": "2026-12-13",
+   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, stats retried after the 08:00Z reset). Recovery on both IG accounts: 12 Dec EN (Ayat al-Kursi, authority+superlative hook as a question, 43.2s spoken, 08:05Z) at 134 views/105 reach, 11.8s avg watch (2nd best watch after the 8th's 13.9s), 10 likes, 2 saves at ~20h; and 12 Dec ML is the first distributed @ibadah.malayalam reel since 5 Dec: 160 views/143 reach, 7.2s avg watch, 3 likes. So the 11th's 7-view EN reel was a one-off (or the long 49.6s/dua-heavy version), not an account limit, and the ML zero-distribution streak (6-11 Dec) has ended without any timing change. What worked on the 12th: the Prophet ﷺ asks a question with a superlative, answer withheld one line, ~43s. Apply today (replicate, change nothing else but topic): same question-form authority hook on a hadith ('The Prophet ﷺ asked his companions: do you know who is truly bankrupt?'), spoken length ~43s, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: hadith."
   }
  ]
 }

@@ -1,0 +1,80 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "muflis",
+ "end_bg": 18,
+ "endcard": "Guard your tongue and your hands · protect your good deeds",
+ "save": {
+  "ar": "إِنَّ الْمُفْلِسَ مِنْ أُمَّتِي يَأْتِي يَوْمَ الْقِيَامَةِ\nبِصَلاَةٍ وَصِيَامٍ وَزَكَاةٍ",
+  "tr": "“The real bankrupt of my Ummah would be he who would come on the Day of Resurrection with Salat, Saum and Sadaqah (charity)…”",
+  "ref": "Sahih Muslim 2581"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, asked his companions: do you know who is the bankrupt?",
+   "cap": "The Prophet ﷺ asked his companions: “Do you know who is the bankrupt?”",
+   "bg": 10
+  },
+  {
+   "say": "They said: the bankrupt among us is one who has neither money nor any property.",
+   "scene": "h1",
+   "cap": "They said: “The bankrupt among us is one who has neither money with him nor any property.”",
+   "bg": 11
+  },
+  {
+   "say": "He said: the real bankrupt of my Ummah comes on the Day of Resurrection with prayer, fasting and charity.",
+   "scene": "h2",
+   "cap": "“The real bankrupt of my Ummah would come on the Day of Resurrection with Salat, Saum and Sadaqah…”",
+   "bg": 12
+  },
+  {
+   "say": "But he insulted this one, slandered that one, devoured this one's wealth, shed that one's blood, and beat another.",
+   "scene": "h3",
+   "cap": "But he insulted this one, slandered that one, devoured this one's wealth, shed that one's blood, and beat another.",
+   "bg": 13
+  },
+  {
+   "say": "So his good deeds are given to those he wronged. And if they run out, their sins are thrown onto him, and he is thrown into the Fire.",
+   "scene": "h4",
+   "cap": "His good deeds are given to those he wronged. If they run out, their sins are thrown onto him, and he is thrown into the Fire.",
+   "bg": 14
+  },
+  {
+   "say": "Your prayer and fasting are a treasure. Don't let your tongue and your hands give it away.",
+   "cap": "Your prayer and fasting are a treasure. Don't let your tongue and your hands give it away.",
+   "bg": 15
+  },
+  {
+   "say": "Save this, and send it to someone you love.",
+   "cap": "Save this, and send it to someone you love 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "أَتَدْرُونَ مَا الْمُفْلِسُ\nقَالُوا الْمُفْلِسُ فِينَا مَنْ لاَ دِرْهَمَ لَهُ وَلاَ مَتَاعَ",
+   "tr": "“Do you know who is the bankrupt?” They said: “The bankrupt among us is one who has neither money with him nor any property”.",
+   "ref": "Sahih Muslim 2581"
+  },
+  "h2": {
+   "ar": "إِنَّ الْمُفْلِسَ مِنْ أُمَّتِي\nيَأْتِي يَوْمَ الْقِيَامَةِ بِصَلاَةٍ وَصِيَامٍ وَزَكَاةٍ",
+   "tr": "“The real bankrupt of my Ummah would be he who would come on the Day of Resurrection with Salat, Saum and Sadaqah (charity)…”",
+   "ref": "Sahih Muslim 2581"
+  },
+  "h3": {
+   "ar": "وَيَأْتِي قَدْ شَتَمَ هَذَا وَقَذَفَ هَذَا\nوَأَكَلَ مَالَ هَذَا وَسَفَكَ دَمَ هَذَا وَضَرَبَ هَذَا",
+   "tr": "“…because he reviled others, brought calumny against others, unlawfully devoured the wealth of others, shed the blood of others and beat others…”",
+   "ref": "Sahih Muslim 2581"
+  },
+  "h4": {
+   "ar": "فَإِنْ فَنِيَتْ حَسَنَاتُهُ\nقَبْلَ أَنْ يُقْضَى مَا عَلَيْهِ أُخِذَ مِنْ خَطَايَاهُمْ\nفَطُرِحَتْ عَلَيْهِ ثُمَّ طُرِحَ فِي النَّارِ",
+   "tr": "“If his good deeds fall short to clear the account, their sins would be entered in his account and he would be thrown in the (Hell) Fire.”",
+   "ref": "Sahih Muslim 2581"
+  }
+ },
+ "card_hold": false
+}
