@@ -1,0 +1,74 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "bayt",
+ "end_bg": 18,
+ "endcard": "Say it after every good deed",
+ "save": {
+  "ar": "رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "tr": "“Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.”",
+  "ref": "Qur'an 2 : 127"
+ },
+ "lines": [
+  {
+   "say": "Ibrahim built the House of Allah with his own hands. What did he ask for?",
+   "cap": "Ibrahim built the House of Allah with his own hands. What did he ask for?",
+   "bg": 10
+  },
+  {
+   "say": "Ibn Abbas narrated: Ismail brought the stones, and Ibrahim was building.",
+   "scene": "h1",
+   "cap": "Ibn ‘Abbas narrated: Isma‘il brought the stones, and Ibrahim was building.",
+   "bg": 11
+  },
+  {
+   "say": "When the walls rose high, Ismail brought a stone, and Ibrahim stood on it and kept building.",
+   "scene": "h2",
+   "cap": "When the walls rose high, Isma‘il brought a stone, and Ibrahim stood on it and kept building.",
+   "bg": 12
+  },
+  {
+   "say": "And as they built, they kept saying: Our Lord, accept this from us. Indeed, You are the Hearing, the Knowing.",
+   "scene": "v1",
+   "cap": "As they built, they kept saying: “Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.”",
+   "bg": 13
+  },
+  {
+   "say": "Ibn Kathir records that Wuhayb ibn al-Ward wept at this verse: you raise the House of the Most Merciful, and you fear He will not accept it from you!",
+   "cap": "Ibn Kathir: Wuhayb ibn al-Ward wept at this verse: “You raise the foundations of the House of ar-Rahman, yet you are afraid that He will not accept it from you!”",
+   "bg": 14
+  },
+  {
+   "say": "This, says Ibn Kathir, is the way of sincere believers. So after every good deed, ask: Our Lord, accept it from us.",
+   "cap": "Ibn Kathir: this is the way of the sincere believers. So after every good deed, ask: “Our Lord, accept it from us.”",
+   "bg": 15
+  },
+  {
+   "say": "Save this, and send it to someone you love.",
+   "cap": "Save this, and send it to someone you love 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "فَجَعَلَ إِسْمَاعِيلُ يَأْتِي بِالْحِجَارَةِ وَإِبْرَاهِيمُ يَبْنِي",
+   "tr": "“…Ishmael brought the stones and Abraham was building…”",
+   "ref": "Sahih al-Bukhari 3364"
+  },
+  "h2": {
+   "ar": "حَتَّى إِذَا ارْتَفَعَ الْبِنَاءُ\nجَاءَ بِهَذَا الْحَجَرِ فَوَضَعَهُ لَهُ\nفَقَامَ عَلَيْهِ وَهْوَ يَبْنِي",
+   "tr": "“…when the walls became high, Ishmael brought this stone and put it for Abraham who stood over it and carried on building…”",
+   "ref": "Sahih al-Bukhari 3364"
+  },
+  "v1": {
+   "ar": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ\nرَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+   "tr": "“And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], ‘Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.’”",
+   "ref": "Qur'an 2 : 127"
+  }
+ },
+ "card_hold": false
+}
