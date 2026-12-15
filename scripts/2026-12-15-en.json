@@ -1,0 +1,74 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "ianah",
+ "end_bg": 18,
+ "endcard": "Say it after every prayer",
+ "save": {
+  "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+  "tr": "“O Allah, help me in remembering You, in giving You thanks, and worshipping You well.”",
+  "ref": "Sunan Abi Dawud 1522 · Sahih"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, took the hand of {{مُعَاذ}} and said: By Allah, I love you.",
+   "cap": "The Prophet ﷺ took Mu‘adh’s hand and said: “By Allah, I love you.”",
+   "bg": 10
+  },
+  {
+   "say": "He replied: And I love you, O Messenger of Allah.",
+   "scene": "h1",
+   "cap": "He replied: “And I love you, O Messenger of Allah ﷺ.”",
+   "bg": 11
+  },
+  {
+   "say": "Then he said: I advise you. Never leave saying this after every prayer.",
+   "scene": "h2",
+   "cap": "Then he said: “I advise you… Never leave to recite this supplication after every prayer:”",
+   "bg": 12
+  },
+  {
+   "say": "{{اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ}}. O Allah, help me in remembering You, in giving You thanks, and worshipping You well.",
+   "scene": "d1",
+   "cap": "“O Allah, help me in remembering You, in giving You thanks, and worshipping You well.”",
+   "bg": 13
+  },
+  {
+   "say": "Look at what he asked for. Not wealth, not ease. Help. Even to remember Allah, we need His help.",
+   "cap": "Not wealth, not ease. Help. Even to remember Allah, we need His help.",
+   "bg": 14
+  },
+  {
+   "say": "He gave it to someone he loved. So say it after every prayer, and pass it on.",
+   "cap": "He gave it to someone he loved. Say it after every prayer, and pass it on.",
+   "bg": 15
+  },
+  {
+   "say": "Save this, and send it to someone you love.",
+   "cap": "Save this, and send it to someone you love 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "إِنِّي لأُحِبُّكَ يَا مُعَاذُ\nوَأَنَا أُحِبُّكَ يَا رَسُولَ اللَّهِ",
+   "tr": "“I love you, O Mu'adh!” … “And I love you, O Messenger of Allah (ﷺ).”",
+   "ref": "Sunan an-Nasa'i 1303"
+  },
+  "h2": {
+   "ar": "أُوصِيكَ يَا مُعَاذُ\nلاَ تَدَعَنَّ فِي دُبُرِ كُلِّ صَلاَةٍ تَقُولُ",
+   "tr": "“I give some instruction to you. Never leave to recite this supplication after every (prescribed) prayer…”",
+   "ref": "Sunan Abi Dawud 1522"
+  },
+  "d1": {
+   "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ\nوَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+   "tr": "“O Allah, help me in remembering You, in giving You thanks, and worshipping You well.”",
+   "ref": "Sunan Abi Dawud 1522 · Sahih"
+  }
+ },
+ "card_hold": false
+}
