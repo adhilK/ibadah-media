@@ -1790,17 +1790,17 @@
      "saved": 2,
      "shares": 1,
      "total_interactions": 14,
-     "avg_watch_ms": 11695,
+     "avg_watch_ms": 11700,
      "likes": 10
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-15 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 165,
      "reach": 148,
      "saved": 1,
      "shares": 0,
      "total_interactions": 6,
-     "avg_watch_ms": 7497,
+     "avg_watch_ms": 7500,
      "likes": 4
     },
     "yt_views": {
@@ -1873,22 +1873,22 @@
    "posted_utc_yt": "2026-12-13T08:08Z",
    "metrics": {
     "en": {
-     "views": 124,
-     "reach": 105,
+     "views": 127,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
      "total_interactions": 4,
-     "avg_watch_ms": 8076,
+     "avg_watch_ms": 8000,
      "likes": 4
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-15 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 2,
      "reach": 2,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "avg_watch_ms": 550,
+     "avg_watch_ms": 600,
      "likes": 0
     },
     "yt_views": {
@@ -1959,7 +1959,80 @@
    "posted_utc_ml": "2026-12-14T08:06:58Z",
    "yt_en_id": "JhbyZkdIxDc",
    "yt_ml_id": "m-kXxBD8Dv8",
-   "posted_utc_yt": "2026-12-14T08:09Z"
+   "posted_utc_yt": "2026-12-14T08:09Z",
+   "metrics": {
+    "en": {
+     "views": 132,
+     "reach": 113,
+     "saved": 3,
+     "shares": 0,
+     "likes": 8,
+     "avg_watch_ms": 10800
+    },
+    "checked": "2026-12-15 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "ml": {
+     "views": 3,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "avg_watch_ms": 17600
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "type": "dua_adhkar",
+   "topic": "The dua the Prophet ﷺ taught Mu'adh after taking his hand and saying 'By Allah, I love you': 'O Allah, help me in remembering You, in giving You thanks, and worshipping You well', never to be left after every prayer (Sunan Abi Dawud 1522); Mu'adh's reply 'And I love you, O Messenger of Allah' (Sunan an-Nasa'i 1303)",
+   "rotation_note": "Rotation: dua_adhkar after the 14th's prophet_story. Abu Dawud 1522 / Nasa'i 1303 / Mu'adh never used before (grep of log/scripts). Qur'an 2:152 and 14:7 (thanks/remembrance) skipped: used 30 Nov, inside 60 days.",
+   "source": "Opened today: sunnah.com/abudawud:1522 (Book 8 Hadith 107, English Book 8 Hadith 1517; grade 'Sahih (Al-Albani)'; English quoted: 'Mu'adh b. Jabal reported that the Messenger of Allah (ﷺ) caught his hand and said:' / 'By Allah, I love you, Mu'adh.' / 'I give some instruction to you. Never leave to recite this supplication after every (prescribed) prayer:' / 'O Allah, help me in remembering You, in giving You thanks, and worshipping You well.'; Arabic أُوصِيكَ يَا مُعَاذُ لاَ تَدَعَنَّ فِي دُبُرِ كُلِّ صَلاَةٍ تَقُولُ اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ). sunnah.com/nasai:1303 (Book 13 Hadith 125, English Vol. 2 Book 13 Hadith 1304; 'Sahih (Darussalam)'; 'I love you, O Mu'adh!' / 'And I love you, O Messenger of Allah (ﷺ).'; Arabic إِنِّي لأُحِبُّكَ يَا مُعَاذُ / وَأَنَا أُحِبُّكَ يَا رَسُولَ اللَّهِ). sunnah.com/riyadussalihin:384 (Sahih; 'O Mu'adh, By Allah, I love you'; recorded by Abu Dawud and an-Nasa'i). dorar.net/hadith/sharh/88022: al-Albani, Sahih Abi Dawud 1522, صحيح; Ibn Baz, Majmu' Fatawa 25/157, إسناده صحيح. dorar's (unnamed) sharh not used in the script (PLAYBOOK: named classical sources only). Reflection 'Not wealth, not ease: help. Even to remember Allah we need His help' is our own reading of the dua's wording (a'inni = help me). Malayalam hadith card/caption text is a meaning translation. (sunnah.com/dorar.net via WebSearch+WebFetch; curl gets 403.)",
+   "hook": {
+    "en": "The Prophet ﷺ took Mu'adh's hand and said: By Allah, I love you.",
+    "ml": "നബി ﷺ മുആദിന്റെ (റ) കൈ പിടിച്ചു പറഞ്ഞു: അല്ലാഹുവാണെ, ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു."
+   },
+   "hook_style": "short (13 words) concrete moment with a named authority + emotional quote; the dua itself withheld until line 4 (replicating the 14th's short concrete hook)",
+   "len_s": {
+    "en": 43.6,
+    "ml": 46.9
+   },
+   "spoken_s": {
+    "en": 38.3,
+    "ml": 41.6
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0); 'Mu'adh' in the hook and the full Arabic dua spoken by ar-XA-Chirp3-HD-Orus via {{...}} (a hadith dua, not Qur'an); later lines say 'He' instead of the name to avoid an English mispronunciation. ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -16.4/-16.7 LUFS. No speech-to-text reachable (whisper model host blocked), so splices were checked by pause timing only.",
+   "motion": "Theme 'ianah' (engine/themes/ianah.glsl): a mosque courtyard at night, colonnade of pointed arches with a dome on the horizon, stone floor, lanterns. NEW 'warm bloom' - one glow joins two lamps and a ring opens on the floor on 'By Allah, I love you'; NEW 'returned light' - a spark arcs back from the second lamp to the first on 'And I love you'; NEW 'five prayers' - five marks light one after another along a low arc over the colonnade on 'after every prayer' while the arches glow; NEW 'three threads' - a gold thread rises from the lamp as each ask is spoken (remembering / thanks / worship well); NEW 'help from above' - a drop of light descends into the lamp on 'Help.' and the flame swells; NEW 'passing the flame' - light hops along a row of lamps to the colonnade on 'pass it on'; Fajr on the CTA/end card. Also NEW: fin() compensates for the page's bottom #shade (up to x2.1) so the scene below the progress bar reads.",
+   "visual_variant": "ML uses 'ianah_ml' (mirrored, emerald tint, colonnade slightly lower; beats retimed to the Malayalam narration).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after, then YT EN+ML (YT API quota resets 08:00Z).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-15/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-15/ibadah-malayalam.mp4"
+   },
+   "status": "rendered + pushed; publishing scheduled ~08:05Z",
+   "caption_en": "The Prophet ﷺ took Mu‘adh’s hand and said: “By Allah, I love you.” 🤍\n\nMu‘adh ibn Jabal reported that the Messenger of Allah ﷺ caught his hand and said: “By Allah, I love you, Mu‘adh. I give some instruction to you. Never leave to recite this supplication after every (prescribed) prayer: ‘O Allah, help me in remembering You, in giving You thanks, and worshipping You well.’” (Sunan Abi Dawud 1522, sahih)\n\nاللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ\nAllahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik\n\nIn an-Nasa'i’s narration, Mu‘adh replied: “And I love you, O Messenger of Allah.” (Sunan an-Nasa'i 1303)\n\nNot wealth, not ease: help. Even to remember Allah, we need His help.\n\nSave this, and send it to someone you love.\n\n#islamicreminder #dua #sunnah #hadith #islam",
+   "caption_ml": "നബി ﷺ മുആദിന്റെ (റ) കൈ പിടിച്ചു പറഞ്ഞു: “അല്ലാഹുവാണെ, ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു.” 🤍\n\nമുആദ് (റ): “അല്ലാഹുവിന്റെ റസൂലേ, ഞാനും അങ്ങയെ സ്നേഹിക്കുന്നു.” (സുനനുന്നസാഈ 1303)\n\nനബി ﷺ പറഞ്ഞു: “മുആദേ, ഞാൻ നിന്നോട് വസിയ്യത്ത് ചെയ്യുന്നു: എല്ലാ നമസ്കാരത്തിനു ശേഷവും ഇത് പറയുന്നത് ഒരിക്കലും ഉപേക്ഷിക്കരുത്: അല്ലാഹുവേ, നിന്നെ സ്മരിക്കാനും നിനക്ക് നന്ദി ചെയ്യാനും നിന്നെ നന്നായി ആരാധിക്കാനും എന്നെ സഹായിക്കേണമേ.” (സുനനു അബീദാവൂദ് 1522, സ്വഹീഹ്)\n\nاللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ\n\nസമ്പത്തല്ല, സുഖമല്ല, സഹായം. അല്ലാഹുവിനെ ഓർക്കാൻ പോലും നമുക്ക് അവന്റെ സഹായം വേണം.\n\nഇത് സേവ് ചെയ്യൂ, നിങ്ങൾ സ്നേഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #sunnah #hadith #islamicreminder",
+   "yt_en_title": "“By Allah, I Love You” — Then He Taught Him This Dua | Abu Dawud 1522 #Shorts",
+   "yt_ml_title": "“അല്ലാഹുവാണെ, ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു” — നബി ﷺ പഠിപ്പിച്ച ദുആ | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ took Mu‘adh’s hand and said: “By Allah, I love you.” 🤍\n\nMu‘adh ibn Jabal reported that the Messenger of Allah ﷺ caught his hand and said: “By Allah, I love you, Mu‘adh. I give some instruction to you. Never leave to recite this supplication after every (prescribed) prayer: ‘O Allah, help me in remembering You, in giving You thanks, and worshipping You well.’” (Sunan Abi Dawud 1522, sahih)\n\nاللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ\nAllahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik\n\nIn an-Nasa'i’s narration, Mu‘adh replied: “And I love you, O Messenger of Allah.” (Sunan an-Nasa'i 1303)\n\nNot wealth, not ease: help. Even to remember Allah, we need His help.\n\nSave this, and send it to someone you love.\n\n#islamicreminder #dua #sunnah #hadith #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ മുആദിന്റെ (റ) കൈ പിടിച്ചു പറഞ്ഞു: “അല്ലാഹുവാണെ, ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു.” 🤍\n\nമുആദ് (റ): “അല്ലാഹുവിന്റെ റസൂലേ, ഞാനും അങ്ങയെ സ്നേഹിക്കുന്നു.” (സുനനുന്നസാഈ 1303)\n\nനബി ﷺ പറഞ്ഞു: “മുആദേ, ഞാൻ നിന്നോട് വസിയ്യത്ത് ചെയ്യുന്നു: എല്ലാ നമസ്കാരത്തിനു ശേഷവും ഇത് പറയുന്നത് ഒരിക്കലും ഉപേക്ഷിക്കരുത്: അല്ലാഹുവേ, നിന്നെ സ്മരിക്കാനും നിനക്ക് നന്ദി ചെയ്യാനും നിന്നെ നന്നായി ആരാധിക്കാനും എന്നെ സഹായിക്കേണമേ.” (സുനനു അബീദാവൂദ് 1522, സ്വഹീഹ്)\n\nاللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ\n\nസമ്പത്തല്ല, സുഖമല്ല, സഹായം. അല്ലാഹുവിനെ ഓർക്കാൻ പോലും നമുക്ക് അവന്റെ സഹായം വേണം.\n\nഇത് സേവ് ചെയ്യൂ, നിങ്ങൾ സ്നേഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #sunnah #hadith #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "dua",
+    "dua after salah",
+    "sunnah",
+    "hadith",
+    "islamic reminder",
+    "Muadh ibn Jabal",
+    "Abu Dawud 1522",
+    "islam"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "dua malayalam",
+    "ദുആ",
+    "ഇസ്ലാം",
+    "hadith malayalam",
+    "sunnah",
+    "islamic reminder malayalam"
+   ]
   }
  ],
  "learnings": [
@@ -2102,6 +2175,10 @@
   {
    "date": "2026-12-14",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 13 Dec EN (the bankrupt, Muslim 2581; question hook 'The Prophet ﷺ asked his companions: do you know who is the bankrupt?', 38.8s spoken, 08:05Z) at ~20h: 124 views/105 reach, 8.1s avg watch, 0 saves, 4 likes, i.e. back to the EN floor (115-136); the 12th's 11.7s watch did NOT replicate, so the question form alone isn't what lifted the 12th. The two best EN watch times (8 Dec 13.9s, 12 Dec 11.7s) both put the stakes of a Qur'an verse in a short first line ('the greatest verse...'); the 13th's hook was a long two-clause quote. ML IG: 13 Dec is undistributed again (2 views/2 reach) after the 12th's one-off 165 views - @ibadah.malayalam is back to zero distribution on 7 of the last 8 reels (6-11, 13 Dec); timing is already ruled out, so this remains account-level (Adhil to check Account Status / Recommendations eligibility in the IG app). Apply today (one variable, EN hook length): a short, concrete hook of 15 words with the stakes + an open question ('Ibrahim built the House of Allah with his own hands. What did he ask for?') instead of a long quote; keep ~42s spoken, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: prophet_story. YT addendum (08:10Z after quota reset): 13 Dec EN Short only 64 views at ~24h vs 660-1010 for every EN Short since 9 Dec (12 Dec 913, 11 Dec 888), while 13 Dec ML Short is normal (1043). So the bankrupt EN reel underperformed on both platforms (IG floor, 0 saves; YT ~10x below), which supports the hook explanation (long two-clause quote opening) over an account issue; today's short concrete hook is the test. ML Shorts steady 680-1240, 11 Dec ML now 3366, 3 Dec 3593."
+  },
+  {
+   "date": "2026-12-15",
+   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 14 Dec EN (Ibrahim raising the House; short 15-word concrete hook + open question, 41.7s spoken, 08:06Z) at ~20h: 132 views/113 reach, 10.8s avg watch, 3 saves, 8 likes vs the 13th's long two-clause quote hook at 8.0s watch/0 saves (now 127 views). So the short concrete hook recovered watch time to near the 12th's 11.7s; reach stays on the EN floor (106-136), i.e. hooks move watch/saves, not distribution. ML IG: 14 Dec 3 views/3 reach (17.6s avg on 3 viewers), 13 Dec 2 views - @ibadah.malayalam undistributed on 8 of the last 9 reels (only 12 Dec reached 148): still account-level; Adhil should check Account Status / Recommendations eligibility in the IG app. Apply today (replicate to confirm, change only the topic): short concrete hook (13 words) naming a moment + an emotional quote ('The Prophet ﷺ took Mu'adh's hand and said: By Allah, I love you.'), ~38s spoken (EN 38.3s), 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: dua_adhkar."
   }
  ]
 }
