@@ -1,0 +1,85 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "duha",
+ "end_bg": 18,
+ "endcard": "For the nights that feel too quiet",
+ "save": {
+  "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+  "tr": "“Your Lord has not taken leave of you, [O Muḥammad], nor has He detested [you].”",
+  "ref": "Qur'an 93 : 3 · Surah ad-Duha"
+ },
+ "lines": [
+  {
+   "say": "The revelation stopped. His enemies said his Lord had left him. Then Allah answered.",
+   "cap": "The revelation stopped. His enemies said his Lord had left him. Then Allah answered.",
+   "bg": 10
+  },
+  {
+   "say": "Jibril was delayed in coming to the Prophet, peace be upon him, and the polytheists said: Muhammad has been forsaken.",
+   "scene": "h1",
+   "cap": "Jibril was delayed in coming to the Prophet ﷺ, and the polytheists said: “Muhammad has been forsaken.”",
+   "bg": 11
+  },
+  {
+   "say": "Then Allah swore: By the morning brightness, and by the night when it covers with darkness,",
+   "scene": "v1",
+   "cap": "“By the morning brightness, and [by] the night when it covers with darkness,”",
+   "bg": 12
+  },
+  {
+   "say": "Your Lord has not taken leave of you, nor has He detested you.",
+   "scene": "v3",
+   "cap": "“Your Lord has not taken leave of you, [O Muḥammad], nor has He detested [you].”",
+   "bg": 13
+  },
+  {
+   "say": "And your Lord is going to give you, and you will be satisfied.",
+   "scene": "v5",
+   "cap": "“And your Lord is going to give you, and you will be satisfied.”",
+   "bg": 14
+  },
+  {
+   "say": "Ibn Kathir explains: Allah will give him what pleases him for his Ummah in the Hereafter. And that Ummah is us.",
+   "cap": "Ibn Kathir: Allah will give him ﷺ what pleases him for his Ummah in the Hereafter. That Ummah is us.",
+   "bg": 15
+  },
+  {
+   "say": "First the night, then the morning. Quiet, empty days are not a sign that Allah has left you.",
+   "cap": "First the night, then the morning. Quiet, empty days are not a sign that Allah has left you.",
+   "bg": 16
+  },
+  {
+   "say": "If you feel forgotten, save this, and send it to someone who does too.",
+   "cap": "If you feel forgotten, save this, and send it to someone who does too 🤍",
+   "pause": 0.3,
+   "bg": 17
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "أَبْطَأَ جِبْرِيلُ عَلَى رَسُولِ اللَّهِ ﷺ\nفَقَالَ الْمُشْرِكُونَ قَدْ وُدِّعَ مُحَمَّدٌ",
+   "tr": "“Gabriel delayed his visit to the Messenger of Allah ﷺ. The polytheists began to say that Muhammad has been forsaken.”",
+   "ref": "Sahih Muslim 1797"
+  },
+  "v1": {
+   "ar": "وَٱلضُّحَىٰ\nوَٱلَّيْلِ إِذَا سَجَىٰ",
+   "tr": "“By the morning brightness, and [by] the night when it covers with darkness,”",
+   "ref": "Qur'an 93 : 1–2"
+  },
+  "v3": {
+   "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+   "tr": "“Your Lord has not taken leave of you, [O Muḥammad], nor has He detested [you].”",
+   "ref": "Qur'an 93 : 3"
+  },
+  "v5": {
+   "ar": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+   "tr": "“And your Lord is going to give you, and you will be satisfied.”",
+   "ref": "Qur'an 93 : 5"
+  }
+ },
+ "card_hold": false
+}
