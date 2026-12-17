@@ -1,0 +1,74 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "law",
+ "end_bg": 18,
+ "endcard": "Say it when “if only” comes",
+ "save": {
+  "ar": "قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ",
+  "tr": "“Allah so determined and did as He willed.”",
+  "ref": "Sahih Muslim 2664"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, warned us about one small word we say after a loss. Do you say it?",
+   "cap": "The Prophet ﷺ warned us about one small word we say after a loss. Do you say it?",
+   "bg": 10
+  },
+  {
+   "say": "If. If only I had left earlier. If only I had said no.",
+   "cap": "“If.” If only I had left earlier… If only I had said no…",
+   "bg": 11
+  },
+  {
+   "say": "He said: If you are afflicted, do not say: if I had done this, it would have been such and such.",
+   "scene": "h1",
+   "cap": "He ﷺ said: if you are afflicted, don’t say “if I had done this, it would have been such and such.”",
+   "bg": 12
+  },
+  {
+   "say": "But say: {{قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ}}. Allah so determined, and did as He willed. For if opens the gates of Shaytan.",
+   "scene": "h2",
+   "cap": "But say: “Allah so determined and did as He willed.” For “if” opens the gates of Shaytan.",
+   "bg": 13
+  },
+  {
+   "say": "And this is not giving up. He also said: hold on to what benefits you, seek Allah's help, and do not lose heart.",
+   "scene": "h3",
+   "cap": "Not giving up: hold on to what benefits you, seek Allah’s help, and do not lose heart.",
+   "bg": 14
+  },
+  {
+   "say": "Do your best before. After, leave it with Allah. That is where regret ends.",
+   "cap": "Do your best before. After, leave it with Allah. That is where regret ends.",
+   "bg": 15
+  },
+  {
+   "say": "Save this for the next if only, and send it to someone carrying a regret.",
+   "cap": "Save this for the next “if only”, and send it to someone carrying a regret 🤍",
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "وَإِنْ أَصَابَكَ شَىْءٌ فَلاَ تَقُلْ\nلَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا",
+   "tr": "“If you are afflicted in any way, do not say: ‘If I had taken this or that step, it would have resulted into such and such’…”",
+   "ref": "Sahih Muslim 2664"
+  },
+  "h2": {
+   "ar": "وَلَكِنْ قُلْ قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ\nفَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ",
+   "tr": "“…but say only: ‘Allah so determined and did as He willed.’ The word ‘if’ opens the gates of satanic thoughts.”",
+   "ref": "Sahih Muslim 2664"
+  },
+  "h3": {
+   "ar": "احْرِصْ عَلَى مَا يَنْفَعُكَ\nوَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ",
+   "tr": "“Adhere to that which is beneficial for you. Keep asking Allah for help and do not refrain from it.”",
+   "ref": "Sahih Muslim 2664"
+  }
+ },
+ "card_hold": false
+}
