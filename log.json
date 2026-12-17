@@ -2164,7 +2164,12 @@
      "likes": 4,
      "avg_watch_ms": 27327
     },
-    "checked": "2026-12-17 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+    "checked": "2026-12-17 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "yt_views": {
+     "en": 124,
+     "ml": 911,
+     "checked": "2026-12-17 08:13Z"
+    }
    }
   },
   {
@@ -2194,7 +2199,7 @@
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-17/ibadah-daily.mp4",
     "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-17/ibadah-malayalam.mp4"
    },
-   "status": "rendered; scheduled to publish ~08:05Z",
+   "status": "published: IG EN 08:06Z, IG ML 08:07Z, YT EN+ML ~08:12Z",
    "caption_en": "The Prophet ﷺ warned us about one small word we say after a loss. Do you say it? 🤍\n\nHe ﷺ said: “If you are afflicted in any way, do not say: ‘If I had taken this or that step, it would have resulted into such and such,’ but say only: ‘Allah so determined and did as He willed.’ The word ‘if’ opens the gates of satanic thoughts.”\nAnd in the same hadith: “Adhere to that which is beneficial for you. Keep asking Allah for help and do not refrain from it.”\n(Sahih Muslim 2664 · Riyad as-Salihin 100)\n\nقَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ — Qaddar Allahu wa ma sha'a fa'al.\n\nDo your best before. After, leave it with Allah. That is where regret ends.\n\nSave this for the next “if only”, and send it to someone carrying a regret.\n\n#islamicreminder #hadith #sunnah #tawakkul #islam #muslim",
    "caption_ml": "ഒരു നഷ്ടം വരുമ്പോൾ നമ്മളെല്ലാം പറയുന്ന ഒരു ചെറിയ വാക്കിനെക്കുറിച്ച് നബി ﷺ മുന്നറിയിപ്പ് നൽകി. നിങ്ങൾ അത് പറയാറുണ്ടോ? 🤍\n\nനബി ﷺ പറഞ്ഞു: “നിനക്ക് വല്ലതും ബാധിച്ചാൽ, ‘ഞാൻ അങ്ങനെ ചെയ്തിരുന്നെങ്കിൽ ഇന്നയിന്ന പ്രകാരം ആകുമായിരുന്നു’ എന്ന് പറയരുത്. പകരം പറയുക: ‘അല്ലാഹു വിധിച്ചു; അവൻ ഉദ്ദേശിച്ചത് ചെയ്തു.’ കാരണം ‘എങ്കിൽ’ പിശാചിന്റെ പ്രവർത്തനത്തിന് വാതിൽ തുറക്കുന്നു.”\nഅതേ ഹദീസിൽ: “നിനക്ക് ഉപകാരപ്പെടുന്നതിൽ ആഗ്രഹം കാണിക്കുക, അല്ലാഹുവിനോട് സഹായം തേടുക, നീ ദുർബലനാകരുത്.”\n(സ്വഹീഹ് മുസ്‌ലിം 2664)\n\nقَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ — ഖദ്ദറല്ലാഹു വമാ ശാഅ ഫഅൽ.\n\nമുമ്പ്, കഴിയുന്നതെല്ലാം ചെയ്യുക. ശേഷം, അല്ലാഹുവിനെ ഏൽപ്പിക്കുക. അവിടെയാണ് ഖേദം അവസാനിക്കുന്നത്.\n\nഅടുത്ത ‘ആയിരുന്നെങ്കിൽ’ വരുമ്പോൾ ഓർക്കാൻ ഇത് സേവ് ചെയ്യൂ. ഖേദം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #sunnah",
    "yt_en_title": "The One Word the Prophet ﷺ Warned Us Not to Say After a Loss | Sahih Muslim 2664 #Shorts",
@@ -2217,7 +2222,16 @@
     "ഹദീസ്",
     "islamic reminder malayalam",
     "Sahih Muslim 2664"
-   ]
+   ],
+   "en_media_id": "17880582066582991",
+   "en_url": "https://www.instagram.com/reel/DhCtUhjQ8QT/",
+   "posted_utc_en": "2026-12-17T08:06:16Z",
+   "ml_media_id": "18159143221538615",
+   "ml_url": "https://www.instagram.com/reel/DhCtX4VvPfF/",
+   "posted_utc_ml": "2026-12-17T08:07:01Z",
+   "yt_en_id": "LeReCLHVLx0",
+   "yt_ml_id": "Oct6ElJq5To",
+   "posted_utc_yt": "2026-12-17 ~08:12Z"
   }
  ],
  "learnings": [
@@ -2371,7 +2385,7 @@
   },
   {
    "date": "2026-12-17",
-   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 16 Dec EN (Surah ad-Duha; verse-stakes narrative hook 'The revelation stopped...', 44.7s spoken) at ~20h: 80 views/75 reach, 4.2s avg watch, 0 saves - below the EN floor and the 2nd weak watch in a row (15th 4.5s). So yesterday's test failed: 'stakes of a Qur'an verse' was not the driver. Re-reading the best EN watch (8th 13.9s, 12th 11.7s, 14th 10.8s, 3rd 10.4s): every one opens on a named authority plus an unanswered question/curiosity about something useful to the viewer ('which verse is the greatest?', 'What did he ask for?', 'one dua he said so often'); the 15th/16th opened on a narrative moment/emotional quote with no question for the viewer. ML IG 16 Dec distributed for a 2nd day running: 147 views/130 reach and 27.3s avg watch - by far the best ML watch ever (the full reel), so ML distribution looks recovered. Apply today (one variable: hook = named authority + direct question to the viewer, answer withheld one line; topic is a practical hadith): 'The Prophet ﷺ warned us about one small word we say after a loss. Do you say it?'; EN 43.5s spoken, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: hadith (Muslim 2664)."
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 16 Dec EN (Surah ad-Duha; verse-stakes narrative hook 'The revelation stopped...', 44.7s spoken) at ~20h: 80 views/75 reach, 4.2s avg watch, 0 saves - below the EN floor and the 2nd weak watch in a row (15th 4.5s). So yesterday's test failed: 'stakes of a Qur'an verse' was not the driver. Re-reading the best EN watch (8th 13.9s, 12th 11.7s, 14th 10.8s, 3rd 10.4s): every one opens on a named authority plus an unanswered question/curiosity about something useful to the viewer ('which verse is the greatest?', 'What did he ask for?', 'one dua he said so often'); the 15th/16th opened on a narrative moment/emotional quote with no question for the viewer. ML IG 16 Dec distributed for a 2nd day running: 147 views/130 reach and 27.3s avg watch - by far the best ML watch ever (the full reel), so ML distribution looks recovered. Apply today (one variable: hook = named authority + direct question to the viewer, answer withheld one line; topic is a practical hadith): 'The Prophet ﷺ warned us about one small word we say after a loss. Do you say it?'; EN 43.5s spoken, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: hadith (Muslim 2664). YT addendum (08:13Z after quota reset): 16 Dec EN Short 124 views at ~24h (out of the 680-1020 band, like the 13th's 73), ML 911 - so YouTube agrees the ad-Duha EN reel's narrative hook was a dip on both platforms; 15 Dec EN now 845, 14 Dec 781, 11 Dec ML 3647, 3 Dec ML 3596."
   }
  ]
 }
