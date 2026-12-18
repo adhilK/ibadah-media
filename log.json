@@ -2169,6 +2169,11 @@
      "en": 124,
      "ml": 911,
      "checked": "2026-12-17 08:13Z"
+    },
+    "en_refresh_12-18": {
+     "views": 81,
+     "reach": 76,
+     "avg_watch_ms": 4781
     }
    }
   },
@@ -2231,7 +2236,79 @@
    "posted_utc_ml": "2026-12-17T08:07:01Z",
    "yt_en_id": "LeReCLHVLx0",
    "yt_ml_id": "Oct6ElJq5To",
-   "posted_utc_yt": "2026-12-17 ~08:12Z"
+   "posted_utc_yt": "2026-12-17 ~08:12Z",
+   "metrics": {
+    "en": {
+     "views": 127,
+     "reach": 108,
+     "saved": 3,
+     "shares": 0,
+     "likes": 9,
+     "avg_watch_ms": 11048
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-18 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "type": "prophet_story",
+   "topic": "Adam's repentance vs Iblis's argument: both disobeyed, only Adam was forgiven; the words Adam received (2:37) = the dua 'Rabbana zalamna anfusana' (7:23); Qatadah: Shaytan asked for respite, not forgiveness, and each was given what he asked for",
+   "rotation_note": "Rotation: prophet_story after the 17th's hadith. Adam / 7:23 / 2:37 / Iblis never used before (grep of log/scripts). Last prophet_story: 14 Dec (Ibrahim & Isma'il).",
+   "source": "Opened today via api.quran.com v4 (Uthmani; Saheeh International id 20; Malayalam Cheriyamundam/Parappoor id 37): Qur'an 7:11, 7:12, 7:14-16, 7:22, 7:23, 2:37, 20:121-122 ('And Adam disobeyed his Lord and erred' supports the hook 'both disobeyed'). Tafsir Ibn Kathir (Abridged, quran.com tafsir 169) on 2:37: the verse 'is explained by' 7:23 per Mujahid, Sa'id bin Jubayr, Abu al-'Aliyah, al-Hasan, Qatadah and others; on 7:23: 'Abdur-Razzaq reported from Qatadah ... As for Shaytan, he did not ask for forgiveness, but for respite. Each one of them was given what he asked for.' Ibn 'Abbas dialogue narration (al-Hakim) NOT used. 'They blamed no one except themselves' is our reading of 'we have wronged ourselves'; 'After a sin, don't argue' is our own reflection. No hadith used.",
+   "hook": {
+    "en": "Adam and Iblis both disobeyed Allah. Only one was forgiven. Do you know what he said?",
+    "ml": "ആദം നബിയും ഇബ്‌ലീസും അല്ലാഹുവിനെ ധിക്കരിച്ചു. ഒരാൾക്ക് മാത്രം പൊറുത്തുകിട്ടി. എന്താണ് അദ്ദേഹം പറഞ്ഞത്?"
+   },
+   "hook_style": "replicate the 17th (one variable held): stakes in short sentences + direct question to the viewer ('Do you know what he said?'), answer withheld until the card; topic changes only",
+   "len_s": {
+    "en": 51.6,
+    "ml": 55.5
+   },
+   "spoken_s": {
+    "en": 45.6,
+    "ml": 49.6
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0); no Arabic splices (the dua is Qur'an, so only its translation is voiced). ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -16.1/-16.6 LUFS. No speech-to-text here; names to listen for: Iblis, Qatadah, Shaytan.",
+   "motion": "Theme 'tawbah' (engine/themes/tawbah.glsl): a garden at night with one tree. NEW 'embers of pride' (sparks rise on 'created me from fire'); NEW 'falling leaves' from the tree on 'ate from the tree'; NEW 'rising dua' (a small light climbs from under the tree while the dua is spoken); NEW 'the answer descends' (a beam from above meets it, rays open on 2:37); NEW 'two fates' (embers cool to ash while the tree fills with gold on Qatadah's line); dawn behind the tree on CTA/end card.",
+   "visual_variant": "ML uses 'tawbah_ml' (mirrored, emerald tint, horizon lower; dua climb retimed to the longer Malayalam dua).",
+   "posting_plan": "IG EN ~08:05Z, IG ML right after, then YT EN+ML (YT API quota resets 08:00Z).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-18/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-18/ibadah-malayalam.mp4"
+   },
+   "status": "rendered and pushed; publishing at ~08:05Z",
+   "caption_en": "Adam and Iblis both disobeyed Allah. Only one was forgiven. Do you know what he said? 🤍\n\nIblis refused to prostrate and argued: “I am better than him. You created me from fire and created him from clay.” (Qur'an 7:12)\n\nAdam and his wife said: “Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.” (Qur'an 7:23)\nرَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ\n\n“Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of Repentance, the Merciful.” (Qur'an 2:37)\nIbn Kathir reports that these words are the dua of 7:23. And Qatadah said: Shaytan did not ask for forgiveness, but for respite. Each one of them was given what he asked for. (Tafsir Ibn Kathir)\n\nAfter a sin, don't argue. Say what Adam said.\n\nSave this dua, and send it to someone who wants to come back to Allah.\n\n#islamicreminder #quran #dua #tawbah #prophetstories #islam",
+   "caption_ml": "ആദം നബിയും (അ) ഇബ്‌ലീസും അല്ലാഹുവിനെ ധിക്കരിച്ചു. ഒരാൾക്ക് മാത്രം പൊറുത്തുകിട്ടി. എന്താണ് അദ്ദേഹം പറഞ്ഞത്? 🤍\n\nസുജൂദ് ചെയ്യാതെ ഇബ്‌ലീസ് തർക്കിച്ചു: “ഞാൻ അവനെക്കാൾ ഉത്തമനാകുന്നു. എന്നെ നീ അഗ്നിയിൽ നിന്നാണ് സൃഷ്ടിച്ചത്. അവനെ നീ സൃഷ്ടിച്ചത് കളിമണ്ണിൽ നിന്നും.” (ഖുർആൻ 7:12)\n\nആദമും (അ) ഭാര്യയും പറഞ്ഞു: “ഞങ്ങളുടെ രക്ഷിതാവേ, ഞങ്ങൾ ഞങ്ങളോട് തന്നെ അക്രമം ചെയ്തിരിക്കുന്നു. നീ ഞങ്ങൾക്ക് പൊറുത്തുതരികയും, കരുണ കാണിക്കുകയും ചെയ്തില്ലെങ്കിൽ തീർച്ചയായും ഞങ്ങൾ നഷ്ടം പറ്റിയവരുടെ കൂട്ടത്തിലായിരിക്കും.” (ഖുർആൻ 7:23)\nرَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ\n\n“അനന്തരം ആദം തന്റെ രക്ഷിതാവിങ്കൽ നിന്ന് ചില വചനങ്ങൾ സ്വീകരിച്ചു. (ആ വചനങ്ങൾ മുഖേന പശ്ചാത്തപിച്ച) ആദമിന് അല്ലാഹു പാപമോചനം നൽകി.” (ഖുർആൻ 2:37)\nആ വചനങ്ങൾ 7:23ലെ ഈ ദുആ ആണെന്ന് ഇബ്നു കസീർ ഉദ്ധരിക്കുന്നു. ഖതാദ (റ) പറഞ്ഞു: പിശാച് ചോദിച്ചത് പൊറുക്കലല്ല, അവധിയാണ്. ഓരോരുത്തർക്കും ചോദിച്ചത് നൽകപ്പെട്ടു. (തഫ്സീർ ഇബ്നു കസീർ)\n\nതെറ്റ് പറ്റിയാൽ ന്യായീകരിക്കരുത്. ആദം നബി (അ) പറഞ്ഞത് പറയുക.\n\nഈ ദുആ സേവ് ചെയ്യൂ. അല്ലാഹുവിലേക്ക് മടങ്ങാൻ കൊതിക്കുന്നവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder",
+   "yt_en_title": "Adam and Iblis Both Disobeyed Allah. Only One Was Forgiven | Qur'an 7:23 #Shorts",
+   "yt_ml_title": "ആദം നബിക്ക് (അ) പൊറുത്തുകിട്ടിയ ആ ദുആ | ഖുർആൻ 7:23 | Malayalam #Shorts",
+   "yt_en_description": "Adam and Iblis both disobeyed Allah. Only one was forgiven. Do you know what he said? 🤍\n\nIblis refused to prostrate and argued: “I am better than him. You created me from fire and created him from clay.” (Qur'an 7:12)\n\nAdam and his wife said: “Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.” (Qur'an 7:23)\nرَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ\n\n“Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of Repentance, the Merciful.” (Qur'an 2:37)\nIbn Kathir reports that these words are the dua of 7:23. And Qatadah said: Shaytan did not ask for forgiveness, but for respite. Each one of them was given what he asked for. (Tafsir Ibn Kathir)\n\nAfter a sin, don't argue. Say what Adam said.\n\nSave this dua, and send it to someone who wants to come back to Allah.\n\n#islamicreminder #quran #dua #tawbah #prophetstories #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ആദം നബിയും (അ) ഇബ്‌ലീസും അല്ലാഹുവിനെ ധിക്കരിച്ചു. ഒരാൾക്ക് മാത്രം പൊറുത്തുകിട്ടി. എന്താണ് അദ്ദേഹം പറഞ്ഞത്? 🤍\n\nസുജൂദ് ചെയ്യാതെ ഇബ്‌ലീസ് തർക്കിച്ചു: “ഞാൻ അവനെക്കാൾ ഉത്തമനാകുന്നു. എന്നെ നീ അഗ്നിയിൽ നിന്നാണ് സൃഷ്ടിച്ചത്. അവനെ നീ സൃഷ്ടിച്ചത് കളിമണ്ണിൽ നിന്നും.” (ഖുർആൻ 7:12)\n\nആദമും (അ) ഭാര്യയും പറഞ്ഞു: “ഞങ്ങളുടെ രക്ഷിതാവേ, ഞങ്ങൾ ഞങ്ങളോട് തന്നെ അക്രമം ചെയ്തിരിക്കുന്നു. നീ ഞങ്ങൾക്ക് പൊറുത്തുതരികയും, കരുണ കാണിക്കുകയും ചെയ്തില്ലെങ്കിൽ തീർച്ചയായും ഞങ്ങൾ നഷ്ടം പറ്റിയവരുടെ കൂട്ടത്തിലായിരിക്കും.” (ഖുർആൻ 7:23)\nرَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ\n\n“അനന്തരം ആദം തന്റെ രക്ഷിതാവിങ്കൽ നിന്ന് ചില വചനങ്ങൾ സ്വീകരിച്ചു. (ആ വചനങ്ങൾ മുഖേന പശ്ചാത്തപിച്ച) ആദമിന് അല്ലാഹു പാപമോചനം നൽകി.” (ഖുർആൻ 2:37)\nആ വചനങ്ങൾ 7:23ലെ ഈ ദുആ ആണെന്ന് ഇബ്നു കസീർ ഉദ്ധരിക്കുന്നു. ഖതാദ (റ) പറഞ്ഞു: പിശാച് ചോദിച്ചത് പൊറുക്കലല്ല, അവധിയാണ്. ഓരോരുത്തർക്കും ചോദിച്ചത് നൽകപ്പെട്ടു. (തഫ്സീർ ഇബ്നു കസീർ)\n\nതെറ്റ് പറ്റിയാൽ ന്യായീകരിക്കരുത്. ആദം നബി (അ) പറഞ്ഞത് പറയുക.\n\nഈ ദുആ സേവ് ചെയ്യൂ. അല്ലാഹുവിലേക്ക് മടങ്ങാൻ കൊതിക്കുന്നവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #dua #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "quran",
+    "dua",
+    "tawbah",
+    "prophet adam",
+    "rabbana zalamna anfusana",
+    "Quran 7:23",
+    "islamic reminder"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "quran malayalam",
+    "ഇസ്ലാം",
+    "ദുആ",
+    "ആദം നബി",
+    "Quran 7:23",
+    "islamic reminder malayalam"
+   ]
   }
  ],
  "learnings": [
@@ -2386,6 +2463,10 @@
   {
    "date": "2026-12-17",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 16 Dec EN (Surah ad-Duha; verse-stakes narrative hook 'The revelation stopped...', 44.7s spoken) at ~20h: 80 views/75 reach, 4.2s avg watch, 0 saves - below the EN floor and the 2nd weak watch in a row (15th 4.5s). So yesterday's test failed: 'stakes of a Qur'an verse' was not the driver. Re-reading the best EN watch (8th 13.9s, 12th 11.7s, 14th 10.8s, 3rd 10.4s): every one opens on a named authority plus an unanswered question/curiosity about something useful to the viewer ('which verse is the greatest?', 'What did he ask for?', 'one dua he said so often'); the 15th/16th opened on a narrative moment/emotional quote with no question for the viewer. ML IG 16 Dec distributed for a 2nd day running: 147 views/130 reach and 27.3s avg watch - by far the best ML watch ever (the full reel), so ML distribution looks recovered. Apply today (one variable: hook = named authority + direct question to the viewer, answer withheld one line; topic is a practical hadith): 'The Prophet ﷺ warned us about one small word we say after a loss. Do you say it?'; EN 43.5s spoken, 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. Rotation: hadith (Muslim 2664). YT addendum (08:13Z after quota reset): 16 Dec EN Short 124 views at ~24h (out of the 680-1020 band, like the 13th's 73), ML 911 - so YouTube agrees the ad-Duha EN reel's narrative hook was a dip on both platforms; 15 Dec EN now 845, 14 Dec 781, 11 Dec ML 3647, 3 Dec ML 3596."
+  },
+  {
+   "date": "2026-12-18",
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 17 Dec EN (Muslim 2664; hook = named authority + direct question to the viewer 'Do you say it?', 43.5s spoken, 08:06Z) at ~20h: 127 views/108 reach, 11.0s avg watch, 3 saves, 9 likes - watch back up from 4.2-4.5s (15th/16th) to the top band (8th 13.9s, 12th 11.7s, 14th 10.8s), so yesterday's test passed: a question put to the viewer, answer withheld, is the hook shape that holds attention; reach stays on the EN floor (hooks move watch/saves, not distribution). ML IG 17 Dec: 0 views/0 reach - undistributed again after two distributed days (15th 170, 16th 147); still account-level (Adhil to check Account Status). Apply today (replicate to confirm, change only the topic): stakes in two short sentences + 'Do you know what he said?' (Adam vs Iblis, Qur'an 7:23), rotation prophet_story; spoken ran a bit long (EN 45.6s, ML 49.6s after trimming from 58s); 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false."
   }
  ]
 }
