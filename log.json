@@ -1140,20 +1140,18 @@
      "reach": 64,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 1,
-     "avg_watch_ms": 4712,
-     "likes": 1
+     "likes": 1,
+     "avg_watch_ms": 4712
     },
     "ml": {
      "views": 161,
      "reach": 145,
      "saved": 2,
      "shares": 0,
-     "total_interactions": 3,
-     "avg_watch_ms": 4773,
-     "likes": 1
+     "likes": 1,
+     "avg_watch_ms": 4773
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt": {
      "en_views": 74,
      "ml_views": 732
@@ -1237,20 +1235,18 @@
      "reach": 104,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 6,
-     "avg_watch_ms": 7676,
-     "likes": 6
+     "likes": 6,
+     "avg_watch_ms": 7676
     },
     "ml": {
      "views": 1,
      "reach": 1,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 3001,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 3001
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
@@ -1337,20 +1333,18 @@
      "reach": 104,
      "saved": 4,
      "shares": 1,
-     "total_interactions": 12,
-     "avg_watch_ms": 8434,
-     "likes": 7
+     "likes": 7,
+     "avg_watch_ms": 8434
     },
     "ml": {
      "views": 0,
      "reach": 0,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 0,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 0
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 146,
@@ -1436,24 +1430,22 @@
      "reach": 286,
      "saved": 11,
      "shares": 4,
-     "total_interactions": 29,
-     "avg_watch_ms": 13932,
-     "likes": 14
+     "likes": 14,
+     "avg_watch_ms": 13888
     },
     "ml": {
      "views": 0,
      "reach": 0,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 0,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 0
     },
     "yt": {
      "en_views": 368,
      "ml_views": 650
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
      "en": 370,
@@ -1533,20 +1525,18 @@
      "reach": 111,
      "saved": 5,
      "shares": 2,
-     "total_interactions": 16,
-     "avg_watch_ms": 8839,
-     "likes": 9
+     "likes": 9,
+     "avg_watch_ms": 8839
     },
     "ml": {
      "views": 0,
      "reach": 0,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 0,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 0
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 960,
@@ -1630,20 +1620,18 @@
      "reach": 108,
      "saved": 3,
      "shares": 0,
-     "total_interactions": 7,
-     "avg_watch_ms": 8400,
-     "likes": 4
+     "likes": 4,
+     "avg_watch_ms": 8400
     },
     "ml": {
      "views": 0,
      "reach": 0,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 0,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 0
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 595,
@@ -1728,20 +1716,18 @@
      "reach": 7,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 844,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 844
     },
     "ml": {
      "views": 0,
      "reach": 0,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 0,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 0
     },
-    "checked": "2026-12-14 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 892,
      "ml": 3636,
@@ -1821,19 +1807,17 @@
      "reach": 106,
      "saved": 2,
      "shares": 1,
-     "total_interactions": 14,
-     "avg_watch_ms": 11695,
-     "likes": 10
+     "likes": 10,
+     "avg_watch_ms": 11695
     },
-    "checked": "2026-12-16 ~03:55Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 165,
      "reach": 148,
      "saved": 1,
      "shares": 0,
-     "total_interactions": 6,
-     "avg_watch_ms": 7497,
-     "likes": 4
+     "likes": 4,
+     "avg_watch_ms": 7497
     },
     "yt_views": {
      "en": 943,
@@ -1913,19 +1897,17 @@
      "reach": 108,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 4,
-     "avg_watch_ms": 7988,
-     "likes": 4
+     "likes": 4,
+     "avg_watch_ms": 7988
     },
-    "checked": "2026-12-16 ~03:55Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 2,
      "reach": 2,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 550,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 550
     },
     "yt_views": {
      "en": 73,
@@ -2006,19 +1988,17 @@
      "reach": 113,
      "saved": 3,
      "shares": 0,
-     "total_interactions": 12,
-     "avg_watch_ms": 10794,
-     "likes": 8
+     "likes": 8,
+     "avg_watch_ms": 10794
     },
-    "checked": "2026-12-16 ~03:55Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 5,
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 0,
-     "avg_watch_ms": 11878,
-     "likes": 0
+     "likes": 0,
+     "avg_watch_ms": 11878
     },
     "yt_views": {
      "en": 761,
@@ -2099,20 +2079,18 @@
      "reach": 100,
      "saved": 0,
      "shares": 1,
-     "total_interactions": 5,
-     "avg_watch_ms": 4533,
-     "likes": 3
+     "likes": 3,
+     "avg_watch_ms": 4533
     },
     "ml": {
-     "views": 167,
-     "reach": 149,
+     "views": 171,
+     "reach": 152,
      "saved": 2,
      "shares": 6,
-     "total_interactions": 15,
-     "avg_watch_ms": 8958,
-     "likes": 7
+     "likes": 7,
+     "avg_watch_ms": 9317
     },
-    "checked": "2026-12-16 ~03:55Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 752,
      "ml": 1156,
@@ -2197,12 +2175,12 @@
    "posted_utc_yt": "2026-12-16 ~08:07Z",
    "metrics": {
     "en": {
-     "views": 80,
-     "reach": 75,
+     "views": 81,
+     "reach": 76,
      "saved": 0,
      "shares": 0,
      "likes": 2,
-     "avg_watch_ms": 4244
+     "avg_watch_ms": 4781
     },
     "ml": {
      "views": 147,
@@ -2212,7 +2190,7 @@
      "likes": 4,
      "avg_watch_ms": 27327
     },
-    "checked": "2026-12-17 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 124,
      "ml": 911,
@@ -2291,12 +2269,12 @@
    "posted_utc_yt": "2026-12-17 ~08:12Z",
    "metrics": {
     "en": {
-     "views": 127,
+     "views": 128,
      "reach": 108,
      "saved": 3,
      "shares": 0,
      "likes": 9,
-     "avg_watch_ms": 11048
+     "avg_watch_ms": 10965
     },
     "ml": {
      "views": 0,
@@ -2306,7 +2284,7 @@
      "likes": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-18 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 912,
      "ml": 1204,
@@ -2374,7 +2352,79 @@
    "posted_utc_ml": "2026-12-18T08:08:52Z",
    "yt_en_id": "LWHeuDTnYGU",
    "yt_ml_id": "f6Q01ul97gs",
-   "posted_utc_yt": "2026-12-18 08:10-08:11Z"
+   "posted_utc_yt": "2026-12-18 08:10-08:11Z",
+   "metrics": {
+    "en": {
+     "views": 2,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "avg_watch_ms": 43417
+    },
+    "ml": {
+     "views": 138,
+     "reach": 130,
+     "saved": 0,
+     "shares": 0,
+     "likes": 6,
+     "avg_watch_ms": 8961
+    },
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "type": "dua_adhkar",
+   "topic": "The dua the Prophet ﷺ made most often: 'Ya Muqallibal-qulub, thabbit qalbi ala dinik' - O Changer of the hearts, make my heart firm upon Your religion (Umm Salamah, Jami` at-Tirmidhi 3522); 'every heart is between two fingers of the fingers of Allah'; with Qur'an 3:8 'Our Lord, let not our hearts deviate after You have guided us' (Ibn Kathir cites the hadith under 3:8)",
+   "rotation_note": "Rotation: dua_adhkar after the 18th's prophet_story. Tirmidhi 3522 / Umm Salamah / Qur'an 3:8 never used before (grep of log/scripts).",
+   "source": "Opened today: sunnah.com/tirmidhi:3522 (In-book Book 48 Hadith 153, English Vol. 6 Book 45 Hadith 3522; grade 'Hasan (Darussalam)'; English quoted: 'O Changer of the hearts, make my heart firm upon Your religion', 'O Messenger of Allah, why do you supplicate so frequently', '...there is no human being except that his heart is between Two Fingers of the Fingers of Allah, so whomsoever He wills He makes steadfast, and whomever He wills He causes to deviate'; Arabic يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ / إِنَّهُ لَيْسَ آدَمِيٌّ إِلاَّ وَقَلْبُهُ بَيْنَ أُصْبُعَيْنِ مِنْ أَصَابِعِ اللَّهِ فَمَنْ شَاءَ أَقَامَ وَمَنْ شَاءَ أَزَاغَ). sunnah.com/riyadussalihin:1489 (same report, at-Tirmidhi: hasan). dorar.net/hadith/sharh/36182: al-Tirmidhi حسن; al-Albani, Sahih at-Tirmidhi 3522, صحيح. api.quran.com 3:8 (Saheeh Intl id 20, Malayalam id 37, text_uthmani). quran.com tafsir Ibn Kathir (id 169) on 3:8: explains 'make us remain firmly on Your straight path', and cites Umm Salamah: the Prophet used to supplicate 'Ya muqallibal-qulub...' then recited 3:8. In Tirmidhi the 3:8 recitation is by a sub-narrator (Mu'adh), so the script only says 'the Qur'an teaches the same plea'. Reflection 'how much more do we need it' is our own. Malayalam hadith text is a meaning translation. (sunnah.com/dorar.net via WebSearch+WebFetch.)",
+   "hook": {
+    "en": "The Prophet ﷺ made one dua more than any other. Do you know which one?",
+    "ml": "നബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ഒരു ദുആയുണ്ട്. ഏതാണെന്ന് നിങ്ങൾക്കറിയാമോ?"
+   },
+   "hook_style": "3rd run of the question-to-viewer hook (named authority + 'Do you know which one?', answer withheld one line); the 18th's EN test was not readable (undistributed), so replicate again",
+   "len_s": {
+    "en": 49.6,
+    "ml": 47.1
+   },
+   "spoken_s": {
+    "en": 43.7,
+    "ml": 41.1
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0); 'Umm Salamah' and the Arabic dua spoken by ar-XA-Chirp3-HD-Orus via {{...}} (hadith dua, not Qur'an); 3:8 voiced as translation only. ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -16.4/-16.0 LUFS. No speech-to-text here; splices checked by pause timing.",
+   "motion": "Theme 'thabat' (engine/themes/thabat.glsl): windswept night desert, a rock ridge, one lamp on the sand, the sky wheeling round a fixed pole star. NEW 'turning sky' (star trails lengthen on 'O Changer of the hearts'); NEW 'steadied flame' (wind drops, sand settles, flame stands still on 'make my heart firm'); NEW 'repeated echoes' (three rings rise from the lamp on 'why so often?'); NEW 'fixed star / falling star' (pole star flares on 'makes steadfast', a star breaks orbit and falls on 'lets deviate'); hard gust bends the flame on the reflection; NEW 'mercy descending' (a column of light and falling motes onto the lamp on 3:8); dawn behind the ridge on CTA/end card. Also NEW: polar star-trail field (stars on rings around a pole, trails by angular distance).",
+   "visual_variant": "ML uses 'thabat_ml' (mirrored, emerald tint, horizon lower; beats retimed to the Malayalam narration, which has no Arabic in the dua line).",
+   "posting_plan": "IG EN ~08:05Z first, IG ML right after (restoring EN-first order after the 18th's EN went undistributed when posted second), then YT EN+ML after the 08:00Z quota reset.",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-19/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-19/ibadah-malayalam.mp4"
+   },
+   "status": "rendered and pushed; scheduled to publish ~08:05Z",
+   "caption_en": "The Prophet ﷺ made one dua more than any other. Do you know which one? 🤍\n\nUmm Salamah was asked which supplication he said most often. She said: “O Changer of the hearts, make my heart firm upon Your religion.”\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\nYa Muqallibal-qulub, thabbit qalbi ‘ala dinik\n\nShe asked: “O Messenger of Allah, why do you supplicate so frequently?” He said: “…there is no human being except that his heart is between Two Fingers of the Fingers of Allah, so whomsoever He wills He makes steadfast, and whomever He wills He causes to deviate.” (Jami` at-Tirmidhi 3522, hasan)\n\nThe Qur'an teaches the same plea: “Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.” (Qur'an 3:8) Ibn Kathir cites this hadith under the verse.\n\nIf he ﷺ asked for a firm heart this often, how much more do we need it? Say it often, like he did.\n\nSave it, and send it to someone you love.\n\n#islamicreminder #dua #hadith #sunnah #quran #islam",
+   "caption_ml": "നബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ഒരു ദുആയുണ്ട്. ഏതാണെന്ന് നിങ്ങൾക്കറിയാമോ? 🤍\n\nനബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ദുആ ഏതെന്ന് ഉമ്മു സലമയോട് (റ) ചോദിക്കപ്പെട്ടു. അവർ പറഞ്ഞു:\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\n“ഹൃദയങ്ങളെ മാറ്റിമറിക്കുന്നവനേ, എന്റെ ഹൃദയത്തെ നിന്റെ ദീനിൽ ഉറപ്പിച്ചു നിർത്തേണമേ.”\n\nഅവർ ചോദിച്ചു: “അല്ലാഹുവിന്റെ റസൂലേ, എന്തിനാണ് അങ്ങ് ഈ ദുആ ഇത്ര കൂടുതലായി ചെയ്യുന്നത്?” നബി ﷺ പറഞ്ഞു: “ഏതൊരു മനുഷ്യന്റെയും ഹൃദയം അല്ലാഹുവിന്റെ വിരലുകളിൽ രണ്ട് വിരലുകൾക്കിടയിലാണ്. അവൻ ഉദ്ദേശിക്കുന്നവരെ ഉറപ്പിച്ചു നിർത്തുന്നു, ഉദ്ദേശിക്കുന്നവരെ തെറ്റിക്കുന്നു.” (ജാമിഉത്തിർമിദി 3522, ഹസൻ)\n\nഖുർആനും ഇതേ പ്രാർത്ഥന പഠിപ്പിക്കുന്നു: “ഞങ്ങളുടെ നാഥാ, ഞങ്ങളെ നീ സന്‍മാര്‍ഗത്തിലാക്കിയതിനു ശേഷം ഞങ്ങളുടെ മനസ്സുകളെ നീ തെറ്റിക്കരുതേ. നിന്‍റെ അടുക്കല്‍ നിന്നുള്ള കാരുണ്യം ഞങ്ങള്‍ക്ക് നീ പ്രദാനം ചെയ്യേണമേ. തീര്‍ച്ചയായും നീ അത്യധികം ഔദാര്യവാനാകുന്നു.” (ഖുർആൻ 3:8)\n\nനബി ﷺ പോലും ഇത് ഇത്ര ചോദിച്ചെങ്കിൽ, നമുക്കത് എത്ര ആവശ്യമാണ്? ഇത് എപ്പോഴും ചൊല്ലൂ.\n\nസേവ് ചെയ്യൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #hadith #islamicreminder",
+   "yt_en_title": "The Dua the Prophet ﷺ Made Most Often | Tirmidhi 3522 #Shorts",
+   "yt_ml_title": "നബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്ത ദുആ | തിർമിദി 3522 | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ made one dua more than any other. Do you know which one? 🤍\n\nUmm Salamah was asked which supplication he said most often. She said: “O Changer of the hearts, make my heart firm upon Your religion.”\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\nYa Muqallibal-qulub, thabbit qalbi ‘ala dinik\n\nShe asked: “O Messenger of Allah, why do you supplicate so frequently?” He said: “…there is no human being except that his heart is between Two Fingers of the Fingers of Allah, so whomsoever He wills He makes steadfast, and whomever He wills He causes to deviate.” (Jami` at-Tirmidhi 3522, hasan)\n\nThe Qur'an teaches the same plea: “Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.” (Qur'an 3:8) Ibn Kathir cites this hadith under the verse.\n\nIf he ﷺ asked for a firm heart this often, how much more do we need it? Say it often, like he did.\n\nSave it, and send it to someone you love.\n\n#islamicreminder #dua #hadith #sunnah #quran #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ഒരു ദുആയുണ്ട്. ഏതാണെന്ന് നിങ്ങൾക്കറിയാമോ? 🤍\n\nനബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ദുആ ഏതെന്ന് ഉമ്മു സലമയോട് (റ) ചോദിക്കപ്പെട്ടു. അവർ പറഞ്ഞു:\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\n“ഹൃദയങ്ങളെ മാറ്റിമറിക്കുന്നവനേ, എന്റെ ഹൃദയത്തെ നിന്റെ ദീനിൽ ഉറപ്പിച്ചു നിർത്തേണമേ.”\n\nഅവർ ചോദിച്ചു: “അല്ലാഹുവിന്റെ റസൂലേ, എന്തിനാണ് അങ്ങ് ഈ ദുആ ഇത്ര കൂടുതലായി ചെയ്യുന്നത്?” നബി ﷺ പറഞ്ഞു: “ഏതൊരു മനുഷ്യന്റെയും ഹൃദയം അല്ലാഹുവിന്റെ വിരലുകളിൽ രണ്ട് വിരലുകൾക്കിടയിലാണ്. അവൻ ഉദ്ദേശിക്കുന്നവരെ ഉറപ്പിച്ചു നിർത്തുന്നു, ഉദ്ദേശിക്കുന്നവരെ തെറ്റിക്കുന്നു.” (ജാമിഉത്തിർമിദി 3522, ഹസൻ)\n\nഖുർആനും ഇതേ പ്രാർത്ഥന പഠിപ്പിക്കുന്നു: “ഞങ്ങളുടെ നാഥാ, ഞങ്ങളെ നീ സന്‍മാര്‍ഗത്തിലാക്കിയതിനു ശേഷം ഞങ്ങളുടെ മനസ്സുകളെ നീ തെറ്റിക്കരുതേ. നിന്‍റെ അടുക്കല്‍ നിന്നുള്ള കാരുണ്യം ഞങ്ങള്‍ക്ക് നീ പ്രദാനം ചെയ്യേണമേ. തീര്‍ച്ചയായും നീ അത്യധികം ഔദാര്യവാനാകുന്നു.” (ഖുർആൻ 3:8)\n\nനബി ﷺ പോലും ഇത് ഇത്ര ചോദിച്ചെങ്കിൽ, നമുക്കത് എത്ര ആവശ്യമാണ്? ഇത് എപ്പോഴും ചൊല്ലൂ.\n\nസേവ് ചെയ്യൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #hadith #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "dua",
+    "hadith",
+    "ya muqallibal qulub",
+    "steadfast heart",
+    "Quran 3:8",
+    "islamic reminder",
+    "sunnah"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "dua malayalam",
+    "ഇസ്ലാം",
+    "ദുആ",
+    "ഹദീസ്",
+    "Quran 3:8",
+    "islamic reminder malayalam"
+   ]
   }
  ],
  "learnings": [
@@ -2533,6 +2583,10 @@
   {
    "date": "2026-12-18",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 17 Dec EN (Muslim 2664; hook = named authority + direct question to the viewer 'Do you say it?', 43.5s spoken, 08:06Z) at ~20h: 127 views/108 reach, 11.0s avg watch, 3 saves, 9 likes - watch back up from 4.2-4.5s (15th/16th) to the top band (8th 13.9s, 12th 11.7s, 14th 10.8s), so yesterday's test passed: a question put to the viewer, answer withheld, is the hook shape that holds attention; reach stays on the EN floor (hooks move watch/saves, not distribution). ML IG 17 Dec: 0 views/0 reach - undistributed again after two distributed days (15th 170, 16th 147); still account-level (Adhil to check Account Status). Apply today (replicate to confirm, change only the topic): stakes in two short sentences + 'Do you know what he said?' (Adam vs Iblis, Qur'an 7:23), rotation prophet_story; spoken ran a bit long (EN 45.6s, ML 49.6s after trimming from 58s); 08:05Z EN, IG ML right after, YT after the quota reset, Orus, card_hold false. YT addendum (08:12Z after quota reset): 17 Dec EN Short 912 views at ~24h (back in the 680-1020 band after the 16th's 165), ML 1204 - YouTube agrees the question-to-viewer hook fixed the 16th's dip; 15 Dec EN now 882, 11 Dec ML 3661."
+  },
+  {
+   "date": "2026-12-19",
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 18 Dec EN (Adam vs Iblis; question-to-viewer hook, 45.6s spoken) at ~20h: 2 views/1 reach - undistributed, the first EN miss since 11 Dec (7 views). It was the first day EN was posted second (ML 08:08Z, EN 08:09Z); the 11th's miss had EN first, so order is a suspect, not a proven cause. The 18th's hook test is therefore unreadable (no audience). ML 18 Dec distributed: 138 views/130 reach, 9.0s watch (ML now distributed on 4 of the last 5: 15/16/18, not 17). 17 Dec EN settled at 128 views/11.0s watch/3 saves. Apply today (keep one test variable, the hook): 3rd run of the question-to-viewer hook ('The Prophet ﷺ made one dua more than any other. Do you know which one?'), and restore EN-first posting (~08:05Z, IG ML right after) so the result is comparable with the 17th; trimmed spoken length to EN 43.7s / ML 41.1s (from 53.6/52.6 on the first draft). Rotation: dua_adhkar (Tirmidhi 3522 + Qur'an 3:8). Orus, card_hold false."
   }
  ]
 }
