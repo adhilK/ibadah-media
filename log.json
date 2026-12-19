@@ -2370,7 +2370,12 @@
      "likes": 6,
      "avg_watch_ms": 8961
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "yt_views": {
+     "en": 691,
+     "ml": 842,
+     "checked": "2026-12-19 08:10Z"
+    }
    }
   },
   {
@@ -2400,7 +2405,7 @@
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-19/ibadah-daily.mp4",
     "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-19/ibadah-malayalam.mp4"
    },
-   "status": "rendered and pushed; scheduled to publish ~08:05Z",
+   "status": "published: IG EN 08:06Z, IG ML 08:08Z, YT EN+ML ~08:10Z",
    "caption_en": "The Prophet ﷺ made one dua more than any other. Do you know which one? 🤍\n\nUmm Salamah was asked which supplication he said most often. She said: “O Changer of the hearts, make my heart firm upon Your religion.”\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\nYa Muqallibal-qulub, thabbit qalbi ‘ala dinik\n\nShe asked: “O Messenger of Allah, why do you supplicate so frequently?” He said: “…there is no human being except that his heart is between Two Fingers of the Fingers of Allah, so whomsoever He wills He makes steadfast, and whomever He wills He causes to deviate.” (Jami` at-Tirmidhi 3522, hasan)\n\nThe Qur'an teaches the same plea: “Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.” (Qur'an 3:8) Ibn Kathir cites this hadith under the verse.\n\nIf he ﷺ asked for a firm heart this often, how much more do we need it? Say it often, like he did.\n\nSave it, and send it to someone you love.\n\n#islamicreminder #dua #hadith #sunnah #quran #islam",
    "caption_ml": "നബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ഒരു ദുആയുണ്ട്. ഏതാണെന്ന് നിങ്ങൾക്കറിയാമോ? 🤍\n\nനബി ﷺ ഏറ്റവും കൂടുതൽ ചെയ്തിരുന്ന ദുആ ഏതെന്ന് ഉമ്മു സലമയോട് (റ) ചോദിക്കപ്പെട്ടു. അവർ പറഞ്ഞു:\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ\n“ഹൃദയങ്ങളെ മാറ്റിമറിക്കുന്നവനേ, എന്റെ ഹൃദയത്തെ നിന്റെ ദീനിൽ ഉറപ്പിച്ചു നിർത്തേണമേ.”\n\nഅവർ ചോദിച്ചു: “അല്ലാഹുവിന്റെ റസൂലേ, എന്തിനാണ് അങ്ങ് ഈ ദുആ ഇത്ര കൂടുതലായി ചെയ്യുന്നത്?” നബി ﷺ പറഞ്ഞു: “ഏതൊരു മനുഷ്യന്റെയും ഹൃദയം അല്ലാഹുവിന്റെ വിരലുകളിൽ രണ്ട് വിരലുകൾക്കിടയിലാണ്. അവൻ ഉദ്ദേശിക്കുന്നവരെ ഉറപ്പിച്ചു നിർത്തുന്നു, ഉദ്ദേശിക്കുന്നവരെ തെറ്റിക്കുന്നു.” (ജാമിഉത്തിർമിദി 3522, ഹസൻ)\n\nഖുർആനും ഇതേ പ്രാർത്ഥന പഠിപ്പിക്കുന്നു: “ഞങ്ങളുടെ നാഥാ, ഞങ്ങളെ നീ സന്‍മാര്‍ഗത്തിലാക്കിയതിനു ശേഷം ഞങ്ങളുടെ മനസ്സുകളെ നീ തെറ്റിക്കരുതേ. നിന്‍റെ അടുക്കല്‍ നിന്നുള്ള കാരുണ്യം ഞങ്ങള്‍ക്ക് നീ പ്രദാനം ചെയ്യേണമേ. തീര്‍ച്ചയായും നീ അത്യധികം ഔദാര്യവാനാകുന്നു.” (ഖുർആൻ 3:8)\n\nനബി ﷺ പോലും ഇത് ഇത്ര ചോദിച്ചെങ്കിൽ, നമുക്കത് എത്ര ആവശ്യമാണ്? ഇത് എപ്പോഴും ചൊല്ലൂ.\n\nസേവ് ചെയ്യൂ, പ്രിയപ്പെട്ടവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #dua #hadith #islamicreminder",
    "yt_en_title": "The Dua the Prophet ﷺ Made Most Often | Tirmidhi 3522 #Shorts",
@@ -2424,7 +2429,16 @@
     "ഹദീസ്",
     "Quran 3:8",
     "islamic reminder malayalam"
-   ]
+   ],
+   "en_media_id": "17904671121611031",
+   "en_url": "https://www.instagram.com/reel/DhH28nMyze3/",
+   "posted_utc_en": "2026-12-19T08:06:14Z",
+   "ml_media_id": "18086583254354921",
+   "ml_url": "https://www.instagram.com/reel/DhH3LvVMQJ5/",
+   "posted_utc_ml": "2026-12-19T08:08:03Z",
+   "yt_en_id": "4R7hIi8FTo0",
+   "yt_ml_id": "BWAZkSfm0H8",
+   "posted_utc_yt": "2026-12-19 ~08:10Z"
   }
  ],
  "learnings": [
@@ -2586,7 +2600,7 @@
   },
   {
    "date": "2026-12-19",
-   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 18 Dec EN (Adam vs Iblis; question-to-viewer hook, 45.6s spoken) at ~20h: 2 views/1 reach - undistributed, the first EN miss since 11 Dec (7 views). It was the first day EN was posted second (ML 08:08Z, EN 08:09Z); the 11th's miss had EN first, so order is a suspect, not a proven cause. The 18th's hook test is therefore unreadable (no audience). ML 18 Dec distributed: 138 views/130 reach, 9.0s watch (ML now distributed on 4 of the last 5: 15/16/18, not 17). 17 Dec EN settled at 128 views/11.0s watch/3 saves. Apply today (keep one test variable, the hook): 3rd run of the question-to-viewer hook ('The Prophet ﷺ made one dua more than any other. Do you know which one?'), and restore EN-first posting (~08:05Z, IG ML right after) so the result is comparable with the 17th; trimmed spoken length to EN 43.7s / ML 41.1s (from 53.6/52.6 on the first draft). Rotation: dua_adhkar (Tirmidhi 3522 + Qur'an 3:8). Orus, card_hold false."
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 18 Dec EN (Adam vs Iblis; question-to-viewer hook, 45.6s spoken) at ~20h: 2 views/1 reach - undistributed, the first EN miss since 11 Dec (7 views). It was the first day EN was posted second (ML 08:08Z, EN 08:09Z); the 11th's miss had EN first, so order is a suspect, not a proven cause. The 18th's hook test is therefore unreadable (no audience). ML 18 Dec distributed: 138 views/130 reach, 9.0s watch (ML now distributed on 4 of the last 5: 15/16/18, not 17). 17 Dec EN settled at 128 views/11.0s watch/3 saves. Apply today (keep one test variable, the hook): 3rd run of the question-to-viewer hook ('The Prophet ﷺ made one dua more than any other. Do you know which one?'), and restore EN-first posting (~08:05Z, IG ML right after) so the result is comparable with the 17th; trimmed spoken length to EN 43.7s / ML 41.1s (from 53.6/52.6 on the first draft). Rotation: dua_adhkar (Tirmidhi 3522 + Qur'an 3:8). Orus, card_hold false. YT addendum (08:10Z after quota reset): 18 Dec EN Short 691 views at ~24h (inside the 680-1020 band), ML 842 - so the Adam/Iblis EN reel held up on YouTube; its IG miss (2 views) was distribution, not content, which supports testing EN-first order. 17 Dec EN now 952, ML 1456; 15 Dec ML 1605; 16 Dec EN still 165, 13 Dec EN 76 (the two weak EN hooks)."
   }
  ]
 }
