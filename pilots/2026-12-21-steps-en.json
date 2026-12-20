@@ -1,0 +1,101 @@
+{
+ "lang": "en",
+ "engine": "flat",
+ "handle": "@ibadah.daily",
+ "offset": 0.5,
+ "gap": 0.3,
+ "tail": 5.0,
+ "end_bg": 18,
+ "walk": {
+  "p1": 0.5,
+  "p2": 0.13,
+  "v1": 150,
+  "v2": 900
+ },
+ "endcard": "Count your steps differently",
+ "save": {
+  "ar": "لَمْ يَخْطُ خَطْوَةً إِلَّا رُفِعَتْ لَهُ بِهَا دَرَجَةٌ\nوَحُطَّ عَنْهُ بِهَا خَطِيئَةٌ",
+  "tr": "“…for every step he takes towards the mosque, he is upgraded one degree in reward and his one sin is taken off (crossed out)…”",
+  "ref": "Sahih al-Bukhari 647"
+ },
+ "lines": [
+  {
+   "say": "The Prophet, peace be upon him, said every step you take to the mosque does two things. Do you know what they are?",
+   "cap": "The Prophet ﷺ said every step you take to the mosque does two things. Do you know what they are?",
+   "hi": [
+    "two things."
+   ],
+   "bg": 10
+  },
+  {
+   "say": "First, you make wudu at home, and you make it well.",
+   "hi": [
+    "wudu",
+    "well."
+   ],
+   "bg": 11
+  },
+  {
+   "say": "Then you walk to the mosque, with nothing but the prayer in mind.",
+   "hi": [
+    "nothing but the prayer"
+   ],
+   "bg": 12
+  },
+  {
+   "say": "For every step, you are raised one degree, and one sin is taken off.",
+   "scene": "h1",
+   "bg": 13
+  },
+  {
+   "say": "Ten steps: ten degrees, ten sins gone. A thousand steps: a thousand.",
+   "hi": [
+    "ten degrees,",
+    "A thousand."
+   ],
+   "bg": 14
+  },
+  {
+   "say": "And after you pray, as long as you stay in your place, the angels keep asking Allah to forgive you.",
+   "scene": "h2",
+   "bg": 15
+  },
+  {
+   "say": "So the next time you walk to the mosque, count your steps differently.",
+   "hi": [
+    "count your steps"
+   ],
+   "bg": 16
+  },
+  {
+   "say": "Save this, and send it to someone you walk to the mosque with.",
+   "cap": "Save this, and send it to someone you walk to the mosque with 🤍",
+   "hi": [
+    "Save this,"
+   ],
+   "pause": 0.3,
+   "bg": 16
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "لَمْ يَخْطُ خَطْوَةً إِلَّا رُفِعَتْ لَهُ بِهَا دَرَجَةٌ\nوَحُطَّ عَنْهُ بِهَا خَطِيئَةٌ",
+   "tr": "“…for every step he takes towards the mosque, he is upgraded one degree in reward and his one sin is taken off (crossed out)…”",
+   "ref": "Sahih al-Bukhari 647",
+   "hi": [
+    "one degree",
+    "one sin"
+   ]
+  },
+  "h2": {
+   "ar": "فَإِذَا صَلَّى لَمْ تَزَلِ الْمَلاَئِكَةُ تُصَلِّي عَلَيْهِ مَا دَامَ فِي مُصَلاَّهُ",
+   "tr": "“…the angels keep on asking Allah's Blessings and Allah's forgiveness for him as long as he is (staying) at his Musalla.”",
+   "ref": "Sahih al-Bukhari 647",
+   "hi": [
+    "the angels",
+    "forgiveness"
+   ]
+  }
+ },
+ "card_hold": false
+}
