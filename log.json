@@ -2496,14 +2496,14 @@
    },
    "hook_style": "4th run of the question-to-viewer hook (stakes in one short sentence + 'Do you know what the Prophet ﷺ said?', answer withheld until the hadith card); held constant, topic changes only",
    "len_s": {
-    "en": 49.6,
-    "ml": 50.6
+    "en": 50.1,
+    "ml": 56.1
    },
    "spoken_s": {
     "en": 43.6,
     "ml": 44.6
    },
-   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0); no Arabic splices (the verse is Qur'an, voiced as translation only; the hadith reply voiced in English). ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -16.1/-16.6 LUFS. No speech-to-text here; names to listen for: Hijrah, Abu Bakr, Thawr.",
+   "voices": "EN en-US-Chirp3-HD-Orus rate 1.0, NEW: whole script voiced in ONE take (Adhil picked this 'voice B' over line-by-line takes, which he said sounded worse than the 18th), cut into lines by DTW against per-line reference takes (engine/take_align.py). ML ml-IN-Chirp3-HD-Orus rate 1.05, one take with [pause long] markup between lines (Adhil: 'malayalam is fine'). EN 50.1s, ML 56.1s.",
    "motion": "Theme 'ghar' (engine/themes/ghar.glsl): a mountain under a crescent moon, the cave mouth, pursuers' torches as lights only (no people, no spider/dove). NEW 'path drawing' (a gold path draws itself across the plain and climbs to the cave, which glints on arrival); NEW 'searching light' (inside the cave looking up at the opening, torchlight sweeps along the rim and grows during Abu Bakr's sentence); NEW 'steadying' (on the Prophet's reply the flicker slows and a calm gold warmth rises in the cave); NEW 'tranquility descending' (gold motes drift down through the opening on the sakinah line) + 'turned away' (the torchlight slides off the rim and dies); torches go back down the slope on the reflection; dawn behind the mountain on CTA/end card.",
    "visual_variant": "ML uses 'ghar_ml' (mirrored, emerald tint).",
    "posting_plan": "IG EN ~08:05Z first, IG ML right after (same as the 19th), then YT EN+ML after the 08:00Z quota reset.",
@@ -2511,7 +2511,7 @@
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-20/ibadah-daily.mp4",
     "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-20/ibadah-malayalam.mp4"
    },
-   "status": "rendered, waiting for the ~08:05Z posting slot",
+   "status": "published: IG EN 08:41Z, IG ML 08:41Z, YT EN+ML ~08:45Z (held ~35 min while Adhil had the voice re-done)",
    "caption_en": "One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said? 🤍\n\nDuring the Hijrah, the Prophet ﷺ and Abu Bakr hid in the cave of Thawr. Abu Bakr said: “If any of them should look under his feet, he would see us.” He said: “O Abu Bakr! What do you think of two (persons) the third of whom is Allah?” (Sahih al-Bukhari 3653)\n\nThe Qur'an keeps his words: “…when he said to his companion, ‘Do not grieve; indeed Allāh is with us.’ And Allāh sent down His tranquility upon him and supported him with soldiers [i.e., angels] you did not see…” (Qur'an 9:40; the cave of Thawr per Tafsir Ibn Kathir)\n\nWhen what you fear is this close, trust Allah the way he did.\n\nSave this for the day you're afraid, and send it to someone who is.\n\n#islamicreminder #quran #hadith #tawakkul #sunnah #islam",
    "caption_ml": "ഒന്ന് താഴേക്ക് നോക്കിയാൽ ശത്രുക്കൾ അവരെ കണ്ടെത്തുമായിരുന്നു. അപ്പോൾ നബി ﷺ എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ? 🤍\n\nഹിജ്റ വേളയിൽ നബി ﷺയും അബൂബക്കറും (റ) സൗർ ഗുഹയിൽ ഒളിച്ചിരിക്കുകയായിരുന്നു. അബൂബക്കർ (റ) പറഞ്ഞു: “അവരിൽ ആരെങ്കിലും കാൽക്കീഴിലേക്ക് നോക്കിയാൽ നമ്മളെ കാണും.” നബി ﷺ പറഞ്ഞു: “അബൂബക്കറേ, അല്ലാഹു മൂന്നാമനായുള്ള രണ്ടുപേരെക്കുറിച്ച് താങ്കൾ എന്ത് കരുതുന്നു?” (സ്വഹീഹുൽ ബുഖാരി 3653)\n\nആ വാക്കുകൾ ഖുർആനിലുണ്ട്: “അദ്ദേഹം തന്‍റെ കൂട്ടുകാരനോട്‌, ദുഃഖിക്കേണ്ട. തീര്‍ച്ചയായും അല്ലാഹു നമ്മുടെ കൂടെയുണ്ട് എന്ന് പറയുന്ന സന്ദര്‍ഭം. അപ്പോള്‍ അല്ലാഹു തന്‍റെ വകയായുള്ള സമാധാനം അദ്ദേഹത്തിന് ഇറക്കികൊടുക്കുകയും, നിങ്ങള്‍ കാണാത്ത സൈന്യങ്ങളെക്കൊണ്ട് അദ്ദേഹത്തിന് പിന്‍ബലം നല്‍കുകയും…” (ഖുർആൻ 9:40)\n\nപേടിക്കുന്നത് ഇത്ര അടുത്തെത്തുമ്പോൾ, നബി ﷺ ചെയ്തതുപോലെ അല്ലാഹുവിൽ ഭരമേൽപ്പിക്കൂ.\n\nപേടി തോന്നുന്ന ദിവസത്തിനായി ഇത് സേവ് ചെയ്യൂ. ആവശ്യമുള്ളവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #hadith #islamicreminder",
    "yt_en_title": "“Do Not Grieve; Allah Is With Us” | The Cave of Thawr, Qur'an 9:40 #Shorts",
@@ -2535,7 +2535,16 @@
     "Quran 9:40",
     "islamic reminder malayalam",
     "തവക്കുൽ"
-   ]
+   ],
+   "en_media_id": "18002428083109712",
+   "en_url": "https://www.instagram.com/reel/DhKfzAnhTsl/",
+   "posted_utc_en": "2026-12-20T08:41:31Z",
+   "ml_media_id": "18116608802620659",
+   "ml_url": "https://www.instagram.com/reel/DhKfxnKHSva/",
+   "posted_utc_ml": "2026-12-20T08:41:40Z",
+   "yt_en_id": "xja00JQT5MQ",
+   "yt_ml_id": "6j7hiNW_VfE",
+   "posted_utc_yt": "2026-12-20 ~08:45Z"
   }
  ],
  "learnings": [
@@ -2701,7 +2710,7 @@
   },
   {
    "date": "2026-12-20",
-   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 19 Dec EN (Tirmidhi 3522; 3rd run of the question-to-viewer hook, EN posted first again at 08:06Z) at ~20h: 293 views/252 reach, 8.4s avg watch, 2 saves, 15 interactions - the 2nd-highest EN reach ever (8 Dec 346) and well above the 106-136 floor, after the 18th's EN got 2 views when posted second. So restoring EN-first coincided with the best EN distribution in 11 days; watch 8.4s is mid-band (17th 11.0s). Hook shape (question to the viewer) now 3/3 readable runs with watch >= 8.4s vs 4.2-4.5s for the narrative/quote hooks. ML IG 19 Dec: 0 views/0 reach (posted 08:08Z, 2 min after EN) - undistributed, like the 17th (0, 1 min after EN); ML distributed on 12/15/16/18 and not on 13/14/17/19 with no clear link to order or gap (12th and 15th were also posted ~1 min after EN), so still account-level; Adhil should check Account Status in the IG app. Apply today: change nothing (replicate to confirm the 19th: EN first ~08:05Z, ML right after, question-to-viewer hook 'One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said?', ~44s spoken, Orus, card_hold false); only the topic changes (rotation ayah: Qur'an 9:40 + Bukhari 3653). YT addendum pending after the quota reset."
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 19 Dec EN (Tirmidhi 3522; 3rd run of the question-to-viewer hook, EN posted first again at 08:06Z) at ~20h: 293 views/252 reach, 8.4s avg watch, 2 saves, 15 interactions - the 2nd-highest EN reach ever (8 Dec 346) and well above the 106-136 floor, after the 18th's EN got 2 views when posted second. So restoring EN-first coincided with the best EN distribution in 11 days; watch 8.4s is mid-band (17th 11.0s). Hook shape (question to the viewer) now 3/3 readable runs with watch >= 8.4s vs 4.2-4.5s for the narrative/quote hooks. ML IG 19 Dec: 0 views/0 reach (posted 08:08Z, 2 min after EN) - undistributed, like the 17th (0, 1 min after EN); ML distributed on 12/15/16/18 and not on 13/14/17/19 with no clear link to order or gap (12th and 15th were also posted ~1 min after EN), so still account-level; Adhil should check Account Status in the IG app. Apply today: change nothing (replicate to confirm the 19th: EN first ~08:05Z, ML right after, question-to-viewer hook 'One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said?', ~44s spoken, Orus, card_hold false); only the topic changes (rotation ayah: Qur'an 9:40 + Bukhari 3653). YT addendum pending after the quota reset. YT addendum (08:45Z): 19 Dec EN Short only 60 views at ~24h (the 3rd EN YT dip after the 13th's 73 and 16th's 124) while 19 Dec ML had 1190 - on IG the same EN reel had its 2nd-best reach (252), so the platforms disagree on the 19th. Posting slipped to 08:41Z today because Adhil asked for the voice to be re-done (one-take voicing), so today's result mixes a timing change (+36 min) and a voice change."
   }
  ]
 }
