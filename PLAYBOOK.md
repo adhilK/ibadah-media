@@ -84,7 +84,7 @@ Every run, first pull the last 14 days of reels for both accounts (Composio `INS
 
 ## 7. Cartoon-style pilot (Adhil, 2026-12-20; NOT yet the daily format)
 Adhil wants to test reels in the style of two reference reels he liked plus the "2D characters in a painted 3D world" look of github.com/mromidev/claude-animated-shorts (use its backgrounds/camera/light ideas, not its character design or music). Decisions:
-- **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never depicted in any form, not even faceless: show only settings and objects (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Still no animals.
+- **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never drawn as figures, not even faceless (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Adhil, 2026-12-20: show their presence as **light or another non-human form**, e.g. a soft glow or orb, a lantern, a lit path, footprints of light, or the camera's point of view with faceless side characters reacting. Never a human-shaped light or silhouette, never a face, and the light never stands for Allah. Still no animals.
 - **Sound:** voice + light non-musical SFX (wind, footsteps, a door, a whoosh) allowed in the cartoon style. Never music or instruments.
 - **Rollout:** one pilot reel, sent to Adhil and not posted. Daily runs keep the current format until he approves the pilot.
 - Every other content rule in §1 (sources, grading, no Qur'an recitation in the voice) still applies.
