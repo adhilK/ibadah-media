@@ -181,6 +181,50 @@ def _tts(text, lang, voice, out):
     raise SystemExit("TTS failed for all voices")
 
 
+def one_take(S, lang, voice, seg):
+    """Voice every `say` line in ONE Google request (natural flow between sentences), then cut it back into lines at
+    the pauses nearest each line's share of the text. Returns per-line wav paths, or None to fall back to per-line
+    synthesis (script sets "one_take": false, Kokoro voice, Arabic splices, or no TTS key)."""
+    import hashlib
+    lines = [L["say"] for L in S["lines"]]
+    if not S.get("one_take", True) or voice.get("engine") == "kokoro" or not os.environ.get("GOOGLE_TTS_KEY"):
+        return None
+    if any(_split_arabic(t) != [(False, t)] for t in lines) and lang == "en":
+        return None
+    cache = ROOT.parent / "cache"; cache.mkdir(exist_ok=True)
+    full = " ".join(t.strip() for t in lines)
+    ck = cache / ("take_" + hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{full}".encode()).hexdigest() + ".wav")
+    if not ck.exists():  # Chirp 3 HD markup: a [pause long] between lines marks the cut points, the flow stays one take
+        body = {"input": {"markup": " [pause long] ".join(t.strip() for t in lines)},
+                "voice": {"languageCode": voice["languageCode"], "name": voice["name"]},
+                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000, "speakingRate": voice.get("rate", 0.95)}}
+        req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize?key=" + os.environ["GOOGLE_TTS_KEY"],
+                                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        for attempt in range(4):
+            try:
+                ck.write_bytes(base64.b64decode(json.load(urllib.request.urlopen(req, timeout=120))["audioContent"])); break
+            except urllib.error.HTTPError as e:
+                print("one-take TTS failed:", e.code, e.read()[:200])
+                if e.code not in (429, 500, 503): return None
+                import time; time.sleep(30)
+        else:
+            return None
+    n = dur(ck); sil = silences(ck, -34, 0.12)
+    gaps = sorted([((a + b) / 2, b - a) for a, b in sil if a > 0.05 and b < n - 0.05], key=lambda x: -x[1])[:len(lines) - 1]
+    if len(gaps) < len(lines) - 1 or gaps[-1][1] < 0.7:
+        print("one take: line pauses not found, falling back to per-line"); ck.unlink(); return None
+    bounds = [0.0] + sorted(m for m, w in gaps) + [n]
+    out = []
+    for i in range(len(lines)):
+        f = seg / f"take_{i:02d}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ck), "-ss", f"{bounds[i]:.3f}", "-to", f"{bounds[i+1]:.3f}", "-af",
+                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                        "-ar", "24000", "-ac", "1", str(f)], check=True)
+        out.append(f)
+    print("one take:", " | ".join(f"{dur(f):.1f}s" for f in out), flush=True)
+    return out
+
+
 def dur(path):
     with contextlib.closing(wave.open(str(path))) as w:
         return w.getnframes() / w.getframerate()
@@ -252,9 +296,11 @@ def main(d):
     seg = d / "seg"; shutil.rmtree(seg, ignore_errors=True); seg.mkdir()
     parts, caps, spans, bg, chunks = [], [], {}, [], []
     sil = seg / "gap.wav"
+    take = one_take(S, lang, voice, seg)  # Adhil 2026-12-20: whole script in one take sounds more human, then cut per line
     for i, L in enumerate(S["lines"]):
         f = seg / f"{i:02d}.wav"
-        tts(L["say"], lang, voice, str(f))
+        if take: shutil.copy(take[i], f)
+        else: tts(L["say"], lang, voice, str(f))
         n = dur(f)
         caps.append({"start": round(t, 3), "end": round(t + n + gap * .8, 3), "text": L.get("cap", L["say"])})
         if i > 0 or L.get("scene"):  # line 0 with a scene = visual-first hook: shown as caption under the card
