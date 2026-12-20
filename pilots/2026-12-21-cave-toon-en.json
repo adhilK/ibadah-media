@@ -15,113 +15,88 @@
  },
  "lines": [
   {
-   "say": "Three men, trapped in a cave behind a giant rock. Do you know how they got out?",
-   "hi": [
-    "trapped",
-    "rock.",
-    "out?"
-   ],
+   "say": "Three men were trapped in a cave, sealed in by a giant rock. Nobody knew they were there. Do you know how they got out?",
    "bg": 10
   },
   {
-   "say": "The Prophet, peace be upon him, told their story.",
-   "cap": "The Prophet ﷺ told their story.",
-   "hi": [
-    "story."
-   ],
+   "say": "The Prophet, peace be upon him, told this story about people who lived before us.",
+   "bg": 11,
+   "cap": "The Prophet ﷺ told this story about people who lived before us."
+  },
+  {
+   "say": "Three men were travelling together. When night came, they went into a cave to rest.",
    "bg": 11
   },
   {
-   "say": "A huge rock rolled down the mountain and sealed the cave.",
-   "hi": [
-    "rock",
-    "sealed"
-   ],
+   "say": "Then a huge rock rolled down the mountain, and blocked the mouth of the cave completely.",
    "bg": 12
   },
   {
-   "say": "They said: call on Allah by a deed you did only for Him.",
-   "hi": [
-    "deed",
-    "only"
-   ],
+   "say": "They said: nothing can save us now, except calling on Allah by a good deed we did only for Him.",
    "bg": 13
   },
   {
-   "say": "The first said: my old parents always drank first. One night, they fell asleep before I came.",
-   "hi": [
-    "parents",
-    "asleep"
-   ],
+   "say": "The first man said: O Allah, I had old parents. Every night, I gave them their milk before anyone else in my family.",
    "bg": 14
   },
   {
-   "say": "So I stood with the bowl of milk in my hand, until the day dawned.",
-   "hi": [
-    "bowl",
-    "dawned."
-   ],
+   "say": "One night, I was delayed and came home late. I milked the sheep and brought the milk, but my parents had already fallen asleep.",
    "bg": 14
   },
   {
-   "say": "If I did that for Your sake only, please relieve us. And the rock shifted, a little.",
-   "scene": "d1",
-   "hi": [
-    "relieve",
-    "shifted,"
-   ],
-   "bg": 15
+   "say": "I would not wake them, and I would not feed my family before them. So I stood there with the bowl in my hand, waiting, until the sun came up.",
+   "bg": 14
   },
   {
-   "say": "The second could have sinned, with no one watching. She said it was not lawful. He walked away, and left her the gold.",
-   "hi": [
-    "sinned,",
-    "walked",
-    "gold."
-   ],
+   "say": "If I did that for Your sake only, please relieve us. And the rock moved a little, but not enough to get out.",
+   "bg": 15,
+   "scene": "d1"
+  },
+  {
+   "say": "The second man said: I had a cousin I loved more than anyone. I wanted her, but she refused me.",
    "bg": 16
   },
   {
-   "say": "The rock shifted more. Still, no way out.",
-   "hi": [
-    "more.",
-    "out."
-   ],
+   "say": "Then came a year of famine, and she came to me in need. I gave her a hundred and twenty gold coins, on the condition that she would give in to me.",
+   "bg": 16
+  },
+  {
+   "say": "But she said: it is not lawful for you, except through marriage. So I left her, though I loved her, and I left her the gold too.",
+   "bg": 16
+  },
+  {
+   "say": "If I did that for Your sake, relieve us. The rock moved again, but still, they could not get out.",
    "bg": 17
   },
   {
-   "say": "The third invested a worker's unpaid wage, until it became a whole valley of wealth.",
-   "hi": [
-    "wage,",
-    "valley"
-   ],
+   "say": "The third man said: I hired some workers and paid them all, except one man, who went away without taking his wage.",
    "bg": 18
   },
   {
-   "say": "When the worker returned, he said: all of this is yours.",
-   "hi": [
-    "yours."
-   ],
+   "say": "So I invested his wage for him, and it grew into a great fortune: herds of camels, cows and sheep.",
    "bg": 18
   },
   {
-   "say": "The rock moved away completely, and they walked out.",
-   "hi": [
-    "completely,",
-    "out."
-   ],
+   "say": "Years later, he came back and said: pay me my wage. I said: everything you see is yours.",
+   "bg": 18
+  },
+  {
+   "say": "He said: don't mock me. I said: I'm not mocking you. So he took it all, and left nothing behind.",
+   "bg": 18
+  },
+  {
+   "say": "If I did that for Your sake, relieve us. And the rock rolled away completely, and they walked out.",
    "bg": 19
   },
   {
-   "say": "What deed are you keeping, just between you and Allah? Save this, and share it.",
-   "cap": "What deed are you keeping, just between you and Allah? Save this, and share it 🤍",
-   "hi": [
-    "between",
-    "Allah?",
-    "Save"
-   ],
-   "pause": 0.3,
+   "say": "Three deeds, done only for Allah, when no one else would ever know. What deed are you keeping, just between you and Allah?",
    "bg": 20
+  },
+  {
+   "say": "Save this, and share it with someone you love.",
+   "bg": 20,
+   "cap": "Save this, and share it with someone you love 🤍",
+   "pause": 0.3
   }
  ],
  "scenes": {

@@ -9,7 +9,7 @@
 // People are 3D capsules with plain heads: NO faces, ever. No animals. Prophets/companions are never figures.
 (function () {
 const T = THREE; T.ColorManagement.legacyMode = false;
-const W = 810, HH = 1440;                       // render size (CSS-scaled to 1080x1920); ink widths scale with HH
+const W = 720, HH = 1280;                       // render size (CSS-scaled to 1080x1920); ink widths scale with HH
 const canvas = document.getElementById('w3');
 canvas.width = W; canvas.height = HH;
 const R = new T.WebGLRenderer({canvas, antialias: false, preserveDrawingBuffer: true});
