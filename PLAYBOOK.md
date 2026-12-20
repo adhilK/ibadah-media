@@ -86,6 +86,12 @@ Every run, first pull the last 14 days of reels for both accounts (Composio `INS
 ## 7. Cartoon-style pilot (Adhil, 2026-12-20; NOT yet the daily format)
 Adhil wants to test reels in the style of two reference reels he liked plus the "2D characters in a painted 3D world" look of github.com/mromidev/claude-animated-shorts (use its backgrounds/camera/light ideas, not its character design or music). Decisions:
 - **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never drawn as figures, not even faceless (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Adhil, 2026-12-20: show their presence as **light or another non-human form**, e.g. a soft glow or orb, a lantern, a lit path, footprints of light, or the camera's point of view with faceless side characters reacting. Never a human-shaped light or silhouette, never a face, and the light never stands for Allah. Still no animals.
-- **Sound:** voice + light non-musical SFX (wind, footsteps, a door, a whoosh) allowed in the cartoon style. Never music or instruments.
+- **Sound:** voice only for now. (Adhil 2026-12-20 first allowed light SFX, then heard the synthesized rumble/crackle/wind noise in the cave pilot as "weird annoying music": never add synthesized noise beds or effects. Only consider SFX again with real recorded samples and his OK.)
 - **Rollout:** one pilot reel, sent to Adhil and not posted. Daily runs keep the current format until he approves the pilot.
 - Every other content rule in §1 (sources, grading, no Qur'an recitation in the voice) still applies.
+
+### Lessons from the cave pilot (Adhil, 2026-12-20): apply to EVERY reel, daily format included
+- **Tell the whole story, with context.** Never compress a story so far that it stops making sense. Each beat needs who, what, why: not "my old parents always drank first" but "every night I gave my old parents their milk before anyone else in my family". Not "a worker's unpaid wage" but "I hired workers and paid them all, except one man who left without taking his wage". A viewer who has never heard the hadith must follow every line. Use the source's own details (they are already verified); a story reel may run longer (90-120 s) rather than cut context.
+- **Every story ends properly:** each part gets its outcome on screen and in words (the rock moved a little / more / completely), never cut off mid-thought.
+- **Show everyone the narration is about.** If the line is about three men, all three are in frame; check every preview frame for cropped or missing characters.
+- **No glitches:** check doors, hinges and anything that moves for z-fighting or clipping through walls in the preview frames before the full render.
