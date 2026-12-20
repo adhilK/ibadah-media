@@ -8,6 +8,7 @@ import json, os, sys, base64, subprocess, urllib.request, wave, contextlib, shut
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
 VOICES = {  # override per script with "voice"
     # Adhil, 2026-12-02: Orus for both languages (Google Chirp 3 HD, free tier). English Arabic phrases are spoken by
     # the same speaker in ar-XA (see _mixed). Old English voice, if ever needed: {"engine": "kokoro", "name": "am_michael"}
@@ -183,7 +184,7 @@ def _tts(text, lang, voice, out):
 
 def one_take(S, lang, voice, seg):
     """Voice every `say` line in ONE Google request (natural flow between sentences), then cut it back into lines at
-    the pauses nearest each line's share of the text. Returns per-line wav paths, or None to fall back to per-line
+    the pauses that DTW against per-line reference takes puts at each line end (engine/take_align.py). Returns per-line wav paths, or None to fall back to per-line
     synthesis (script sets "one_take": false, Kokoro voice, Arabic splices, or no TTS key)."""
     import hashlib
     lines = [L["say"] for L in S["lines"]]
@@ -194,26 +195,14 @@ def one_take(S, lang, voice, seg):
     cache = ROOT.parent / "cache"; cache.mkdir(exist_ok=True)
     full = " ".join(t.strip() for t in lines)
     ck = cache / ("take_" + hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{full}".encode()).hexdigest() + ".wav")
-    if not ck.exists():  # Chirp 3 HD markup: a [pause long] between lines marks the cut points, the flow stays one take
-        body = {"input": {"markup": " [pause long] ".join(t.strip() for t in lines)},
-                "voice": {"languageCode": voice["languageCode"], "name": voice["name"]},
-                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000, "speakingRate": voice.get("rate", 0.95)}}
-        req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize?key=" + os.environ["GOOGLE_TTS_KEY"],
-                                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-        for attempt in range(4):
-            try:
-                ck.write_bytes(base64.b64decode(json.load(urllib.request.urlopen(req, timeout=120))["audioContent"])); break
-            except urllib.error.HTTPError as e:
-                print("one-take TTS failed:", e.code, e.read()[:200])
-                if e.code not in (429, 500, 503): return None
-                import time; time.sleep(30)
-        else:
-            return None
-    n = dur(ck); sil = silences(ck, -34, 0.12)
-    gaps = sorted([((a + b) / 2, b - a) for a, b in sil if a > 0.05 and b < n - 0.05], key=lambda x: -x[1])[:len(lines) - 1]
-    if len(gaps) < len(lines) - 1 or gaps[-1][1] < 0.7:
-        print("one take: line pauses not found, falling back to per-line"); ck.unlink(); return None
-    bounds = [0.0] + sorted(m for m, w in gaps) + [n]
+    if not ck.exists():  # plain text, no pause markup: Adhil preferred this take's flow (voice "B", 2026-12-20)
+        _tts(full, lang, voice, str(ck))
+    refs = []  # each line voiced alone too, only as an alignment reference (DTW) for where to cut the one take
+    for i, t in enumerate(lines):
+        r = seg / f"ref_{i:02d}.wav"; tts(t, lang, voice, str(r)); refs.append(r)
+    import take_align
+    n = dur(ck)
+    bounds = [0.0] + take_align.cut_points(ck, refs, silences(ck, -34, 0.12)) + [n]
     out = []
     for i in range(len(lines)):
         f = seg / f"take_{i:02d}.wav"
