@@ -39,6 +39,44 @@ def whoosh():
     return y * np.sin(np.pi * t) ** 1.5 * 1.1
 
 
+def rumble(sec, depth=.004):
+    n = int(SR * sec); t = np.arange(n) / n
+    x = lp(rng.standard_normal(n), depth) * 6
+    return x * np.minimum(1, t * 8) * (1 - t) ** 1.2
+
+
+def thud():
+    n = int(SR * .9)
+    return lp(rng.standard_normal(n), .006) * env(n, .003, .18) * 9
+
+
+def crackle(sec):
+    n = int(SR * sec); x = np.zeros(n)
+    for _ in range(int(sec * 7)):
+        i = rng.integers(0, n - 400); x[i:i + 300] += lp(rng.standard_normal(300), .5) * env(300, .0002, .002) * rng.uniform(.2, 1)
+    return x * .5
+
+
+def world3d_cues(TL, add, N):
+    """Cues for the 3D cave pilot: footsteps while walking, the rock rolling + impact, the rock grinding open
+    three times, a lamp crackle inside the cave."""
+    bg = TL["bg"]; L = TL["caps"]
+    span = {b["scene"]: (b["start"], bg[k + 1]["start"] if k + 1 < len(bg) else TL["duration"]) for k, b in enumerate(bg)}
+    for sc, off in ((11, -.4), (19, 1.2)):
+        if sc in span:
+            a, b = span[sc]; t = a + max(off, 0) + .2
+            while t < b - .2:
+                for j in range(3): add(step(False), t + j * .11, .45)
+                t += .38
+    if 12 in span:
+        a, _ = span[12]; add(rumble(2.8, .003), a + .3, .9); add(thud(), a + 3.0, 1.0)
+    for t in ([L[6]["start"] + 3.6] if len(L) > 6 else []) + ([L[8]["start"] + .2] if len(L) > 8 else []) + ([span[19][0]] if 19 in span else []):
+        add(rumble(1.4, .006), t, .7)
+    for sc in (13, 15, 17):
+        if sc in span:
+            a, b = span[sc]; add(crackle(b - a), a, .5)
+
+
 def walk_steps(TL):
     bg = TL["bg"]; cfg = TL.get("walk") or {}
     def at(i):
@@ -61,8 +99,11 @@ def main(d):
     N = int(SR * TL["duration"]) + SR; mix = np.zeros(N)
     def add(x, t, g=1.0):
         i = int(t * SR); j = min(N, i + len(x)); mix[i:j] += x[:j - i] * g
-    for t, fast in walk_steps(TL):
-        add(step(fast), t, .9)
+    if TL.get("engine") == "world3d":
+        world3d_cues(TL, add, N)
+    else:
+        for t, fast in walk_steps(TL):
+            add(step(fast), t, .9)
     for b in TL["bg"][1:]:
         add(whoosh(), max(0, b["start"] - .25), .35)
     # faint outdoor air while outside (not in the mosque interior scene 15)
@@ -70,7 +111,7 @@ def main(d):
     inside = np.zeros(N)
     bg = TL["bg"]
     for k, b in enumerate(bg):
-        if b["scene"] == 15:
+        if b["scene"] == 15 or (TL.get("engine") == "world3d" and b["scene"] in (13, 14, 15, 16, 17)):
             e = bg[k + 1]["start"] if k + 1 < len(bg) else TL["duration"]
             inside[int(b["start"] * SR):int(e * SR)] = 1
     inside = lp(inside, .0002)

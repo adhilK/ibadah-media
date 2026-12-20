@@ -330,7 +330,7 @@ def main(d):
         hold = S.get("card_hold", True)
         b = spans[keys[j + 1]][0] if (j + 1 < len(keys) and hold) else b + .6
         scenes.append({"start": round(a, 3), "end": round(b, 3), **S["scenes"][k]})
-    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"), "engine": S.get("engine"), "walk": S.get("walk"), "lines": [{"hi": L.get("hi", [])} for L in S["lines"]],
+    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"), "engine": S.get("engine"), "walk": S.get("walk"), "source": S.get("source"), "lines": [{"hi": L.get("hi", [])} for L in S["lines"]],
           "logo": (ROOT.parent / "brand" / ("logo-daily-gold.png" if lang == "en" else "logo-malayalam-gold.png")).as_uri()}
     (d / "timeline.json").write_text(json.dumps(TL, ensure_ascii=False, indent=1))
     render(d, TL)
@@ -348,8 +348,8 @@ def render(d, TL):
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
-        page = ROOT / ("flat.html" if TL.get("engine") == "flat" else "reel.html")  # flat = cartoon pilot (2026-12-20)
-        if TL.get("theme") and TL.get("engine") != "flat":  # per-video design: engine/themes/<theme>.glsl (+ optional .css)
+        page = ROOT / {"flat": "flat.html", "world3d": "world3d.html"}.get(TL.get("engine"), "reel.html")  # flat = cartoon pilot (2026-12-20)
+        if TL.get("theme") and not TL.get("engine"):  # per-video design: engine/themes/<theme>.glsl (+ optional .css)
             import re
             th = ROOT / "themes" / TL["theme"]
             html = page.read_text()
@@ -357,10 +357,11 @@ def render(d, TL):
             if th.with_suffix(".css").exists():
                 html = html.replace("/*THEMECSS*/", th.with_suffix(".css").read_text())
             page = ROOT / f"_reel_{d.name}.html"; page.write_text(html)
+        pg.on("pageerror", lambda e: print("PAGE ERROR:", e, flush=True))
         pg.goto(page.as_uri())
         pg.evaluate("tl => { window.TL = tl }", TL)
         pg.wait_for_function("window.READY === true")
-        if TL.get("engine") == "flat":
+        if TL.get("engine"):
             pg.evaluate("renderAt(0)"); pg.wait_for_timeout(800)
         err = pg.evaluate("window.SHERR || ''")
         if err: raise SystemExit("shader: " + err)
