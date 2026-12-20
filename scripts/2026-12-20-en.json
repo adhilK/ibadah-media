@@ -1,0 +1,79 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "ghar",
+ "end_bg": 18,
+ "endcard": "Save this for the day you're afraid",
+ "save": {
+  "ar": "لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا",
+  "tr": "“Do not grieve; indeed Allāh is with us.”",
+  "ref": "Qur'an 9 : 40"
+ },
+ "lines": [
+  {
+   "say": "One glance down, and his enemies would have found them. Do you know what the Prophet, peace be upon him, said?",
+   "cap": "One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said?",
+   "bg": 10
+  },
+  {
+   "say": "It was the Hijrah. He and Abu Bakr were hiding in the cave of Thawr.",
+   "cap": "During the Hijrah, the Prophet ﷺ and Abu Bakr hid in the cave of Thawr.",
+   "bg": 11
+  },
+  {
+   "say": "Abu Bakr said: If any of them should look under his feet, he would see us.",
+   "cap": "Abu Bakr said: “If any of them should look under his feet, he would see us.”",
+   "bg": 12
+  },
+  {
+   "say": "He said: O Abu Bakr! What do you think of two, the third of whom is Allah?",
+   "scene": "h1",
+   "cap": "He said: “O Abu Bakr! What do you think of two (persons) the third of whom is Allah?”",
+   "bg": 13
+  },
+  {
+   "say": "The Qur'an keeps his words: he said to his companion, Do not grieve; indeed Allah is with us.",
+   "scene": "v1",
+   "cap": "“…he said to his companion, ‘Do not grieve; indeed Allāh is with us.’”",
+   "bg": 14
+  },
+  {
+   "say": "And Allah sent down His tranquility upon him, and supported him with soldiers you did not see.",
+   "scene": "v2",
+   "cap": "“And Allāh sent down His tranquility upon him and supported him with soldiers you did not see…”",
+   "bg": 15
+  },
+  {
+   "say": "When what you fear is this close, trust Allah the way he did.",
+   "cap": "When what you fear is this close, trust Allah the way he did.",
+   "bg": 16
+  },
+  {
+   "say": "Save this for the day you're afraid, and send it to someone who is.",
+   "cap": "Save this for the day you're afraid, and send it to someone who is 🤍",
+   "pause": 0.3,
+   "bg": 17
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ\nبِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا",
+   "tr": "“O Abu Bakr! What do you think of two (persons) the third of whom is Allah?”",
+   "ref": "Sahih al-Bukhari 3653"
+  },
+  "v1": {
+   "ar": "إِذْ يَقُولُ لِصَـٰحِبِهِۦ\nلَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا",
+   "tr": "“…when he said to his companion, ‘Do not grieve; indeed Allāh is with us.’”",
+   "ref": "Qur'an 9 : 40"
+  },
+  "v2": {
+   "ar": "فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ\nوَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا",
+   "tr": "“And Allāh sent down His tranquility upon him and supported him with soldiers [i.e., angels] you did not see…”",
+   "ref": "Qur'an 9 : 40"
+  }
+ },
+ "card_hold": false
+}
