@@ -81,3 +81,10 @@ Both reels also go to the YouTube channel **Ibadah Daily** (@ibadahdailyquran, c
 
 ## 6. Learn and improve
 Every run, first pull the last 14 days of reels for both accounts (Composio `INSTAGRAM_GET_IG_USER_MEDIA` with `insights.metric(views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time)`), and append them to `log.json`. Compare hooks, topic types, length and posting time. Write one line in `log.json` → `learnings` on what to try next, and apply it to today's script. Change one variable at a time.
+
+## 7. Cartoon-style pilot (Adhil, 2026-12-20; NOT yet the daily format)
+Adhil wants to test reels in the style of two reference reels he liked plus the "2D characters in a painted 3D world" look of github.com/mromidev/claude-animated-shorts (use its backgrounds/camera/light ideas, not its character design or music). Decisions:
+- **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never depicted in any form, not even faceless: show only settings and objects (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Still no animals.
+- **Sound:** voice + light non-musical SFX (wind, footsteps, a door, a whoosh) allowed in the cartoon style. Never music or instruments.
+- **Rollout:** one pilot reel, sent to Adhil and not posted. Daily runs keep the current format until he approves the pilot.
+- Every other content rule in §1 (sources, grading, no Qur'an recitation in the voice) still applies.
