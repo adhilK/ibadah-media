@@ -330,7 +330,7 @@ def main(d):
         hold = S.get("card_hold", True)
         b = spans[keys[j + 1]][0] if (j + 1 < len(keys) and hold) else b + .6
         scenes.append({"start": round(a, 3), "end": round(b, 3), **S["scenes"][k]})
-    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"), "engine": S.get("engine"), "walk": S.get("walk"), "source": S.get("source"), "lines": [{"hi": L.get("hi", [])} for L in S["lines"]],
+    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"), "engine": S.get("engine"), "walk": S.get("walk"), "source": S.get("source"), "story": S.get("story"), "lines": [{"hi": L.get("hi", [])} for L in S["lines"]],
           "logo": (ROOT.parent / "brand" / ("logo-daily-gold.png" if lang == "en" else "logo-malayalam-gold.png")).as_uri()}
     (d / "timeline.json").write_text(json.dumps(TL, ensure_ascii=False, indent=1))
     render(d, TL)
@@ -349,6 +349,10 @@ def render(d, TL):
         b = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         page = ROOT / {"flat": "flat.html", "world3d": "world3d.html"}.get(TL.get("engine"), "reel.html")  # flat = cartoon pilot (2026-12-20)
+        if TL.get("engine") == "toon3d":  # painted 3D world (engine/toon3d.js + engine/stories/<story>.js) under our usual captions
+            html = page.read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script><script src="toon3d.js"></script>'
+                                            f'<script src="stories/{TL["story"]}.js"></script>')
+            page = ROOT / f"_reel_{d.name}.html"; page.write_text(html)
         if TL.get("theme") and not TL.get("engine"):  # per-video design: engine/themes/<theme>.glsl (+ optional .css)
             import re
             th = ROOT / "themes" / TL["theme"]
@@ -377,7 +381,7 @@ def render(d, TL):
         b.close()
     out = d / (d.name + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"),
-                    "-i", str(d / "vo.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                    "-i", str(d / "vo.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "24" if TL.get("engine") == "toon3d" else "18",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
     shutil.rmtree(frames)

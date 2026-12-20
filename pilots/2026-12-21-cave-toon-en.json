@@ -1,0 +1,136 @@
+{
+ "lang": "en",
+ "engine": "toon3d",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "end_bg": 21,
+ "source": "Hadith · Sahih al-Bukhari 2272",
+ "endcard": "Keep one deed only for Allah",
+ "save": {
+  "ar": "اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ\nفَافْرُجْ عَنَّا مَا نَحْنُ فِيهِ",
+  "tr": "“If I did that for Your Sake only, please relieve us…”",
+  "ref": "Sahih al-Bukhari 2272"
+ },
+ "lines": [
+  {
+   "say": "Three men, trapped in a cave behind a giant rock. Do you know how they got out?",
+   "hi": [
+    "trapped",
+    "rock.",
+    "out?"
+   ],
+   "bg": 10
+  },
+  {
+   "say": "The Prophet, peace be upon him, told their story.",
+   "cap": "The Prophet ﷺ told their story.",
+   "hi": [
+    "story."
+   ],
+   "bg": 11
+  },
+  {
+   "say": "A huge rock rolled down the mountain and sealed the cave.",
+   "hi": [
+    "rock",
+    "sealed"
+   ],
+   "bg": 12
+  },
+  {
+   "say": "They said: call on Allah by a deed you did only for Him.",
+   "hi": [
+    "deed",
+    "only"
+   ],
+   "bg": 13
+  },
+  {
+   "say": "The first said: my old parents always drank first. One night, they fell asleep before I came.",
+   "hi": [
+    "parents",
+    "asleep"
+   ],
+   "bg": 14
+  },
+  {
+   "say": "So I stood with the bowl of milk in my hand, until the day dawned.",
+   "hi": [
+    "bowl",
+    "dawned."
+   ],
+   "bg": 14
+  },
+  {
+   "say": "If I did that for Your sake only, please relieve us. And the rock shifted, a little.",
+   "scene": "d1",
+   "hi": [
+    "relieve",
+    "shifted,"
+   ],
+   "bg": 15
+  },
+  {
+   "say": "The second could have sinned, with no one watching. She said it was not lawful. He walked away, and left her the gold.",
+   "hi": [
+    "sinned,",
+    "walked",
+    "gold."
+   ],
+   "bg": 16
+  },
+  {
+   "say": "The rock shifted more. Still, no way out.",
+   "hi": [
+    "more.",
+    "out."
+   ],
+   "bg": 17
+  },
+  {
+   "say": "The third invested a worker's unpaid wage, until it became a whole valley of wealth.",
+   "hi": [
+    "wage,",
+    "valley"
+   ],
+   "bg": 18
+  },
+  {
+   "say": "When the worker returned, he said: all of this is yours.",
+   "hi": [
+    "yours."
+   ],
+   "bg": 18
+  },
+  {
+   "say": "The rock moved away completely, and they walked out.",
+   "hi": [
+    "completely,",
+    "out."
+   ],
+   "bg": 19
+  },
+  {
+   "say": "What deed are you keeping, just between you and Allah? Save this, and share it.",
+   "cap": "What deed are you keeping, just between you and Allah? Save this, and share it 🤍",
+   "hi": [
+    "between",
+    "Allah?",
+    "Save"
+   ],
+   "pause": 0.3,
+   "bg": 20
+  }
+ ],
+ "scenes": {
+  "d1": {
+   "ar": "اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ\nفَافْرُجْ عَنَّا مَا نَحْنُ فِيهِ",
+   "tr": "“If I did that for Your Sake only, please relieve us…”",
+   "ref": "Sahih al-Bukhari 2272"
+  }
+ },
+ "card_hold": false,
+ "story": "cave"
+}

@@ -58,6 +58,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#020c09
 </style></head>
 <body><div id="stage">
 <canvas id="gl" width="432" height="768"></canvas>
+<canvas id="w3" style="position:absolute;left:0;top:0;width:1080px;height:1920px;display:none"></canvas>
 <div id="shade"></div>
 <div id="top" class="abs"><img id="toplogo"></div>
 <div id="hook" class="txt"><div></div></div>
@@ -80,6 +81,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#020c09
 <div id="bar" class="abs"><i></i></div>
 <canvas id="grain" width="360" height="640"></canvas>
 </div>
+<!--W3-->
 <script id="fs" type="x-shader">
 precision highp float;
 uniform vec2 R; uniform float T; uniform int SA; uniform int SB; uniform float MX; uniform float TA; uniform float TB;
@@ -208,9 +210,10 @@ window.renderAt=function(t){
   const TL=window.TL,D=TL.duration,ml=TL.lang==='ml';document.body.className='lang-'+TL.lang;if(!CH)CH=TL.chunks&&TL.chunks.length?TL.chunks:chunks(TL);
   const bg=TL.bg;let i=0;while(i+1<bg.length&&t>=bg[i+1].start)i++;
   const cur=bg[i],prev=bg[Math.max(0,i-1)],mx=i>0?ease((t-cur.start)/1.4):1;
+  if(TL.engine==='toon3d'&&window.W3){cv.style.display='none';$('w3').style.display='block';W3.render(t,TL)}else{
   gl.viewport(0,0,432,768);gl.uniform2f(U("R"),432,768);gl.uniform1f(U('T'),t+(TL.seed||0));
   gl.uniform1i(U('SA'),prev.scene);gl.uniform1i(U('SB'),cur.scene);gl.uniform1f(U('MX'),mx);gl.uniform1f(U('TA'),t-prev.start);gl.uniform1f(U('TB'),t-cur.start);gl.drawArrays(gl.TRIANGLES,0,3);
-  cv.style.transform=`scale(${1.05+.035*Math.sin(t*.08)})`;
+  cv.style.transform=`scale(${1.05+.035*Math.sin(t*.08)})`;}
   const g=$('grain').getContext('2d'),img=g.createImageData(360,640),gr=rng(1+Math.floor(t*30));
   for(let k=0;k<img.data.length;k+=4){const v=gr()*255;img.data[k]=img.data[k+1]=img.data[k+2]=v;img.data[k+3]=255}g.putImageData(img,0,0);
   once('top',TL.logo,v=>$('toplogo').src=v);
