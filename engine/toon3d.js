@@ -257,5 +257,9 @@ const W3 = window.W3 = {T, scene, cam, sun, hemi, R, TT, P, rep, jitter, mesh, r
   render(t, TL) { if (!this.story) return; if (!this._built) { this.story.build(this, TL); this._built = true }
     const bg = TL.bg; let i = 0; while (i + 1 < bg.length && t >= bg[i + 1].start) i++;
     POST.cInf = 0; POST.ink = 1; POST.expo = 1; POST.sat = 1.06;
-    this.story.frame(this, t, bg[i].scene, t - bg[i].start, TL); if (POST.focus <= 0) POST.focus = cam.position.distanceTo(LOOK); SK.t.value = t; frameRender() }};
+    const must = this.story.frame(this, t, bg[i].scene, t - bg[i].start, TL) || [];
+    // QA guard (Adhil 2026-12-20: characters kept falling out of frame): every subject the story names must be on screen
+    cam.updateMatrixWorld(); for (const o of must) { if (!o.visible) continue; const v = new T.Vector3(); o.getWorldPosition(v); v.y += 1.2; v.project(cam);
+      if (v.z > 1 || Math.abs(v.x) > .82 || v.y < -.75 || v.y > .55) (window.W3MISS = window.W3MISS || []).push(+t.toFixed(2)) }
+    if (POST.focus <= 0) POST.focus = cam.position.distanceTo(LOOK); SK.t.value = t; frameRender() }};
 })();

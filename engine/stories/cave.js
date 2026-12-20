@@ -121,14 +121,14 @@ function setFlies(c, t, amt) { const p = FLIES.geometry.attributes.position, H =
 function walkMen(t, t0, from, to, dur) { const k = W3.clamp((t - t0) / dur, 0, 1); MEN.forEach((m, i) => { if (m.parent !== G.ext) G.ext.add(m);
   const p = from.clone().lerp(to, k), off = W3.V3((i - 1) * 1.45, 0, 0); m.position.set(p.x + off.x, 0, p.z + off.z);
   m.rotation.set(0, Math.atan2(to.x - from.x, to.z - from.z), 0); W3.pose(m, {walk: k < 1 ? 1 : 0, ph: t * 5.2 + i * 1.3, y: heightAt(p.x + off.x, p.z + off.z)}) }) }
-function seatMen(dua) { MEN.forEach((m, i) => { if (m.parent !== G.cave) G.cave.add(m); m.position.set((i - 1) * 1.7, 0, 1.6 - Math.abs(i - 1) * .5); m.rotation.set(0, (i - 1) * -.18, 0); W3.pose(m, {dua: dua[i] || 0, y: -.55}) }) }
+function seatMen(dua) { MEN.forEach((m, i) => { if (m.parent !== G.cave) G.cave.add(m); m.position.set((i - 1) * 1.15, 0, 1.6 - Math.abs(i - 1) * .35); m.rotation.set(0, (i - 1) * -.18, 0); W3.pose(m, {dua: dua[i] || 0, y: -.55}) }) }
 // ---------- per frame ----------
 S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp} = W; const L = TL.caps, sc = {}; TL.bg.forEach((b, i) => sc[b.scene] = [b.start, (TL.bg[i + 1] || {start: TL.duration}).start]);
   DUST.visible = MOTES.visible = FLIES.visible = false; S.lamp.intensity = 0; S.fill.intensity = 0; const M = S.MOUTH;
   if (id === 10) { show('ext'); boulderAt(1); MEN.forEach(m => m.visible = false); const k = sm(ts / 6);
     camAt(V3(lerp(7, 3, k), lerp(4.5, 3.4, k), lerp(M.z + 22, M.z + 12, k)), V3(0, 3, M.z)); W.light('dusk', 'dusk', 0, 25); setDust(BOULDER.position, -1.2, ts, 2); POST.focus = 0; POST.cInf = 6 }
   else if (id === 11) { show('ext'); boulderAt(0); MEN.forEach(m => m.visible = true); const dur = sc[11][1] - sc[11][0]; walkMen(t, sc[11][0] - .4, V3(0, 0, 26), V3(0, 0, M.z + 3), dur + .4);
-    const k = sm(ts / dur), c = MEN[0].position.clone().add(MEN[1].position).add(MEN[2].position).multiplyScalar(1 / 3); camAt(V3(c.x + lerp(-9, -7, k), c.y + lerp(3.0, 2.6, k), c.z + lerp(7, 5, k)), V3(c.x, c.y + 1.2, c.z - 1.5)); W.light('golden', 'golden', 0, 20); POST.focus = 6; POST.cInf = 13 }
+    const k = sm(ts / dur), c = MEN[0].position.clone().add(MEN[1].position).add(MEN[2].position).multiplyScalar(1 / 3); camAt(V3(c.x + lerp(-11, -9, k), c.y + lerp(3.0, 2.6, k), c.z + lerp(8, 6.5, k)), V3(c.x + .3, c.y + 1.1, c.z - 1.2)); W.light('golden', 'golden', 0, 20); POST.focus = 6; POST.cInf = 13 }
   else if (id === 12) { show('ext'); MEN.forEach(m => m.visible = false); const rk = clamp((ts - .4) / 2.6, 0, 1); boulderAt(rk * rk); const hit = sc[12][0] + 3.0; const k = sm(ts / 3.5);
     camAt(V3(lerp(8, 5, k), lerp(6, 4.5, k), M.z + 22).add(W.shake(t, ts > 3 && ts < 3.6 ? .25 * (3.6 - ts) : 0)), V3(1, lerp(7, 3.5, k), M.z)); W.light('golden', 'dusk', sm(ts / 4) * .6, 30);
     setDust(ROLL_TO(), hit, t, 3); POST.focus = 22; POST.cInf = 5 }
@@ -141,7 +141,7 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp}
     let dua = [0, 0, 0]; if (id === 13) dua = [0, 1, 2].map(i => sm((ts - 1.2 - i * .3) / .8)); if (id === 15) dua = [sm(ts / .6), .25, .25]; if (id === 17) dua = [.2, sm(ts / .6), .2];
     seatMen(dua); setMotes(V3(0, .6, 2), t, id === 13 ? .35 : .8, 3, 6, true);
     const k = sm(ts / 5), sh2 = (id !== 13 && ts < 1.4) ? W.shake(t, .05 * (1.4 - ts)) : V3(0, 0, 0);
-    if (id === 13) camAt(V3(lerp(-1.2, -.6, k), lerp(4.4, 4.0, k), lerp(-9.5, -8.6, k)), V3(0, 1.4, 7)); else camAt(V3(lerp(.5, .2, k), lerp(4.3, 4.0, k), lerp(-9.2, -8.4, k)).add(sh2), V3(0, 1.5, 8));
+    if (id === 13) camAt(V3(lerp(-1.0, -.5, k), lerp(3.6, 3.3, k), lerp(-10.5, -9.6, k)), V3(0, .5, 6)); else camAt(V3(lerp(.4, .2, k), lerp(3.5, 3.2, k), lerp(-10.2, -9.4, k)).add(sh2), V3(0, .7, 7));
     POST.focus = id === 13 ? 8.5 : 6; POST.cInf = 7; POST.expo = 1.15 }
   else if (id === 14) { show('f1'); W.interior(.6); const t0 = L[7] ? L[7].start : sc[14][0], dk = sm((t - t0 - 1.5) / (L[7] ? (L[7].end - L[7].start - 1.5) : 3));
     F1.win.material.color.set(new T.Color(0x22305a).lerp(new T.Color(0xffc890), dk)); F1.moon.color.set(new T.Color(0x6a80ff).lerp(new T.Color(0xffc08a), dk)); F1.moon.intensity = .8 + dk * 3;
@@ -159,15 +159,18 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp}
       p.userData.pouch.visible = !unpaid && t > pay; p.position.set(-.4 + i * 1.2 + go * (unpaid ? 12 : -12), 0, 3.6); p.rotation.y = go > 0 ? (unpaid ? Math.PI / 2 : -Math.PI / 2) : Math.PI * .85;
       W.pose(p, {walk: go > 0 && go < 1 ? 1 : 0, ph: t * 5 + i}) });
     const gk = sm((t - l14.start - .6) / (l14.end - l14.start - .6)); F3.coin.position.y = .8 + Math.sin(t * 2) * .08; F3.coin.rotation.z = t * 2; F3.coin.visible = t > l14.start - .2 && gk < .25;
-    const gone = sm((t - l16.start - 2) / 3); F3.piles.forEach(p => { const s = sm((gk * 34 - p.userData.r) / 3) * (1 - gone); p.scale.setScalar(Math.max(.001, s)); p.visible = s > .01 });
-    const back = sm((t - l15.start + .3) / 2.4), leave = sm((t - l16.start - 1.5) / 3.5); F3.worker.visible = t > l15.start - .5;
+    const gone = sm((t - l16.start - 3.8) / 3); F3.piles.forEach(p => { const s = sm((gk * 34 - p.userData.r) / 3) * (1 - gone); p.scale.setScalar(Math.max(.001, s)); p.visible = s > .01 });
+    const back = sm((t - l15.start + .3) / 2.4), leave = sm((t - l16.start - 3.6) / 3); F3.worker.visible = t > l15.start - .5;
     F3.worker.position.set(lerp(12, 1.6, back) + leave * 14, 0, 4.2); F3.worker.rotation.y = leave > 0 ? Math.PI / 2 : -Math.PI / 2; W.pose(F3.worker, {walk: (back > 0 && back < 1) || (leave > 0 && leave < 1) ? 1 : 0, ph: t * 5});
     W.pose(F3.owner, {dua: sm((t - l15.start - 2.5) / .6) * .6 * (1 - leave)});
     const up = t < l14.start ? 0 : sm((t - l14.start) / 4) * (1 - sm((t - l15.start) / 1.5) * .7);
-    camAt(V3(o.x + lerp(1, 6, up), lerp(3.4, 10, up), o.z + lerp(17, 21, up)), V3(o.x + 1, 1.2, o.z + lerp(3.5, -6, up))); W.light('day', 'day', 0, 60); POST.focus = 0; POST.cInf = lerp(9, 4, up) }
+    camAt(V3(o.x + lerp(2.5, 6, up), lerp(3.4, 10, up), o.z + lerp(20, 22, up)), V3(o.x + 2.5, 1.2, o.z + lerp(3.5, -6, up))); W.light('day', 'day', 0, 60); POST.focus = 0; POST.cInf = lerp(9, 4, up) }
   else if (id === 19) { show('ext'); const rk = sm(ts / 2); BOULDER.position.copy(ROLL_TO().add(V3(rk * 7, 0, rk * 1.5))); BOULDER.rotation.set(0, 0, -rk * 3);
     MEN.forEach(m => m.visible = true); walkMen(t, sc[19][0] + 1.2, V3(0, 0, M.z - 1), V3(0, 0, M.z + 9), 5);
     camAt(V3(-6, 2.8, M.z + 17), V3(0, 2.2, M.z + 2)); W.light('dusk', 'dawn', sm(ts / 3), 160); setMotes(V3(0, 0, M.z + 2), t, .6, 6, 6, true); POST.focus = 13; POST.cInf = 6 }
   else { show('ext'); BOULDER.position.copy(ROLL_TO().add(V3(7, 0, 1.5))); MEN.forEach(m => m.visible = true); walkMen(t, sc[19][0] + 1.2, V3(0, 0, M.z - 1), V3(0, 0, M.z + 9), 5);
     const k = sm(ts / 12); camAt(V3(lerp(9, 13, k), lerp(3.2, 4.6, k), M.z + lerp(26, 33, k)), V3(0, 3.2, M.z + 4)); W.light('dawn', 'dawn', 0, 150); setFlies(V3(0, 0, M.z + 18), t, .8); POST.focus = 26; POST.cInf = 3 } };
+const _frame = S.frame;
+S.frame = function (W, t, id, ts, TL) { _frame(W, t, id, ts, TL);
+  if ([11, 13, 15, 17, 19, 20, 21].includes(id)) return MEN; if (id === 14) return [F1.son]; if (id === 16) return [F2.man]; if (id === 18) return [...F3.crew, F3.worker]; return [] };
 return S })();

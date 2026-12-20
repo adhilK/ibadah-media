@@ -203,14 +203,20 @@ def one_take(S, lang, voice, seg):
     import take_align
     n = dur(ck)
     bounds = [0.0] + take_align.cut_points(ck, refs, silences(ck, -34, 0.12)) + [n]
+    # The take itself is NEVER cut or re-spaced in the final audio (Adhil 2026-12-20: cut pieces sounded choppy).
+    # Each line's piece is only used to time its captions; its start/end in the take place the line on the timeline.
     out = []
     for i in range(len(lines)):
+        raw = seg / f"raw_{i:02d}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ck), "-ss", f"{bounds[i]:.3f}", "-to", f"{bounds[i+1]:.3f}",
+                        "-ar", "24000", "-ac", "1", str(raw)], check=True)
+        n0 = dur(raw); sl = silences(raw, -40, 0.05)
+        a0 = sl[0][1] if sl and sl[0][0] <= 0.02 else 0.0
+        a1 = sl[-1][0] if sl and sl[-1][1] >= n0 - 0.02 else n0
         f = seg / f"take_{i:02d}.wav"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ck), "-ss", f"{bounds[i]:.3f}", "-to", f"{bounds[i+1]:.3f}", "-af",
-                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
-                        "-ar", "24000", "-ac", "1", str(f)], check=True)
-        out.append(f)
-    print("one take:", " | ".join(f"{dur(f):.1f}s" for f in out), flush=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}", str(f)], check=True)
+        out.append({"f": f, "start": bounds[i] + a0, "end": bounds[i] + a1, "take": ck})
+    print("one take:", " | ".join(f"{o['end'] - o['start']:.1f}s" for o in out), flush=True)
     return out
 
 
@@ -285,12 +291,14 @@ def main(d):
     seg = d / "seg"; shutil.rmtree(seg, ignore_errors=True); seg.mkdir()
     parts, caps, spans, bg, chunks = [], [], {}, [], []
     sil = seg / "gap.wav"
-    take = one_take(S, lang, voice, seg)  # Adhil 2026-12-20: whole script in one take sounds more human, then cut per line
+    take = one_take(S, lang, voice, seg)  # Adhil 2026-12-20: whole script in ONE take, played back uninterrupted
+    t0 = t
     for i, L in enumerate(S["lines"]):
         f = seg / f"{i:02d}.wav"
-        if take: shutil.copy(take[i], f)
-        else: tts(L["say"], lang, voice, str(f))
-        n = dur(f)
+        if take:
+            shutil.copy(take[i]["f"], f); t = t0 + take[i]["start"]; n = take[i]["end"] - take[i]["start"]
+        else:
+            tts(L["say"], lang, voice, str(f)); n = dur(f)
         caps.append({"start": round(t, 3), "end": round(t + n + gap * .8, 3), "text": L.get("cap", L["say"])})
         if i > 0 or L.get("scene"):  # line 0 with a scene = visual-first hook: shown as caption under the card
             cap_text = L.get("cap", L["say"])
@@ -310,8 +318,14 @@ def main(d):
     total = t + S.get("tail", 1.8)
     bg.append({"start": round(t - .2, 3), "scene": S.get("end_bg", 0)})
     # audio: place each segment at its caption start
+    if take:  # the untouched take, starting at the offset
+        t = max(t, t0 + dur(take[0]["take"]))
+        total = t + S.get("tail", 1.8)
+        parts, caps_a = [take[0]["take"]], [{"start": t0}]
+    else:
+        caps_a = caps
     inputs, filt = [], []
-    for i, (f, c) in enumerate(zip(parts, caps)):
+    for i, (f, c) in enumerate(zip(parts, caps_a)):
         inputs += ["-i", str(f)]
         ms = int(c["start"] * 1000)
         filt.append(f"[{i}]adelay={ms}|{ms}[a{i}]")
@@ -372,12 +386,14 @@ def render(d, TL):
         if os.environ.get("PREVIEW"):
             for ts in os.environ["PREVIEW"].split(","):
                 pg.evaluate(f"renderAt({ts})"); pg.screenshot(path=str(d / f"prev_{ts}.jpg"), type="jpeg", quality=85)
-            b.close(); print("preview done"); return
+            print("OFF-FRAME subjects at t =", pg.evaluate("JSON.stringify((window.W3MISS||[]).slice(0,60))")); b.close(); print("preview done"); return
         for i in range(start, N):
             pg.evaluate(f"renderAt({i / FPS})")
             pg.screenshot(path=str(frames / f"{i:05d}.jpg"), type="jpeg", quality=92)
             if i % 150 == 0:
                 print(f"frame {i}/{N}", flush=True)
+        miss = pg.evaluate("(window.W3MISS||[]).length")
+        if miss: print(f"QA: {miss} frames with a subject off-frame:", pg.evaluate("JSON.stringify((window.W3MISS||[]).filter((x,i)=>i%15==0).slice(0,40))"), flush=True)
         b.close()
     out = d / (d.name + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"),

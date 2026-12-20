@@ -99,25 +99,26 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp,
   if (id <= 14) { show('town'); MAN.visible = true; if (MAN.parent !== G.town) G.town.add(MAN);
     MAN.position.set(x, 0, -.9); MAN.rotation.y = id === 10 ? Math.PI * .25 : Math.PI / 2; W.pose(MAN, {walk: walking && t >= WM.w0 && t < WM.f1 + .1 ? 1 : 0, ph, y: .18});
     if (S.wins) S.wins.forEach(w => w.material.color.set(w.userData.lit && day < .5 ? 0xffd48a : 0x55707a));
-    if (id === 10) { const k = sm(ts / 6); camAt(V3(x + lerp(6, 4.2, k), lerp(2.2, 1.9, k), lerp(9, 6.5, k)), V3(x + .4, 1.4, -1.5)); W.light('dawn', 'dawn', 0, 150); POST.focus = 0; POST.cInf = 10 }
-    else if (id === 12 || id === 13) { const k = sm(ts / 4); camAt(V3(x + lerp(2.4, 1.6, k), 1.9, 7.2), V3(x + .6, 1.3, -1)); W.light('dawn', 'golden', day * .5, 140); POST.focus = 0; POST.cInf = 9 }
-    else { const k = sm(ts / 2); camAt(V3(x + lerp(1.6, 2.5, k), lerp(1.9, 3.6, k), lerp(7.2, 12, k)), V3(x + 3, 1.4, -1.5)); W.light('golden', 'day', sm(ts / 4) * .7, 120); POST.focus = 0; POST.cInf = 3 }
+    if (id === 10) { const k = sm(ts / 6); camAt(V3(x + lerp(1.2, .8, k), lerp(2.6, 2.2, k), lerp(9, 7, k)), V3(x, 1.2, -1)); W.light('dawn', 'dawn', 0, 150); POST.focus = 0; POST.cInf = 10 }
+    else if (id === 12 || id === 13) { const k = sm(ts / 4); camAt(V3(x + lerp(.6, .3, k), 2.2, lerp(8, 7.2, k)), V3(x + .3, 1.1, -1)); W.light('dawn', 'golden', day * .5, 140); POST.focus = 0; POST.cInf = 9 }
+    else { const k = sm(ts / 2); camAt(V3(x + .3, lerp(2.2, 3.4, k), lerp(7.2, 11, k)), V3(x + .3, 1.1, -1)); W.light('golden', 'day', sm(ts / 4) * .7, 120); POST.focus = 0; POST.cInf = 3 }
     if (walking) { let n = 0; for (const st of WM.steps) { const dt = t - st.t; if (dt < 0 || dt > 1.1 || n >= 40) continue; if (st.fast && H(st.t * 7) > .4) continue; const k = dt / 1.1;
         const b = BUDS[n], s = SINS[n]; n++; b.visible = s.visible = true; const bx = S.doorX + WM.pos(st.t);
         b.position.set(bx + .2, 2.1 + k * 1.6, -.6); b.material.opacity = 1 - k; s.position.set(bx - .5, 1.6 + k * .3, -.4); s.material.opacity = (1 - k) * (k < .15 ? k / .15 : 1); s.scale.setScalar(.45 * (1 - k * .8)) } }
     S.mglow.material.opacity = .7 + .3 * Math.sin(t * 2) }
   else if (id === 11) { show('home'); MAN.visible = true; if (MAN.parent !== G.home) G.home.add(MAN); MAN.position.set(1.5, 0, -.5); MAN.rotation.y = Math.PI; W.pose(MAN, {hold: .8});
     const p = DROPS.geometry.attributes.position; DROPS.visible = true; for (let k = 0; k < p.count; k++) { const y = 1.6 - ((t * 2.2 + H(k)) % 1) * .9; p.setXYZ(k, 1.6 + (H(k + 1) - .5) * .06, y, -60 - 1.45 + (H(k + 2) - .5) * .06) } p.needsUpdate = true;
-    const k = sm(ts / 4); camAt(V3(lerp(-1.6, -.8, k), lerp(2.4, 2.1, k), -60 + lerp(4.6, 3.6, k)), V3(1.3, 1.5, -61.5)); W.light('dawn', 'dawn', 0, 120); POST.focus = 0; POST.cInf = 11;
+    const k = sm(ts / 4); camAt(V3(lerp(-2.2, -1.6, k), lerp(2.6, 2.3, k), -60 + lerp(6.2, 5.2, k)), V3(1.4, 1.2, -60.6)); W.light('dawn', 'dawn', 0, 120); POST.focus = 0; POST.cInf = 11;
     const mp = MOTES.geometry.attributes.position; MOTES.visible = true; for (let i = 0; i < 40; i++) { const a = t * 1.5 + i, r = .5 + .2 * Math.sin(t * 3 + i); mp.setXYZ(i, 1.5 + Math.cos(a) * r, 1.6 + Math.sin(a * 1.3) * .6, -60.5 + Math.sin(a) * r * .4) } for (let i = 40; i < 200; i++) mp.setXYZ(i, 0, -99, 0); mp.needsUpdate = true; MOTES.material.opacity = .8 }
   else if (id === 15) { show('masjid'); W.interior(1); MAN.visible = true; if (MAN.parent !== G.masjid) G.masjid.add(MAN); MAN.position.set(0, 0, 1); MAN.rotation.y = Math.PI; W.pose(MAN, {y: -.55, dua: .35});
     S.ml.intensity = 2.4; W.hemi.intensity = .5; W.hemi.color.set(0xffe8c0); const mp = MOTES.geometry.attributes.position; MOTES.visible = true;
     for (let i = 0; i < mp.count; i++) { const y = 9 - ((t * (.5 + H(i) * .5) + H(i + 1) * 9) % 9); mp.setXYZ(i, (H(i + 2) - .5) * 14, y, -200 + (H(i + 3) - .5) * 10) } mp.needsUpdate = true; MOTES.material.opacity = .9;
-    const k = sm(ts / 6); camAt(V3(lerp(4.2, 3.4, k), lerp(3.4, 3.0, k), -200 + lerp(10, 8.6, k)), V3(0, 1.6, -203)); POST.focus = 0; POST.cInf = 9; POST.expo = 1.15 }
+    const k = sm(ts / 6); camAt(V3(lerp(3.2, 2.6, k), lerp(3.0, 2.7, k), -200 + lerp(6.5, 5.5, k)), V3(0, .9, -199)); POST.focus = 0; POST.cInf = 9; POST.expo = 1.15 }
   else { show('town'); MAN.visible = false; const mx = S.MX; W.light('day', 'day', 0, 110);
-    CROWD.forEach((p, i) => { p.visible = true; const dir = i % 2 ? -1 : 1, lane = (i % 5) * .55 - .2, x0 = mx + dir * (-14 - (i >> 1) * 2.6), x1 = mx + dir * -1.8;
-      const k = clamp((ts * 1.3 + (i >> 1) * .4) / 12, 0, 1); p.position.set(lerp(x0, x1, k), 0, -.4 + lane); p.rotation.y = dir > 0 ? Math.PI / 2 : -Math.PI / 2; W.pose(p, {walk: k < 1 ? 1 : 0, ph: t * 5.4 + i, y: .18 * (lane < 1.2 ? 1 : 0)}) });
-    const k = sm(ts / 10); camAt(V3(mx + lerp(-2, 2, k), lerp(4.5, 5.5, k), lerp(20, 24, k)), V3(mx, 5, -4)); POST.focus = 0; POST.cInf = 3 }
+    CROWD.forEach((p, i) => { p.visible = true; const lane = ((i % 4) - 1.5) * 1.1, z0 = 5 + (i >> 2) * 2.2 + (i % 2) * .8, z1 = -.6 - (i >> 2) * .3;
+      const k = clamp((ts * .9) / (z0 - z1), 0, 1); p.position.set(mx + lane * (1 - .5 * k), 0, lerp(z0, z1, k)); p.rotation.y = Math.PI; W.pose(p, {walk: k < 1 ? 1 : 0, ph: t * 5.4 + i, y: .0}) });
+    const k = sm(ts / 10); camAt(V3(mx + lerp(1.6, 1, k), lerp(3.4, 3.8, k), lerp(14, 16, k)), V3(mx, 2.0, 0)); POST.focus = 0; POST.cInf = 3 }
   const n = stepsUpTo(t), on = (walking || id === 15) ? clamp((t - WM.w0 + .3) / .5, 0, 1) : 0;
-  chipD.textContent = `▲ ${n} DEGREES`; chipS.textContent = `✕ ${n} SINS ERASED`; chipD.style.opacity = chipS.style.opacity = on };
+  chipD.textContent = `▲ ${n} DEGREES`; chipS.textContent = `✕ ${n} SINS ERASED`; chipD.style.opacity = chipS.style.opacity = on;
+  return id >= 16 ? CROWD.slice(0, 4) : [MAN] };
 return S })();

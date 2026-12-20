@@ -70,11 +70,10 @@ def world3d_cues(TL, add, N):
                 t += .38
     if 12 in span:
         a, _ = span[12]; add(rumble(2.8, .003), a + .3, .9); add(thud(), a + 3.0, 1.0)
-    for t in ([L[6]["start"] + 3.6] if len(L) > 6 else []) + ([L[8]["start"] + .2] if len(L) > 8 else []) + ([span[19][0]] if 19 in span else []):
+    mid = lambda i, k: L[i]["start"] + (L[i]["end"] - L[i]["start"]) * k
+    for t in ([mid(8, .5)] if len(L) > 8 else []) + ([mid(12, .45)] if len(L) > 12 else []) + ([span[19][0]] if 19 in span else []):
         add(rumble(1.4, .006), t, .7)
-    for sc in (13, 15, 17):
-        if sc in span:
-            a, b = span[sc]; add(crackle(b - a), a, .5)
+    # (no lamp crackle: Adhil heard the noise beds as "weird annoying music", 2026-12-20)
 
 
 def walk_steps(TL):
@@ -99,33 +98,36 @@ def main(d):
     N = int(SR * TL["duration"]) + SR; mix = np.zeros(N)
     def add(x, t, g=1.0):
         i = int(t * SR); j = min(N, i + len(x)); mix[i:j] += x[:j - i] * g
-    if TL.get("engine") == "world3d":
+    if TL.get("engine") == "world3d" or TL.get("story") == "cave":
         world3d_cues(TL, add, N)
     else:
         for t, fast in walk_steps(TL):
             add(step(fast), t, .9)
     for b in TL["bg"][1:]:
-        add(whoosh(), max(0, b["start"] - .25), .35)
+        add(whoosh(), max(0, b["start"] - .25), .12)
     # faint outdoor air while outside (not in the mosque interior scene 15)
-    air = lp(rng.standard_normal(N), .01) * 1.5
     inside = np.zeros(N)
     bg = TL["bg"]
     for k, b in enumerate(bg):
         if b["scene"] == 15 or (TL.get("engine") == "world3d" and b["scene"] in (13, 14, 15, 16, 17)):
             e = bg[k + 1]["start"] if k + 1 < len(bg) else TL["duration"]
             inside[int(b["start"] * SR):int(e * SR)] = 1
-    inside = lp(inside, .0002)
-    mix += air * (1 - inside) * .25
+    # no constant air bed (same feedback); discrete, subtle effects only
     mix = mix[:int(SR * TL["duration"])]
     import wave
     pk = np.max(np.abs(mix)) or 1; mix = mix / pk * .5
     with wave.open(str(d / "sfx.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype("<i2").tobytes())
     src = d / (d.name + ".mp4"); out = d / (d.name + "_sfx.mp4")
-    # SFX about 20 dB under the voice, then the usual -15 LUFS loudness
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-i", str(d / "vo.wav"), "-i", str(d / "sfx.wav"),
-                    "-filter_complex", "[2]loudnorm=I=-35:TP=-8[s];[1][s]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=7[a]",
-                    "-map", "0:v:0", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", str(out)], check=True)
+    # SFX ~25 dB under the voice (Adhil: keep them, really subtle): measure, then a fixed gain (no loudnorm on the mix,
+    # so the voice is untouched)
+    r = subprocess.run(["ffmpeg", "-nostdin", "-i", str(d / "sfx.wav"), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    I = float([l for l in r.splitlines() if " I:" in l][-1].split()[1])
+    g = 10 ** ((-41 - I) / 20)
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(d / "vo.wav"), "-i", str(d / "sfx.wav"), "-filter_complex",
+                    f"[1]volume={g:.4f}[s];[0][s]amix=inputs=2:normalize=0:duration=first[a]", "-map", "[a]", "-ar", "48000", str(d / "mix.wav")], check=True)
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(src), "-i", str(d / "mix.wav"), "-map", "0:v:0", "-map", "1:a:0",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)], check=True)
     print("wrote", out)
 
 
