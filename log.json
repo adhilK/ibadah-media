@@ -1236,7 +1236,8 @@
      "saved": 0,
      "shares": 0,
      "likes": 6,
-     "avg_watch_ms": 7676
+     "avg_watch_ms": 7700,
+     "interactions": 6
     },
     "ml": {
      "views": 1,
@@ -1246,7 +1247,7 @@
      "likes": 0,
      "avg_watch_ms": 3001
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 46,
@@ -1334,7 +1335,8 @@
      "saved": 4,
      "shares": 1,
      "likes": 7,
-     "avg_watch_ms": 8434
+     "avg_watch_ms": 8400,
+     "interactions": 12
     },
     "ml": {
      "views": 0,
@@ -1342,9 +1344,10 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "interactions": 0
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 146,
@@ -1431,7 +1434,8 @@
      "saved": 11,
      "shares": 4,
      "likes": 14,
-     "avg_watch_ms": 13888
+     "avg_watch_ms": 13900,
+     "interactions": 29
     },
     "ml": {
      "views": 0,
@@ -1439,13 +1443,14 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "interactions": 0
     },
     "yt": {
      "en_views": 368,
      "ml_views": 650
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
      "en": 370,
@@ -1526,7 +1531,8 @@
      "saved": 5,
      "shares": 2,
      "likes": 9,
-     "avg_watch_ms": 8839
+     "avg_watch_ms": 8800,
+     "interactions": 16
     },
     "ml": {
      "views": 0,
@@ -1534,9 +1540,10 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "interactions": 0
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 960,
@@ -1621,7 +1628,8 @@
      "saved": 3,
      "shares": 0,
      "likes": 4,
-     "avg_watch_ms": 8400
+     "avg_watch_ms": 8400,
+     "interactions": 7
     },
     "ml": {
      "views": 0,
@@ -1629,9 +1637,10 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "interactions": 0
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 595,
@@ -1717,7 +1726,8 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 844
+     "avg_watch_ms": 800,
+     "interactions": 0
     },
     "ml": {
      "views": 0,
@@ -1725,9 +1735,10 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "interactions": 0
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 892,
      "ml": 3636,
@@ -1808,16 +1819,18 @@
      "saved": 2,
      "shares": 1,
      "likes": 10,
-     "avg_watch_ms": 11695
+     "avg_watch_ms": 11700,
+     "interactions": 14
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 165,
      "reach": 148,
      "saved": 1,
      "shares": 0,
      "likes": 4,
-     "avg_watch_ms": 7497
+     "avg_watch_ms": 7500,
+     "interactions": 6
     },
     "yt_views": {
      "en": 943,
@@ -1898,16 +1911,18 @@
      "saved": 0,
      "shares": 0,
      "likes": 4,
-     "avg_watch_ms": 7988
+     "avg_watch_ms": 8000,
+     "interactions": 4
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 2,
      "reach": 2,
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 550
+     "avg_watch_ms": 600,
+     "interactions": 0
     },
     "yt_views": {
      "en": 73,
@@ -1989,16 +2004,18 @@
      "saved": 3,
      "shares": 0,
      "likes": 8,
-     "avg_watch_ms": 10794
+     "avg_watch_ms": 10800,
+     "interactions": 12
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 5,
      "reach": 5,
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 11878
+     "avg_watch_ms": 11900,
+     "interactions": 0
     },
     "yt_views": {
      "en": 761,
@@ -2080,17 +2097,19 @@
      "saved": 0,
      "shares": 1,
      "likes": 3,
-     "avg_watch_ms": 4533
+     "avg_watch_ms": 4500,
+     "interactions": 5
     },
     "ml": {
-     "views": 171,
-     "reach": 152,
+     "views": 172,
+     "reach": 153,
      "saved": 2,
      "shares": 6,
      "likes": 7,
-     "avg_watch_ms": 9317
+     "avg_watch_ms": 9300,
+     "interactions": 15
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 752,
      "ml": 1156,
@@ -2180,7 +2199,8 @@
      "saved": 0,
      "shares": 0,
      "likes": 2,
-     "avg_watch_ms": 4781
+     "avg_watch_ms": 4800,
+     "interactions": 2
     },
     "ml": {
      "views": 147,
@@ -2188,9 +2208,10 @@
      "saved": 1,
      "shares": 1,
      "likes": 4,
-     "avg_watch_ms": 27327
+     "avg_watch_ms": 27300,
+     "interactions": 7
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 124,
      "ml": 911,
@@ -2274,7 +2295,8 @@
      "saved": 3,
      "shares": 0,
      "likes": 9,
-     "avg_watch_ms": 10965
+     "avg_watch_ms": 11000,
+     "interactions": 13
     },
     "ml": {
      "views": 0,
@@ -2282,9 +2304,10 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "interactions": 0
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 912,
      "ml": 1204,
@@ -2360,17 +2383,19 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 43417
+     "avg_watch_ms": 43400,
+     "interactions": 0
     },
     "ml": {
-     "views": 138,
-     "reach": 130,
+     "views": 145,
+     "reach": 136,
      "saved": 0,
      "shares": 0,
      "likes": 6,
-     "avg_watch_ms": 8961
+     "avg_watch_ms": 9000,
+     "interactions": 6
     },
-    "checked": "2026-12-19 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 691,
      "ml": 842,
@@ -2438,7 +2463,79 @@
    "posted_utc_ml": "2026-12-19T08:08:03Z",
    "yt_en_id": "4R7hIi8FTo0",
    "yt_ml_id": "BWAZkSfm0H8",
-   "posted_utc_yt": "2026-12-19 ~08:10Z"
+   "posted_utc_yt": "2026-12-19 ~08:10Z",
+   "metrics": {
+    "en": {
+     "views": 293,
+     "reach": 252,
+     "saved": 2,
+     "shares": 0,
+     "interactions": 15,
+     "avg_watch_ms": 8400
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "type": "ayah",
+   "topic": "Qur'an 9:40 'Do not grieve; indeed Allah is with us' - the cave of Thawr during the Hijrah; Abu Bakr: 'If any of them should look under his feet, he would see us'; the Prophet ﷺ: 'O Abu Bakr! What do you think of two, the third of whom is Allah?' (Sahih al-Bukhari 3653); Allah sent down His tranquility (sakinah)",
+   "rotation_note": "Rotation: ayah after the 19th's dua_adhkar. 9:40 / Bukhari 3653 / cave / Hijrah never used before (grep of log/scripts). Last ayah: 16 Dec (ad-Duha).",
+   "source": "Opened today: api.quran.com v4 9:40 (text_uthmani; Saheeh International id 20: '...he said to his companion, \"Do not grieve; indeed Allāh is with us.\" And Allāh sent down His tranquility upon him and supported him with soldiers [i.e., angels] you did not see...'; Malayalam id 37 quoted exactly on cards). api.quran.com tafsir 169 (Ibn Kathir Abridged) on 9:40: Hijrah, escaped with Abu Bakr to the cave of Thawr, three days in the cave, Abu Bakr afraid the pagans might discover them, the Prophet reassured him with 'What do you think about two with Allah as their third' (Two Sahihs); sakinah on him 'or they say it refers to Abu Bakr'; soldiers = the angels. sunnah.com/bukhari:3653 (In-book 62/5, USC-MSA 5/57/5; no grade shown - in Sahih al-Bukhari; English quoted: 'If any of them should look under his feet, he would see us.' / 'O Abu Bakr! What do you think of two (persons) the third of whom is Allah?'; Arabic مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا). sunnah.com/riyadussalihin:81 (same report, agreed upon). dorar.net/hadith/sharh/39579: al-Bukhari 3653 صحيح; takhrij Muslim 2381, Tirmidhi 3096 (حسن صحيح غريب). No spider/web/dove details used (not in the sources). 'When what you fear is this close, trust Allah the way he did' is our own reflection. Malayalam hadith text is a meaning translation. (sunnah.com/dorar.net via WebSearch+WebFetch; quran.com API direct.)",
+   "hook": {
+    "en": "One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said?",
+    "ml": "ഒന്ന് താഴേക്ക് നോക്കിയാൽ ശത്രുക്കൾ അവരെ കണ്ടെത്തുമായിരുന്നു. അപ്പോൾ നബി ﷺ എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ?"
+   },
+   "hook_style": "4th run of the question-to-viewer hook (stakes in one short sentence + 'Do you know what the Prophet ﷺ said?', answer withheld until the hadith card); held constant, topic changes only",
+   "len_s": {
+    "en": 49.6,
+    "ml": 50.6
+   },
+   "spoken_s": {
+    "en": 43.6,
+    "ml": 44.6
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus (rate 1.0); no Arabic splices (the verse is Qur'an, voiced as translation only; the hadith reply voiced in English). ML ml-IN-Chirp3-HD-Orus (rate 1.05). Loudness -16.1/-16.6 LUFS. No speech-to-text here; names to listen for: Hijrah, Abu Bakr, Thawr.",
+   "motion": "Theme 'ghar' (engine/themes/ghar.glsl): a mountain under a crescent moon, the cave mouth, pursuers' torches as lights only (no people, no spider/dove). NEW 'path drawing' (a gold path draws itself across the plain and climbs to the cave, which glints on arrival); NEW 'searching light' (inside the cave looking up at the opening, torchlight sweeps along the rim and grows during Abu Bakr's sentence); NEW 'steadying' (on the Prophet's reply the flicker slows and a calm gold warmth rises in the cave); NEW 'tranquility descending' (gold motes drift down through the opening on the sakinah line) + 'turned away' (the torchlight slides off the rim and dies); torches go back down the slope on the reflection; dawn behind the mountain on CTA/end card.",
+   "visual_variant": "ML uses 'ghar_ml' (mirrored, emerald tint).",
+   "posting_plan": "IG EN ~08:05Z first, IG ML right after (same as the 19th), then YT EN+ML after the 08:00Z quota reset.",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-20/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-20/ibadah-malayalam.mp4"
+   },
+   "status": "rendered, waiting for the ~08:05Z posting slot",
+   "caption_en": "One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said? 🤍\n\nDuring the Hijrah, the Prophet ﷺ and Abu Bakr hid in the cave of Thawr. Abu Bakr said: “If any of them should look under his feet, he would see us.” He said: “O Abu Bakr! What do you think of two (persons) the third of whom is Allah?” (Sahih al-Bukhari 3653)\n\nThe Qur'an keeps his words: “…when he said to his companion, ‘Do not grieve; indeed Allāh is with us.’ And Allāh sent down His tranquility upon him and supported him with soldiers [i.e., angels] you did not see…” (Qur'an 9:40; the cave of Thawr per Tafsir Ibn Kathir)\n\nWhen what you fear is this close, trust Allah the way he did.\n\nSave this for the day you're afraid, and send it to someone who is.\n\n#islamicreminder #quran #hadith #tawakkul #sunnah #islam",
+   "caption_ml": "ഒന്ന് താഴേക്ക് നോക്കിയാൽ ശത്രുക്കൾ അവരെ കണ്ടെത്തുമായിരുന്നു. അപ്പോൾ നബി ﷺ എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ? 🤍\n\nഹിജ്റ വേളയിൽ നബി ﷺയും അബൂബക്കറും (റ) സൗർ ഗുഹയിൽ ഒളിച്ചിരിക്കുകയായിരുന്നു. അബൂബക്കർ (റ) പറഞ്ഞു: “അവരിൽ ആരെങ്കിലും കാൽക്കീഴിലേക്ക് നോക്കിയാൽ നമ്മളെ കാണും.” നബി ﷺ പറഞ്ഞു: “അബൂബക്കറേ, അല്ലാഹു മൂന്നാമനായുള്ള രണ്ടുപേരെക്കുറിച്ച് താങ്കൾ എന്ത് കരുതുന്നു?” (സ്വഹീഹുൽ ബുഖാരി 3653)\n\nആ വാക്കുകൾ ഖുർആനിലുണ്ട്: “അദ്ദേഹം തന്‍റെ കൂട്ടുകാരനോട്‌, ദുഃഖിക്കേണ്ട. തീര്‍ച്ചയായും അല്ലാഹു നമ്മുടെ കൂടെയുണ്ട് എന്ന് പറയുന്ന സന്ദര്‍ഭം. അപ്പോള്‍ അല്ലാഹു തന്‍റെ വകയായുള്ള സമാധാനം അദ്ദേഹത്തിന് ഇറക്കികൊടുക്കുകയും, നിങ്ങള്‍ കാണാത്ത സൈന്യങ്ങളെക്കൊണ്ട് അദ്ദേഹത്തിന് പിന്‍ബലം നല്‍കുകയും…” (ഖുർആൻ 9:40)\n\nപേടിക്കുന്നത് ഇത്ര അടുത്തെത്തുമ്പോൾ, നബി ﷺ ചെയ്തതുപോലെ അല്ലാഹുവിൽ ഭരമേൽപ്പിക്കൂ.\n\nപേടി തോന്നുന്ന ദിവസത്തിനായി ഇത് സേവ് ചെയ്യൂ. ആവശ്യമുള്ളവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #hadith #islamicreminder",
+   "yt_en_title": "“Do Not Grieve; Allah Is With Us” | The Cave of Thawr, Qur'an 9:40 #Shorts",
+   "yt_ml_title": "ദുഃഖിക്കേണ്ട, അല്ലാഹു നമ്മുടെ കൂടെയുണ്ട് | ഖുർആൻ 9:40 | Malayalam #Shorts",
+   "yt_en_description": "One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said? 🤍\n\nDuring the Hijrah, the Prophet ﷺ and Abu Bakr hid in the cave of Thawr. Abu Bakr said: “If any of them should look under his feet, he would see us.” He said: “O Abu Bakr! What do you think of two (persons) the third of whom is Allah?” (Sahih al-Bukhari 3653)\n\nThe Qur'an keeps his words: “…when he said to his companion, ‘Do not grieve; indeed Allāh is with us.’ And Allāh sent down His tranquility upon him and supported him with soldiers [i.e., angels] you did not see…” (Qur'an 9:40; the cave of Thawr per Tafsir Ibn Kathir)\n\nWhen what you fear is this close, trust Allah the way he did.\n\nSave this for the day you're afraid, and send it to someone who is.\n\n#islamicreminder #quran #hadith #tawakkul #sunnah #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ഒന്ന് താഴേക്ക് നോക്കിയാൽ ശത്രുക്കൾ അവരെ കണ്ടെത്തുമായിരുന്നു. അപ്പോൾ നബി ﷺ എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ? 🤍\n\nഹിജ്റ വേളയിൽ നബി ﷺയും അബൂബക്കറും (റ) സൗർ ഗുഹയിൽ ഒളിച്ചിരിക്കുകയായിരുന്നു. അബൂബക്കർ (റ) പറഞ്ഞു: “അവരിൽ ആരെങ്കിലും കാൽക്കീഴിലേക്ക് നോക്കിയാൽ നമ്മളെ കാണും.” നബി ﷺ പറഞ്ഞു: “അബൂബക്കറേ, അല്ലാഹു മൂന്നാമനായുള്ള രണ്ടുപേരെക്കുറിച്ച് താങ്കൾ എന്ത് കരുതുന്നു?” (സ്വഹീഹുൽ ബുഖാരി 3653)\n\nആ വാക്കുകൾ ഖുർആനിലുണ്ട്: “അദ്ദേഹം തന്‍റെ കൂട്ടുകാരനോട്‌, ദുഃഖിക്കേണ്ട. തീര്‍ച്ചയായും അല്ലാഹു നമ്മുടെ കൂടെയുണ്ട് എന്ന് പറയുന്ന സന്ദര്‍ഭം. അപ്പോള്‍ അല്ലാഹു തന്‍റെ വകയായുള്ള സമാധാനം അദ്ദേഹത്തിന് ഇറക്കികൊടുക്കുകയും, നിങ്ങള്‍ കാണാത്ത സൈന്യങ്ങളെക്കൊണ്ട് അദ്ദേഹത്തിന് പിന്‍ബലം നല്‍കുകയും…” (ഖുർആൻ 9:40)\n\nപേടിക്കുന്നത് ഇത്ര അടുത്തെത്തുമ്പോൾ, നബി ﷺ ചെയ്തതുപോലെ അല്ലാഹുവിൽ ഭരമേൽപ്പിക്കൂ.\n\nപേടി തോന്നുന്ന ദിവസത്തിനായി ഇത് സേവ് ചെയ്യൂ. ആവശ്യമുള്ളവർക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #hadith #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "quran",
+    "Quran 9:40",
+    "hijrah",
+    "cave of thawr",
+    "tawakkul",
+    "hadith",
+    "islamic reminder"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "ഖുർആൻ",
+    "ഹിജ്റ",
+    "ഇസ്ലാം",
+    "Quran 9:40",
+    "islamic reminder malayalam",
+    "തവക്കുൽ"
+   ]
   }
  ],
  "learnings": [
@@ -2601,6 +2698,10 @@
   {
    "date": "2026-12-19",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 18 Dec EN (Adam vs Iblis; question-to-viewer hook, 45.6s spoken) at ~20h: 2 views/1 reach - undistributed, the first EN miss since 11 Dec (7 views). It was the first day EN was posted second (ML 08:08Z, EN 08:09Z); the 11th's miss had EN first, so order is a suspect, not a proven cause. The 18th's hook test is therefore unreadable (no audience). ML 18 Dec distributed: 138 views/130 reach, 9.0s watch (ML now distributed on 4 of the last 5: 15/16/18, not 17). 17 Dec EN settled at 128 views/11.0s watch/3 saves. Apply today (keep one test variable, the hook): 3rd run of the question-to-viewer hook ('The Prophet ﷺ made one dua more than any other. Do you know which one?'), and restore EN-first posting (~08:05Z, IG ML right after) so the result is comparable with the 17th; trimmed spoken length to EN 43.7s / ML 41.1s (from 53.6/52.6 on the first draft). Rotation: dua_adhkar (Tirmidhi 3522 + Qur'an 3:8). Orus, card_hold false. YT addendum (08:10Z after quota reset): 18 Dec EN Short 691 views at ~24h (inside the 680-1020 band), ML 842 - so the Adam/Iblis EN reel held up on YouTube; its IG miss (2 views) was distribution, not content, which supports testing EN-first order. 17 Dec EN now 952, ML 1456; 15 Dec ML 1605; 16 Dec EN still 165, 13 Dec EN 76 (the two weak EN hooks)."
+  },
+  {
+   "date": "2026-12-20",
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 19 Dec EN (Tirmidhi 3522; 3rd run of the question-to-viewer hook, EN posted first again at 08:06Z) at ~20h: 293 views/252 reach, 8.4s avg watch, 2 saves, 15 interactions - the 2nd-highest EN reach ever (8 Dec 346) and well above the 106-136 floor, after the 18th's EN got 2 views when posted second. So restoring EN-first coincided with the best EN distribution in 11 days; watch 8.4s is mid-band (17th 11.0s). Hook shape (question to the viewer) now 3/3 readable runs with watch >= 8.4s vs 4.2-4.5s for the narrative/quote hooks. ML IG 19 Dec: 0 views/0 reach (posted 08:08Z, 2 min after EN) - undistributed, like the 17th (0, 1 min after EN); ML distributed on 12/15/16/18 and not on 13/14/17/19 with no clear link to order or gap (12th and 15th were also posted ~1 min after EN), so still account-level; Adhil should check Account Status in the IG app. Apply today: change nothing (replicate to confirm the 19th: EN first ~08:05Z, ML right after, question-to-viewer hook 'One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said?', ~44s spoken, Orus, card_hold false); only the topic changes (rotation ayah: Qur'an 9:40 + Bukhari 3653). YT addendum pending after the quota reset."
   }
  ]
 }
