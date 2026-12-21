@@ -1354,9 +1354,9 @@
      "ml_views": 1196
     },
     "yt_views": {
-     "en": 147,
-     "ml": 1218,
-     "checked": "2026-12-16 08:08Z"
+     "en": 148,
+     "ml": 1222,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 148,
@@ -1453,9 +1453,9 @@
     "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
-     "en": 370,
-     "ml": 686,
-     "checked": "2026-12-16 08:08Z"
+     "en": 371,
+     "ml": 688,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 371,
@@ -1550,9 +1550,9 @@
      "ml_views": 1051
     },
     "yt_views": {
-     "en": 1016,
-     "ml": 1099,
-     "checked": "2026-12-16 08:08Z"
+     "en": 1019,
+     "ml": 1102,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 1019,
@@ -1647,9 +1647,9 @@
      "ml_views": 964
     },
     "yt_views": {
-     "en": 682,
-     "ml": 983,
-     "checked": "2026-12-16 08:08Z"
+     "en": 685,
+     "ml": 991,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 684,
@@ -1740,9 +1740,9 @@
     },
     "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
-     "en": 892,
-     "ml": 3636,
-     "checked": "2026-12-16 08:08Z"
+     "en": 894,
+     "ml": 3685,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 894,
@@ -1833,9 +1833,9 @@
      "interactions": 6
     },
     "yt_views": {
-     "en": 943,
-     "ml": 1270,
-     "checked": "2026-12-16 08:08Z"
+     "en": 945,
+     "ml": 1277,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 945,
@@ -1925,9 +1925,9 @@
      "interactions": 0
     },
     "yt_views": {
-     "en": 73,
-     "ml": 1086,
-     "checked": "2026-12-16 08:08Z"
+     "en": 76,
+     "ml": 1102,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 76,
@@ -2018,9 +2018,9 @@
      "interactions": 0
     },
     "yt_views": {
-     "en": 761,
-     "ml": 1071,
-     "checked": "2026-12-16 08:08Z"
+     "en": 796,
+     "ml": 1081,
+     "checked": "2026-12-21 08:12Z"
     },
     "yt_views_12-18": {
      "en": 796,
@@ -2111,9 +2111,9 @@
     },
     "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
-     "en": 752,
-     "ml": 1156,
-     "checked": "2026-12-16 08:08Z"
+     "en": 911,
+     "ml": 1617,
+     "checked": "2026-12-21 08:12Z"
     },
     "en_refresh_12-17": {
      "views": 112,
@@ -2213,9 +2213,9 @@
     },
     "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
-     "en": 124,
-     "ml": 911,
-     "checked": "2026-12-17 08:13Z"
+     "en": 165,
+     "ml": 1060,
+     "checked": "2026-12-21 08:12Z"
     },
     "en_refresh_12-18": {
      "views": 81,
@@ -2309,9 +2309,9 @@
     },
     "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
-     "en": 912,
-     "ml": 1204,
-     "checked": "2026-12-18 08:12Z"
+     "en": 968,
+     "ml": 1477,
+     "checked": "2026-12-21 08:12Z"
     }
    }
   },
@@ -2397,9 +2397,9 @@
     },
     "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
-     "en": 691,
-     "ml": 842,
-     "checked": "2026-12-19 08:10Z"
+     "en": 748,
+     "ml": 1017,
+     "checked": "2026-12-21 08:12Z"
     }
    }
   },
@@ -2481,7 +2481,12 @@
      "interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "yt_views": {
+     "en": 66,
+     "ml": 1276,
+     "checked": "2026-12-21 08:12Z"
+    }
    }
   },
   {
@@ -2562,6 +2567,11 @@
      "shares": 0,
      "interactions": 7,
      "avg_watch_ms": 4738
+    },
+    "yt_views": {
+     "en": 364,
+     "ml": 845,
+     "checked": "2026-12-21 08:12Z"
     }
    }
   },
@@ -2592,7 +2602,7 @@
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-21/ibadah-daily.mp4",
     "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-21/ibadah-malayalam.mp4"
    },
-   "status": "rendered and pushed; publishing at ~08:05Z",
+   "status": "published: IG EN 08:05:58Z, IG ML 08:07:39Z, YT EN+ML ~08:11Z",
    "caption_en": "The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was? 🤍\n\n‘Abdullah ibn ‘Umar said: “Allah's Messenger ﷺ took hold of my shoulder and said, ‘Be in this world as if you were a stranger or a traveler.’” (Sahih al-Bukhari 6416)\n\nAnd Ibn ‘Umar used to say: “If you survive till the evening, do not expect to be alive in the morning; if you survive till the morning, do not expect to be alive in the evening; take from your health for your sickness, and (take) from your life for your death.” (same narration)\n\nThe good you meant to do, do it today. This world is the road, not the home.\n\nSave this, and send it to someone you'd want beside you on the road.\n\n#islamicreminder #hadith #sunnah #dunya #akhirah #islam",
    "caption_ml": "നബി ﷺ ഒരാളുടെ ചുമലിൽ പിടിച്ച്, ജീവിക്കാൻ ഒരൊറ്റ വാചകം പറഞ്ഞുകൊടുത്തു. അത് എന്താണെന്ന് അറിയാമോ? 🤍\n\nഅബ്ദുല്ലാഹിബ്നു ഉമർ (റ) പറയുന്നു: അല്ലാഹുവിന്റെ റസൂൽ ﷺ എന്റെ ചുമലിൽ പിടിച്ചുകൊണ്ട് പറഞ്ഞു: “ദുനിയാവിൽ നീ ഒരു പരദേശിയെപ്പോലെയോ വഴിയാത്രക്കാരനെപ്പോലെയോ ആവുക.” (സ്വഹീഹുൽ ബുഖാരി 6416)\n\nഇബ്നു ഉമർ (റ) ഇങ്ങനെ പറയാറുണ്ടായിരുന്നു: “വൈകുന്നേരമായാൽ നീ രാവിലെയെ കാത്തിരിക്കരുത്. രാവിലെയായാൽ വൈകുന്നേരത്തെയും കാത്തിരിക്കരുത്. നിന്റെ ആരോഗ്യത്തിൽ നിന്ന് രോഗത്തിനു വേണ്ടിയും, ജീവിതത്തിൽ നിന്ന് മരണത്തിനു വേണ്ടിയും എടുത്തുവെക്കുക.”\n\nചെയ്യാൻ ഉദ്ദേശിച്ച നന്മ ഇന്നുതന്നെ ചെയ്യൂ. ഈ ലോകം ഒരു വഴിയാണ്, വീടല്ല.\n\nഇത് സേവ് ചെയ്യൂ. ഈ വഴിയിൽ കൂടെ വേണമെന്ന് നിങ്ങൾ ആഗ്രഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #islamicreminder",
    "yt_en_title": "“Be in This World as a Stranger or a Traveler” | Sahih al-Bukhari 6416 #Shorts",
@@ -2616,7 +2626,16 @@
     "islamic reminder malayalam",
     "ദുനിയാവ്",
     "sunnah"
-   ]
+   ],
+   "en_media_id": "18007948896012141",
+   "en_url": "https://www.instagram.com/reel/DhNAg38Aq_W/",
+   "posted_utc_en": "2026-12-21T08:05:58Z",
+   "ml_media_id": "18180243310457217",
+   "ml_url": "https://www.instagram.com/reel/DhNApxKhz3i/",
+   "posted_utc_ml": "2026-12-21T08:07:39Z",
+   "yt_en_id": "dhVsKJ8OkEc",
+   "yt_ml_id": "cXYgFsvxJI4",
+   "posted_utc_yt": "2026-12-21 ~08:11Z"
   }
  ],
  "learnings": [
@@ -2786,7 +2805,7 @@
   },
   {
    "date": "2026-12-21",
-   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 20 Dec EN (Qur'an 9:40 + Bukhari 3653; 4th run of the question-to-viewer hook, but posted 08:41Z instead of ~08:05Z and with the new one-take voice) at ~19h: 140 views/124 reach, 9.0s avg watch, 2 saves - back on the 106-136 EN floor after the 19th's 268 reach (now settled at 311 views/268 reach/8.4s/3 saves). Watch 9.0s keeps the question-to-viewer hook in its band (5 readable runs, all >= 8.4s vs 4.2-4.8s for narrative/quote hooks), so the hook is settled; what moves EN reach is still unexplained (19th high, 17th/20th floor). ML IG 20 Dec distributed (150 views/140 reach) but only 4.7s watch (ML 18th 9.0s); ML distribution pattern since 12 Dec: on 12/15/16/18/20, off 13/14/17/19 - it now alternates almost day by day, independent of order or gap. Apply today (one variable): undo the timing change - post EN first at ~08:05Z, ML right after, YT after the quota reset - keeping the one-take voice and the question-to-viewer hook ('The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was?'), so the 20th's dip can be pinned on timing or not. Rotation: hadith (Sahih al-Bukhari 6416). Spoken EN ~41s, ML ~44s; Orus, card_hold false."
+   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 20 Dec EN (Qur'an 9:40 + Bukhari 3653; 4th run of the question-to-viewer hook, but posted 08:41Z instead of ~08:05Z and with the new one-take voice) at ~19h: 140 views/124 reach, 9.0s avg watch, 2 saves - back on the 106-136 EN floor after the 19th's 268 reach (now settled at 311 views/268 reach/8.4s/3 saves). Watch 9.0s keeps the question-to-viewer hook in its band (5 readable runs, all >= 8.4s vs 4.2-4.8s for narrative/quote hooks), so the hook is settled; what moves EN reach is still unexplained (19th high, 17th/20th floor). ML IG 20 Dec distributed (150 views/140 reach) but only 4.7s watch (ML 18th 9.0s); ML distribution pattern since 12 Dec: on 12/15/16/18/20, off 13/14/17/19 - it now alternates almost day by day, independent of order or gap. Apply today (one variable): undo the timing change - post EN first at ~08:05Z, ML right after, YT after the quota reset - keeping the one-take voice and the question-to-viewer hook ('The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was?'), so the 20th's dip can be pinned on timing or not. Rotation: hadith (Sahih al-Bukhari 6416). Spoken EN ~41s, ML ~44s; Orus, card_hold false. YT addendum (08:12Z after quota reset): 20 Dec EN Short 364 views at ~23h (above the 19th's 66, but under the 680-1020 EN band), ML 845 (in band); 19 Dec EN stuck at 66 while 19 Dec ML is 1276, so EN YT has now dipped on 3 of the last 8 days (13th 76, 16th 165, 19th 66) with no shared hook or topic. 18 Dec EN 1017, ML 748; 17 Dec EN 968, ML 1477; 11 Dec ML 3685 still the top Short."
   }
  ]
 }
