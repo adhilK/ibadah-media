@@ -1335,7 +1335,7 @@
      "saved": 4,
      "shares": 1,
      "likes": 7,
-     "avg_watch_ms": 8400,
+     "avg_watch_ms": 8434,
      "interactions": 12
     },
     "ml": {
@@ -1347,7 +1347,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 146,
@@ -1434,7 +1434,7 @@
      "saved": 11,
      "shares": 4,
      "likes": 14,
-     "avg_watch_ms": 13900,
+     "avg_watch_ms": 13888,
      "interactions": 29
     },
     "ml": {
@@ -1450,7 +1450,7 @@
      "en_views": 368,
      "ml_views": 650
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
      "en": 370,
@@ -1531,7 +1531,7 @@
      "saved": 5,
      "shares": 2,
      "likes": 9,
-     "avg_watch_ms": 8800,
+     "avg_watch_ms": 8839,
      "interactions": 16
     },
     "ml": {
@@ -1543,7 +1543,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 960,
@@ -1640,7 +1640,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 595,
@@ -1726,7 +1726,7 @@
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 800,
+     "avg_watch_ms": 844,
      "interactions": 0
     },
     "ml": {
@@ -1738,7 +1738,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 892,
      "ml": 3636,
@@ -1819,17 +1819,17 @@
      "saved": 2,
      "shares": 1,
      "likes": 10,
-     "avg_watch_ms": 11700,
+     "avg_watch_ms": 11695,
      "interactions": 14
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 165,
      "reach": 148,
      "saved": 1,
      "shares": 0,
      "likes": 4,
-     "avg_watch_ms": 7500,
+     "avg_watch_ms": 7497,
      "interactions": 6
     },
     "yt_views": {
@@ -1911,17 +1911,17 @@
      "saved": 0,
      "shares": 0,
      "likes": 4,
-     "avg_watch_ms": 8000,
+     "avg_watch_ms": 7988,
      "interactions": 4
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 2,
      "reach": 2,
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 600,
+     "avg_watch_ms": 550,
      "interactions": 0
     },
     "yt_views": {
@@ -2004,17 +2004,17 @@
      "saved": 3,
      "shares": 0,
      "likes": 8,
-     "avg_watch_ms": 10800,
+     "avg_watch_ms": 10794,
      "interactions": 12
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 5,
      "reach": 5,
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 11900,
+     "avg_watch_ms": 11878,
      "interactions": 0
     },
     "yt_views": {
@@ -2097,7 +2097,7 @@
      "saved": 0,
      "shares": 1,
      "likes": 3,
-     "avg_watch_ms": 4500,
+     "avg_watch_ms": 4533,
      "interactions": 5
     },
     "ml": {
@@ -2106,10 +2106,10 @@
      "saved": 2,
      "shares": 6,
      "likes": 7,
-     "avg_watch_ms": 9300,
+     "avg_watch_ms": 9261,
      "interactions": 15
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 752,
      "ml": 1156,
@@ -2199,7 +2199,7 @@
      "saved": 0,
      "shares": 0,
      "likes": 2,
-     "avg_watch_ms": 4800,
+     "avg_watch_ms": 4781,
      "interactions": 2
     },
     "ml": {
@@ -2208,10 +2208,10 @@
      "saved": 1,
      "shares": 1,
      "likes": 4,
-     "avg_watch_ms": 27300,
+     "avg_watch_ms": 27327,
      "interactions": 7
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 124,
      "ml": 911,
@@ -2295,7 +2295,7 @@
      "saved": 3,
      "shares": 0,
      "likes": 9,
-     "avg_watch_ms": 11000,
+     "avg_watch_ms": 10965,
      "interactions": 13
     },
     "ml": {
@@ -2307,7 +2307,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 912,
      "ml": 1204,
@@ -2378,12 +2378,12 @@
    "posted_utc_yt": "2026-12-18 08:10-08:11Z",
    "metrics": {
     "en": {
-     "views": 2,
+     "views": 3,
      "reach": 1,
      "saved": 0,
      "shares": 0,
      "likes": 0,
-     "avg_watch_ms": 43400,
+     "avg_watch_ms": 24792,
      "interactions": 0
     },
     "ml": {
@@ -2392,10 +2392,10 @@
      "saved": 0,
      "shares": 0,
      "likes": 6,
-     "avg_watch_ms": 9000,
+     "avg_watch_ms": 9015,
      "interactions": 6
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 691,
      "ml": 842,
@@ -2466,22 +2466,22 @@
    "posted_utc_yt": "2026-12-19 ~08:10Z",
    "metrics": {
     "en": {
-     "views": 293,
-     "reach": 252,
-     "saved": 2,
+     "views": 311,
+     "reach": 268,
+     "saved": 3,
      "shares": 0,
-     "interactions": 15,
-     "avg_watch_ms": 8400
+     "interactions": 16,
+     "avg_watch_ms": 8409
     },
     "ml": {
      "views": 0,
-     "reach": 0,
+     "reach": 1,
      "saved": 0,
      "shares": 0,
      "interactions": 0,
      "avg_watch_ms": 0
     },
-    "checked": "2026-12-20 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
    }
   },
   {
@@ -2544,7 +2544,79 @@
    "posted_utc_ml": "2026-12-20T08:41:40Z",
    "yt_en_id": "xja00JQT5MQ",
    "yt_ml_id": "6j7hiNW_VfE",
-   "posted_utc_yt": "2026-12-20 ~08:45Z"
+   "posted_utc_yt": "2026-12-20 ~08:45Z",
+   "metrics": {
+    "en": {
+     "views": 140,
+     "reach": 124,
+     "saved": 2,
+     "shares": 0,
+     "interactions": 6,
+     "avg_watch_ms": 9007
+    },
+    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "ml": {
+     "views": 150,
+     "reach": 140,
+     "saved": 1,
+     "shares": 0,
+     "interactions": 7,
+     "avg_watch_ms": 4738
+    }
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "type": "hadith",
+   "topic": "'Be in this world as if you were a stranger or a traveler' (Sahih al-Bukhari 6416): the Prophet ﷺ took hold of Ibn 'Umar's shoulder; Ibn 'Umar's own words after it: evening/morning, take from your health for your sickness and from your life for your death",
+   "rotation_note": "Rotation: hadith after the 20th's ayah. Bukhari 6416 / stranger / traveler never used before (grep of log/scripts). Last hadith: 17 Dec (Muslim 2664).",
+   "source": "Opened today: sunnah.com/bukhari:6416 (Book 81 Riqaq, In-book 81/5, USC-MSA 8/76/425; no grade shown, in Sahih al-Bukhari; English quoted: 'Allah's Messenger (ﷺ) took hold of my shoulder and said, \"Be in this world as if you were a stranger or a traveler.\"' and Ibn 'Umar's 'If you survive till the evening, do not expect to be alive in the morning, and if you survive till the morning, do not expect to be alive in the evening, and take from your health for your sickness, and (take) from your life for your death.'). dorar.net/hadith/sharh/7728: Bukhari 6416 صحيح (من أفراد البخاري); Arabic text used on cards; sharh: the stranger (قدم بلدا لا مسكن له فيه يؤويه) and the traveler, more detached, passes through towns without stopping, taking provision (يمر بالبلاد غير متوقف فيها) - basis of lines 4-5; Ibn 'Umar applied it by not delaying deeds. hadithunlocked.com/bukhari:6416 cross-check (Sound, Bukhari). Ibn 'Umar's words are labelled as his own on card and caption, never attributed to the Prophet ﷺ. 'Do it today. This world is the road, not the home' is our own reflection. Malayalam hadith text is a meaning translation. (sunnah.com/dorar.net via WebSearch+WebFetch; sunnah.com blocks direct curl with Cloudflare.)",
+   "hook": {
+    "en": "The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was?",
+    "ml": "നബി ﷺ ഒരാളുടെ ചുമലിൽ പിടിച്ച്, ജീവിക്കാൻ ഒരൊറ്റ വാചകം പറഞ്ഞുകൊടുത്തു. അത് എന്താണെന്ന് അറിയാമോ?"
+   },
+   "hook_style": "5th run of the question-to-viewer hook (held constant); posting time back to ~08:05Z EN-first (the one variable changed vs the 20th)",
+   "len_s": {
+    "en": 50.5,
+    "ml": 53.6
+   },
+   "spoken_s": {
+    "en": 44.6,
+    "ml": 48.0
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus rate 1.0, one take cut by DTW; ML ml-IN-Chirp3-HD-Orus rate 1.05, one take. Loudness -16.0/-16.2 LUFS. No speech-to-text here; names to listen for: Abdullah ibn Umar, Ibn Umar.",
+   "motion": "Theme 'gharib' (engine/themes/gharib.glsl): a desert road under the stars, the traveler only a small lantern glow (no people). NEW 'stop and listen' (the lantern halts and one gold ring opens on 'took hold of my shoulder'); NEW 'windows that aren't yours' (a town on the horizon lights its windows one by one while the lantern waits outside, on the stranger line); NEW 'fading footprints' (marks of light fade behind the moving lantern, traveler line); NEW 'turning sky' (dusk-night-dawn turns quickly over the road with a gold disc arcing, on Ibn 'Umar's evening/morning words); NEW 'hourglass' (gold sand running on the 'do it today' reflection); dawn on CTA/end card. Fix noted: clamp any position that grows with scene time (a NaN in the outgoing scene blacks out the whole crossfade).",
+   "visual_variant": "ML uses 'gharib_ml' (mirrored, emerald tint).",
+   "posting_plan": "IG EN ~08:05Z first, IG ML right after, then YT EN+ML after the 08:00Z quota reset.",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-21/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-21/ibadah-malayalam.mp4"
+   },
+   "status": "rendered and pushed; publishing at ~08:05Z",
+   "caption_en": "The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was? 🤍\n\n‘Abdullah ibn ‘Umar said: “Allah's Messenger ﷺ took hold of my shoulder and said, ‘Be in this world as if you were a stranger or a traveler.’” (Sahih al-Bukhari 6416)\n\nAnd Ibn ‘Umar used to say: “If you survive till the evening, do not expect to be alive in the morning; if you survive till the morning, do not expect to be alive in the evening; take from your health for your sickness, and (take) from your life for your death.” (same narration)\n\nThe good you meant to do, do it today. This world is the road, not the home.\n\nSave this, and send it to someone you'd want beside you on the road.\n\n#islamicreminder #hadith #sunnah #dunya #akhirah #islam",
+   "caption_ml": "നബി ﷺ ഒരാളുടെ ചുമലിൽ പിടിച്ച്, ജീവിക്കാൻ ഒരൊറ്റ വാചകം പറഞ്ഞുകൊടുത്തു. അത് എന്താണെന്ന് അറിയാമോ? 🤍\n\nഅബ്ദുല്ലാഹിബ്നു ഉമർ (റ) പറയുന്നു: അല്ലാഹുവിന്റെ റസൂൽ ﷺ എന്റെ ചുമലിൽ പിടിച്ചുകൊണ്ട് പറഞ്ഞു: “ദുനിയാവിൽ നീ ഒരു പരദേശിയെപ്പോലെയോ വഴിയാത്രക്കാരനെപ്പോലെയോ ആവുക.” (സ്വഹീഹുൽ ബുഖാരി 6416)\n\nഇബ്നു ഉമർ (റ) ഇങ്ങനെ പറയാറുണ്ടായിരുന്നു: “വൈകുന്നേരമായാൽ നീ രാവിലെയെ കാത്തിരിക്കരുത്. രാവിലെയായാൽ വൈകുന്നേരത്തെയും കാത്തിരിക്കരുത്. നിന്റെ ആരോഗ്യത്തിൽ നിന്ന് രോഗത്തിനു വേണ്ടിയും, ജീവിതത്തിൽ നിന്ന് മരണത്തിനു വേണ്ടിയും എടുത്തുവെക്കുക.”\n\nചെയ്യാൻ ഉദ്ദേശിച്ച നന്മ ഇന്നുതന്നെ ചെയ്യൂ. ഈ ലോകം ഒരു വഴിയാണ്, വീടല്ല.\n\nഇത് സേവ് ചെയ്യൂ. ഈ വഴിയിൽ കൂടെ വേണമെന്ന് നിങ്ങൾ ആഗ്രഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #islamicreminder",
+   "yt_en_title": "“Be in This World as a Stranger or a Traveler” | Sahih al-Bukhari 6416 #Shorts",
+   "yt_ml_title": "ദുനിയാവിൽ ഒരു പരദേശിയെപ്പോലെ ആവുക | ബുഖാരി 6416 | Malayalam #Shorts",
+   "yt_en_description": "The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was? 🤍\n\n‘Abdullah ibn ‘Umar said: “Allah's Messenger ﷺ took hold of my shoulder and said, ‘Be in this world as if you were a stranger or a traveler.’” (Sahih al-Bukhari 6416)\n\nAnd Ibn ‘Umar used to say: “If you survive till the evening, do not expect to be alive in the morning; if you survive till the morning, do not expect to be alive in the evening; take from your health for your sickness, and (take) from your life for your death.” (same narration)\n\nThe good you meant to do, do it today. This world is the road, not the home.\n\nSave this, and send it to someone you'd want beside you on the road.\n\n#islamicreminder #hadith #sunnah #dunya #akhirah #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ ഒരാളുടെ ചുമലിൽ പിടിച്ച്, ജീവിക്കാൻ ഒരൊറ്റ വാചകം പറഞ്ഞുകൊടുത്തു. അത് എന്താണെന്ന് അറിയാമോ? 🤍\n\nഅബ്ദുല്ലാഹിബ്നു ഉമർ (റ) പറയുന്നു: അല്ലാഹുവിന്റെ റസൂൽ ﷺ എന്റെ ചുമലിൽ പിടിച്ചുകൊണ്ട് പറഞ്ഞു: “ദുനിയാവിൽ നീ ഒരു പരദേശിയെപ്പോലെയോ വഴിയാത്രക്കാരനെപ്പോലെയോ ആവുക.” (സ്വഹീഹുൽ ബുഖാരി 6416)\n\nഇബ്നു ഉമർ (റ) ഇങ്ങനെ പറയാറുണ്ടായിരുന്നു: “വൈകുന്നേരമായാൽ നീ രാവിലെയെ കാത്തിരിക്കരുത്. രാവിലെയായാൽ വൈകുന്നേരത്തെയും കാത്തിരിക്കരുത്. നിന്റെ ആരോഗ്യത്തിൽ നിന്ന് രോഗത്തിനു വേണ്ടിയും, ജീവിതത്തിൽ നിന്ന് മരണത്തിനു വേണ്ടിയും എടുത്തുവെക്കുക.”\n\nചെയ്യാൻ ഉദ്ദേശിച്ച നന്മ ഇന്നുതന്നെ ചെയ്യൂ. ഈ ലോകം ഒരു വഴിയാണ്, വീടല്ല.\n\nഇത് സേവ് ചെയ്യൂ. ഈ വഴിയിൽ കൂടെ വേണമെന്ന് നിങ്ങൾ ആഗ്രഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #sunnah #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_tags_en": [
+    "hadith",
+    "Sahih Bukhari 6416",
+    "stranger or traveler",
+    "dunya",
+    "akhirah",
+    "islamic reminder",
+    "sunnah"
+   ],
+   "yt_tags_ml": [
+    "malayalam islamic",
+    "ഹദീസ്",
+    "ഇസ്ലാം",
+    "Bukhari 6416",
+    "islamic reminder malayalam",
+    "ദുനിയാവ്",
+    "sunnah"
+   ]
   }
  ],
  "learnings": [
@@ -2711,6 +2783,10 @@
   {
    "date": "2026-12-20",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 19 Dec EN (Tirmidhi 3522; 3rd run of the question-to-viewer hook, EN posted first again at 08:06Z) at ~20h: 293 views/252 reach, 8.4s avg watch, 2 saves, 15 interactions - the 2nd-highest EN reach ever (8 Dec 346) and well above the 106-136 floor, after the 18th's EN got 2 views when posted second. So restoring EN-first coincided with the best EN distribution in 11 days; watch 8.4s is mid-band (17th 11.0s). Hook shape (question to the viewer) now 3/3 readable runs with watch >= 8.4s vs 4.2-4.5s for the narrative/quote hooks. ML IG 19 Dec: 0 views/0 reach (posted 08:08Z, 2 min after EN) - undistributed, like the 17th (0, 1 min after EN); ML distributed on 12/15/16/18 and not on 13/14/17/19 with no clear link to order or gap (12th and 15th were also posted ~1 min after EN), so still account-level; Adhil should check Account Status in the IG app. Apply today: change nothing (replicate to confirm the 19th: EN first ~08:05Z, ML right after, question-to-viewer hook 'One glance down, and his enemies would have found them. Do you know what the Prophet ﷺ said?', ~44s spoken, Orus, card_hold false); only the topic changes (rotation ayah: Qur'an 9:40 + Bukhari 3653). YT addendum pending after the quota reset. YT addendum (08:45Z): 19 Dec EN Short only 60 views at ~24h (the 3rd EN YT dip after the 13th's 73 and 16th's 124) while 19 Dec ML had 1190 - on IG the same EN reel had its 2nd-best reach (252), so the platforms disagree on the 19th. Posting slipped to 08:41Z today because Adhil asked for the voice to be re-done (one-take voicing), so today's result mixes a timing change (+36 min) and a voice change."
+  },
+  {
+   "date": "2026-12-21",
+   "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 20 Dec EN (Qur'an 9:40 + Bukhari 3653; 4th run of the question-to-viewer hook, but posted 08:41Z instead of ~08:05Z and with the new one-take voice) at ~19h: 140 views/124 reach, 9.0s avg watch, 2 saves - back on the 106-136 EN floor after the 19th's 268 reach (now settled at 311 views/268 reach/8.4s/3 saves). Watch 9.0s keeps the question-to-viewer hook in its band (5 readable runs, all >= 8.4s vs 4.2-4.8s for narrative/quote hooks), so the hook is settled; what moves EN reach is still unexplained (19th high, 17th/20th floor). ML IG 20 Dec distributed (150 views/140 reach) but only 4.7s watch (ML 18th 9.0s); ML distribution pattern since 12 Dec: on 12/15/16/18/20, off 13/14/17/19 - it now alternates almost day by day, independent of order or gap. Apply today (one variable): undo the timing change - post EN first at ~08:05Z, ML right after, YT after the quota reset - keeping the one-take voice and the question-to-viewer hook ('The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was?'), so the 20th's dip can be pinned on timing or not. Rotation: hadith (Sahih al-Bukhari 6416). Spoken EN ~41s, ML ~44s; Orus, card_hold false."
   }
  ]
 }
