@@ -196,7 +196,16 @@ def one_take(S, lang, voice, seg):
     full = " ".join(t.strip() for t in lines)
     ck = cache / ("take_" + hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{full}".encode()).hexdigest() + ".wav")
     if not ck.exists():  # plain text, no pause markup: Adhil preferred this take's flow (voice "B", 2026-12-20)
-        _tts(full, lang, voice, str(ck))
+        # Chirp 3 HD varies per request. Adhil (2026-12-21) heard the fast, tightly paced takes as robotic; his
+        # "voice B" ran ~3.0 words/s with ~25 % pauses. Record a few takes and keep the one closest to that.
+        words = len(full.split()); best = None
+        for k in range(4 if lang == "en" else 1):
+            tk = seg / f"cand_{k}.wav"; _tts(full, lang, voice, str(tk)); n = dur(tk)
+            ps = sum(b - a for a, b in silences(tk, -34, 0.12)) / n; wps = words / n
+            score = abs(wps - 3.0) + max(0.0, 0.24 - ps) * 4
+            print(f"take {k}: {wps:.2f} words/s, pauses {ps:.0%}, score {score:.2f}", flush=True)
+            if best is None or score < best[0]: best = (score, tk)
+        shutil.copy(best[1], ck)
     refs = []  # each line voiced alone too, only as an alignment reference (DTW) for where to cut the one take
     for i, t in enumerate(lines):
         r = seg / f"ref_{i:02d}.wav"; tts(t, lang, voice, str(r)); refs.append(r)
