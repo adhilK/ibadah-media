@@ -164,10 +164,10 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp}
     F3.worker.position.set(lerp(12, 1.6, back) + leave * 14, 0, 4.2); F3.worker.rotation.y = leave > 0 ? Math.PI / 2 : -Math.PI / 2; W.pose(F3.worker, {walk: (back > 0 && back < 1) || (leave > 0 && leave < 1) ? 1 : 0, ph: t * 5});
     W.pose(F3.owner, {dua: sm((t - l15.start - 2.5) / .6) * .6 * (1 - leave)});
     const up = t < l14.start ? 0 : sm((t - l14.start) / 4) * (1 - sm((t - l15.start) / 1.5) * .7);
-    camAt(V3(o.x + lerp(2.5, 6, up), lerp(3.4, 10, up), o.z + lerp(20, 22, up)), V3(o.x + 2.5, 1.2, o.z + lerp(3.5, -6, up))); W.light('day', 'day', 0, 60); POST.focus = 0; POST.cInf = lerp(9, 4, up) }
+    camAt(V3(o.x + lerp(2.2, 6, up), lerp(3.6, 10, up), o.z + lerp(23, 24, up)), V3(o.x + 2.2, 1.2, o.z + lerp(3.5, -6, up))); W.light('day', 'day', 0, 60); POST.focus = 0; POST.cInf = lerp(9, 4, up) }
   else if (id === 19) { show('ext'); const rk = sm(ts / 2); BOULDER.position.copy(ROLL_TO().add(V3(rk * 7, 0, rk * 1.5))); BOULDER.rotation.set(0, 0, -rk * 3);
     MEN.forEach(m => m.visible = true); walkMen(t, sc[19][0] + 1.2, V3(0, 0, M.z - 1), V3(0, 0, M.z + 9), 5);
-    camAt(V3(-6, 2.8, M.z + 17), V3(0, 2.2, M.z + 2)); W.light('dusk', 'dawn', sm(ts / 3), 160); setMotes(V3(0, 0, M.z + 2), t, .6, 6, 6, true); POST.focus = 13; POST.cInf = 6 }
+    camAt(V3(-5, 3.0, M.z + 20), V3(.8, 2.0, M.z + 3)); W.light('dusk', 'dawn', sm(ts / 3), 160); setMotes(V3(0, 0, M.z + 2), t, .6, 6, 6, true); POST.focus = 13; POST.cInf = 6 }
   else { show('ext'); BOULDER.position.copy(ROLL_TO().add(V3(7, 0, 1.5))); MEN.forEach(m => m.visible = true); walkMen(t, sc[19][0] + 1.2, V3(0, 0, M.z - 1), V3(0, 0, M.z + 9), 5);
     const k = sm(ts / 12); camAt(V3(lerp(9, 13, k), lerp(3.2, 4.6, k), M.z + lerp(26, 33, k)), V3(0, 3.2, M.z + 4)); W.light('dawn', 'dawn', 0, 150); setFlies(V3(0, 0, M.z + 18), t, .8); POST.focus = 26; POST.cInf = 3 } };
 const _frame = S.frame;
