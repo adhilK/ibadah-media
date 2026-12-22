@@ -1,0 +1,98 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "safinah",
+ "end_bg": 21,
+ "endcard": "Save this dua for when you don't understand",
+ "save": {
+  "ar": "رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ\nمَا لَيْسَ لِى بِهِۦ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِى\nوَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَـٰسِرِينَ",
+  "tr": "“My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.”",
+  "ref": "Qur'an 11 : 47"
+ },
+ "lines": [
+  {
+   "say": "A prophet called out to his own son to come aboard, and his son said no. Do you know what that prophet said to Allah afterwards?",
+   "cap": "A prophet called out to his own son to come aboard, and his son said no. Do you know what that prophet said to Allah afterwards?",
+   "bg": 10
+  },
+  {
+   "say": "For nine hundred and fifty years, the Prophet Nuh, Noah, called his people to Allah. Only a few believed.",
+   "cap": "For 950 years, Prophet Nuh (Noah) called his people to Allah. Only a few believed.",
+   "bg": 11
+  },
+  {
+   "say": "Allah told him to build a ship. And whenever the leaders of his people passed by, they mocked him.",
+   "cap": "Allah told him to build a ship. And whenever the leaders of his people passed by, they mocked him.",
+   "bg": 12
+  },
+  {
+   "say": "Then the flood came. The ship sailed through waves like mountains, and Nuh called to his son, who was standing apart:",
+   "cap": "Then the flood came. The ship sailed through waves like mountains, and Nuh called to his son, who was apart:",
+   "bg": 13
+  },
+  {
+   "say": "O my son, come aboard with us, and be not with the disbelievers.",
+   "scene": "v1",
+   "cap": "“O my son, come aboard with us and be not with the disbelievers.”",
+   "bg": 14
+  },
+  {
+   "say": "His son said: I will take refuge on a mountain to protect me from the water.",
+   "cap": "His son said: “I will take refuge on a mountain to protect me from the water.”",
+   "bg": 15
+  },
+  {
+   "say": "Nuh said: There is no protector today from the decree of Allah, except for whom He gives mercy. And the waves came between them.",
+   "cap": "Nuh said: “There is no protector today from the decree of Allah, except for whom He gives mercy.” And the waves came between them.",
+   "bg": 15
+  },
+  {
+   "say": "Later, Nuh called to his Lord: My Lord, my son is of my family, and Your promise is true.",
+   "cap": "Nuh called to his Lord: “My Lord, indeed my son is of my family; and indeed, Your promise is true.”",
+   "bg": 16
+  },
+  {
+   "say": "Allah answered: he is not of your family. His deeds were not righteous. The promise was to save those of his family who believed.",
+   "cap": "“O Noah, indeed he is not of your family; indeed, he is [one whose] work was other than righteous.” The promise was to save the believers of his family.",
+   "bg": 17
+  },
+  {
+   "say": "And Nuh said: My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.",
+   "scene": "v2",
+   "cap": "“My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.”",
+   "bg": 18
+  },
+  {
+   "say": "Then the water subsided, the ship came to rest on the mountain, and it was said: O Nuh, disembark in security from Us, and blessings upon you.",
+   "cap": "The water subsided, the ship came to rest on al-Judi, and it was said: “O Noah, disembark in security from Us and blessings upon you.”",
+   "bg": 19
+  },
+  {
+   "say": "Even a prophet's love could not save a son who turned away. And when Nuh did not understand, he did not argue. He asked for forgiveness.",
+   "cap": "Even a prophet's love could not save a son who turned away. And when Nuh did not understand, he did not argue. He asked for forgiveness.",
+   "bg": 20
+  },
+  {
+   "say": "Save this, and send it to someone you want beside you on the ark.",
+   "cap": "Save this, and send it to someone you want beside you on the ark 🤍",
+   "pause": 0.3,
+   "bg": 21
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "يَـٰبُنَىَّ ٱرْكَب مَّعَنَا\nوَلَا تَكُن مَّعَ ٱلْكَـٰفِرِينَ",
+   "tr": "“O my son, come aboard with us and be not with the disbelievers.”",
+   "ref": "Qur'an 11 : 42"
+  },
+  "v2": {
+   "ar": "رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ\nمَا لَيْسَ لِى بِهِۦ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِى\nوَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَـٰسِرِينَ",
+   "tr": "“My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.”",
+   "ref": "Qur'an 11 : 47"
+  }
+ },
+ "card_hold": false
+}
