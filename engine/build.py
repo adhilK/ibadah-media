@@ -12,10 +12,12 @@ sys.path.insert(0, str(ROOT))
 VOICES = {  # override per script with "voice"
     # Adhil, 2026-12-02: Orus for both languages (Google Chirp 3 HD, free tier). English Arabic phrases are spoken by
     # the same speaker in ar-XA (see _mixed). Old English voice, if ever needed: {"engine": "kokoro", "name": "am_michael"}
-    "en": {"engine": "google", "languageCode": "en-US", "name": "en-US-Chirp3-HD-Orus", "rate": 1.0},
+    # Adhil, 2026-12-22: English = Indian-English Orus (en-IN) - it says "sallallahu alaihi wasallam" and Arabic names
+    # naturally inline; en-US Orus + an ar-XA splice sounded "sooo wrong". Was en-US-Chirp3-HD-Orus.
+    "en": {"engine": "google", "languageCode": "en-IN", "name": "en-IN-Chirp3-HD-Orus", "rate": 1.0},
     "ml": {"languageCode": "ml-IN", "name": "ml-IN-Chirp3-HD-Orus"},
 }
-FALLBACK = {"en": "en-US-Neural2-D", "ml": "ml-IN-Wavenet-D", "ar": "ar-XA-Wavenet-B"}
+FALLBACK = {"en": "en-IN-Wavenet-B", "ml": "ml-IN-Wavenet-D", "ar": "ar-XA-Wavenet-B"}
 # Arabic dhikr/dua phrases inside English lines are spoken by a native Arabic voice (Adhil, 2026-11-30: Kokoro
 # mangled SubhanAllah/Alhamdulillah). Same free Chirp 3 HD tier as Malayalam. Never used for Qur'an recitation.
 AR_VOICE = {"languageCode": "ar-XA", "name": "ar-XA-Chirp3-HD-Orus", "rate": 0.9}
