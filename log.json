@@ -1450,7 +1450,7 @@
      "en_views": 368,
      "ml_views": 650
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt_views": {
      "en": 371,
@@ -1543,7 +1543,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 960,
@@ -1640,7 +1640,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml_note": "0-1 views, 0 likes: not distributed",
     "yt": {
      "en_views": 595,
@@ -1738,7 +1738,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 894,
      "ml": 3685,
@@ -1822,7 +1822,7 @@
      "avg_watch_ms": 11695,
      "interactions": 14
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 165,
      "reach": 148,
@@ -1914,7 +1914,7 @@
      "avg_watch_ms": 7988,
      "interactions": 4
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 2,
      "reach": 2,
@@ -2007,7 +2007,7 @@
      "avg_watch_ms": 10794,
      "interactions": 12
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
      "views": 5,
      "reach": 5,
@@ -2109,7 +2109,7 @@
      "avg_watch_ms": 9261,
      "interactions": 15
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 911,
      "ml": 1617,
@@ -2211,7 +2211,7 @@
      "avg_watch_ms": 27327,
      "interactions": 7
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 165,
      "ml": 1060,
@@ -2290,12 +2290,12 @@
    "posted_utc_yt": "2026-12-17 ~08:12Z",
    "metrics": {
     "en": {
-     "views": 128,
-     "reach": 108,
+     "views": 129,
+     "reach": 109,
      "saved": 3,
      "shares": 0,
      "likes": 9,
-     "avg_watch_ms": 10965,
+     "avg_watch_ms": 10896,
      "interactions": 13
     },
     "ml": {
@@ -2307,7 +2307,7 @@
      "avg_watch_ms": 0,
      "interactions": 0
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 968,
      "ml": 1477,
@@ -2395,7 +2395,7 @@
      "avg_watch_ms": 9015,
      "interactions": 6
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 748,
      "ml": 1017,
@@ -2466,12 +2466,13 @@
    "posted_utc_yt": "2026-12-19 ~08:10Z",
    "metrics": {
     "en": {
-     "views": 311,
+     "views": 312,
      "reach": 268,
      "saved": 3,
      "shares": 0,
      "interactions": 16,
-     "avg_watch_ms": 8409
+     "avg_watch_ms": 8384,
+     "likes": 13
     },
     "ml": {
      "views": 0,
@@ -2479,9 +2480,10 @@
      "saved": 0,
      "shares": 0,
      "interactions": 0,
-     "avg_watch_ms": 0
+     "avg_watch_ms": 0,
+     "likes": 0
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 66,
      "ml": 1276,
@@ -2557,16 +2559,18 @@
      "saved": 2,
      "shares": 0,
      "interactions": 6,
-     "avg_watch_ms": 9007
+     "avg_watch_ms": 9007,
+     "likes": 4
     },
-    "checked": "2026-12-21 ~03:45Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
-     "views": 150,
-     "reach": 140,
+     "views": 152,
+     "reach": 142,
      "saved": 1,
      "shares": 0,
      "interactions": 7,
-     "avg_watch_ms": 4738
+     "avg_watch_ms": 4880,
+     "likes": 6
     },
     "yt_views": {
      "en": 364,
@@ -2635,7 +2639,82 @@
    "posted_utc_ml": "2026-12-21T08:07:39Z",
    "yt_en_id": "dhVsKJ8OkEc",
    "yt_ml_id": "cXYgFsvxJI4",
-   "posted_utc_yt": "2026-12-21 ~08:11Z"
+   "posted_utc_yt": "2026-12-21 ~08:11Z",
+   "metrics": {
+    "en": {
+     "views": 324,
+     "reach": 291,
+     "saved": 2,
+     "shares": 9,
+     "likes": 19,
+     "interactions": 31,
+     "avg_watch_ms": 7015
+    },
+    "ml": {
+     "views": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "interactions": 0,
+     "avg_watch_ms": 0
+    },
+    "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "type": "prophet_story",
+   "topic": "Nuh and his son: 950 years of calling (29:14), building the ship and the mockery (11:37-38), 'O my son, come aboard with us' (11:42), 'I will take refuge on a mountain' / 'no protector today from the decree of Allah except for whom He gives mercy' / the waves came between them (11:43), Nuh's plea 'my son is of my family' (11:45), 'he is not of your family' (11:46, Ibn Kathir: the promise was for the believers of his family), Nuh's dua 'My Lord, I seek refuge in You from asking that of which I have no knowledge...' (11:47), the ship rests on al-Judi and 'disembark in security from Us' (11:44, 11:48)",
+   "rotation_note": "Rotation: prophet_story after the 21st's hadith. Nuh / Surah Hud 11:36-48 / 29:14 never used before (grep of log/scripts). Last prophet_story: 18 Dec (Adam).",
+   "source": "Opened today: api.quran.com v4 verses 11:36-48 and 29:14 (text_uthmani, Saheeh International id 20, Malayalam Cheriyamundam/Parappoor id 37) - all translations on screen copied exactly. api.quran.com tafsir Ibn Kathir (id 169) on 11:40-43 ('only a very small number believed, even after the long period ... nine hundred and fifty years'), 11:45-47 ('He (your son) is not of those whom I promised to save. I only promised you that I would save those of your family who believe'; Ibn 'Abbas: 'He was the son of Nuh, but he opposed him in deeds and intention'), 11:48 (the ship anchored on Mount Judi). Not used: the son's name and the raven/pigeon details (Isra'iliyyat / not needed). The reflection ('a prophet's love could not save a son who turned away; when he did not understand he did not argue, he asked forgiveness') is our own reading of 11:46-47.",
+   "hook": {
+    "en": "A prophet called out to his own son to come aboard, and his son said no. Do you know what that prophet said to Allah afterwards?",
+    "ml": "ഒരു പ്രവാചകൻ സ്വന്തം മകനെ കപ്പലിലേക്ക് വിളിച്ചു. മകൻ വരില്ലെന്ന് പറഞ്ഞു. പിന്നീട് ആ പ്രവാചകൻ അല്ലാഹുവിനോട് എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ?"
+   },
+   "hook_style": "6th run of the question-to-viewer hook (held constant); posting ~08:05Z EN-first (held); the one change is length (full story, 99s)",
+   "len_s": {
+    "en": 99.1,
+    "ml": 102.2
+   },
+   "spoken_s": {
+    "en": 92.0,
+    "ml": 95.0
+   },
+   "voices": "EN en-US-Chirp3-HD-Orus rate 1.0, one take (best of 4: 3.04 w/s, 27% pauses), cut by DTW; ML ml-IN-Chirp3-HD-Orus rate 1.05, one take. Loudness -16.0/-16.2 LUFS. No speech-to-text here; names to listen for: Nuh (written plainly, also 'Noah' once).",
+   "motion": "Theme 'safinah' (engine/themes/safinah.glsl): storm sea at night, the ark as a dark hull with one warm lamp, a lone peak (no people, no animals; the son is never shown, only the mountain he chose). NEW 'years turning' (the moon crosses the sky again and again over a plain with one lit window, on the 950 years); NEW 'plank by plank' (gold lines lay the hull on dry land); NEW 'rising water' (rain thickens, the water climbs the plain and lifts the ark); NEW 'the wave between' (a great wave rises between the ark's lamp and the peak and hides it); rings rising from the lamp on Nuh's call; clouds part on the 11:47 card; NEW 'water recedes' (dawn, the level sinks and the ark settles on a mountain top). Rain kept as fine faint streaks (a blocky first draft was fixed in preview).",
+   "visual_variant": "ML uses 'safinah_ml' (mirrored, emerald tint).",
+   "posting_plan": "IG EN ~08:05Z first, IG ML right after, then YT EN+ML after the 08:00Z quota reset.",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-22/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-22/ibadah-malayalam.mp4"
+   },
+   "status": "rendered and pushed; publishing scheduled ~08:05Z",
+   "caption_en": "A prophet called out to his own son to come aboard, and his son said no. Do you know what that prophet said to Allah afterwards? 🤍\n\nFor 950 years, Nuh (Noah) called his people to Allah, and only a few believed (Qur'an 29:14, 11:40). When the flood came, the ship sailed through waves like mountains, and he called to his son: “O my son, come aboard with us and be not with the disbelievers.” His son said: “I will take refuge on a mountain to protect me from the water.” And the waves came between them. (Qur'an 11:42–43)\n\nNuh called to his Lord: “My Lord, indeed my son is of my family; and indeed, Your promise is true.” Allah answered: “O Noah, indeed he is not of your family; indeed, he is [one whose] work was other than righteous.” (Qur'an 11:45–46) The promise was to save the believers of his family (Tafsir Ibn Kathir).\n\nAnd Nuh said: “My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.” (Qur'an 11:47)\n\nWhen you don't understand what Allah has decreed, do what Nuh did: ask for His forgiveness and mercy.\n\nSave this, and send it to someone you want beside you on the ark.\n\n#islamicreminder #quran #prophetstories #dua #islam",
+   "caption_ml": "ഒരു പ്രവാചകൻ സ്വന്തം മകനെ കപ്പലിലേക്ക് വിളിച്ചു. മകൻ വരില്ലെന്ന് പറഞ്ഞു. പിന്നീട് ആ പ്രവാചകൻ അല്ലാഹുവിനോട് എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ? 🤍\n\n950 വർഷം നൂഹ് നബി (അ) തന്റെ ജനതയെ അല്ലാഹുവിലേക്ക് ക്ഷണിച്ചു; കുറച്ച് പേർ മാത്രമേ വിശ്വസിച്ചുള്ളൂ (ഖുർആൻ 29:14, 11:40). പ്രളയം വന്നപ്പോൾ പർവതം പോലുള്ള തിരമാലകൾക്കിടയിലൂടെ കപ്പൽ നീങ്ങി. അദ്ദേഹം മകനെ വിളിച്ചു: “എന്റെ കുഞ്ഞുമകനേ, നീ ഞങ്ങളോടൊപ്പം കയറിക്കൊള്ളുക. നീ സത്യനിഷേധികളുടെ കൂടെ ആയിപ്പോകരുത്.” മകൻ മലയിൽ അഭയം തേടാമെന്ന് പറഞ്ഞു. അവർക്കിടയിൽ തിരമാല മറയിട്ടു. (ഖുർആൻ 11:42–43)\n\nനൂഹ് നബി (അ) പറഞ്ഞു: “എന്റെ രക്ഷിതാവേ, എന്റെ മകൻ എന്റെ കുടുംബത്തിൽ പെട്ടവനാണല്ലോ. നിന്റെ വാഗ്ദാനം സത്യവുമാണ്.” അല്ലാഹു പറഞ്ഞു: “നൂഹേ, തീർച്ചയായും അവൻ നിന്റെ കുടുംബത്തിൽ പെട്ടവനല്ല. അവൻ ശരിയല്ലാത്തത് ചെയ്തവനാണ്.” (ഖുർആൻ 11:45–46) കുടുംബത്തിലെ വിശ്വാസികളെ രക്ഷിക്കാമെന്നായിരുന്നു വാഗ്ദാനം (തഫ്സീർ ഇബ്നു കസീർ).\n\nഅപ്പോൾ നൂഹ് നബി (അ) പറഞ്ഞു: “എന്റെ രക്ഷിതാവേ, എനിക്ക് അറിവില്ലാത്ത കാര്യം നിന്നോട് ആവശ്യപ്പെടുന്നതിൽ നിന്ന് ഞാൻ നിന്നോട് ശരണം തേടുന്നു. നീ എനിക്ക് പൊറുത്തുതരികയും, നീ എന്നോട് കരുണ കാണിക്കുകയും ചെയ്യാത്ത പക്ഷം ഞാൻ നഷ്ടക്കാരുടെ കൂട്ടത്തിലായിരിക്കും.” (ഖുർആൻ 11:47)\n\nഅല്ലാഹുവിന്റെ വിധി മനസ്സിലാകാത്തപ്പോൾ നൂഹ് നബി ചെയ്തത് പോലെ, അവന്റെ പാപമോചനവും കരുണയും തേടുക.\n\nഇത് സേവ് ചെയ്യൂ. ഈ കപ്പലിൽ കൂടെ വേണമെന്ന് നിങ്ങൾ ആഗ്രഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #prophetstories #islamicreminder",
+   "yt_en_title": "A Prophet's Son Refused the Ark: What Nuh Said Next | Qur'an 11:47 #Shorts",
+   "yt_ml_title": "നൂഹ് നബിയും മകനും: പ്രളയത്തിന് ശേഷമുള്ള ദുആ | ഖുർആൻ 11:47 | Malayalam #Shorts",
+   "yt_en_description": "A prophet called out to his own son to come aboard, and his son said no. Do you know what that prophet said to Allah afterwards? 🤍\n\nFor 950 years, Nuh (Noah) called his people to Allah, and only a few believed (Qur'an 29:14, 11:40). When the flood came, the ship sailed through waves like mountains, and he called to his son: “O my son, come aboard with us and be not with the disbelievers.” His son said: “I will take refuge on a mountain to protect me from the water.” And the waves came between them. (Qur'an 11:42–43)\n\nNuh called to his Lord: “My Lord, indeed my son is of my family; and indeed, Your promise is true.” Allah answered: “O Noah, indeed he is not of your family; indeed, he is [one whose] work was other than righteous.” (Qur'an 11:45–46) The promise was to save the believers of his family (Tafsir Ibn Kathir).\n\nAnd Nuh said: “My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.” (Qur'an 11:47)\n\nWhen you don't understand what Allah has decreed, do what Nuh did: ask for His forgiveness and mercy.\n\nSave this, and send it to someone you want beside you on the ark.\n\n#islamicreminder #quran #prophetstories #dua #islam\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ഒരു പ്രവാചകൻ സ്വന്തം മകനെ കപ്പലിലേക്ക് വിളിച്ചു. മകൻ വരില്ലെന്ന് പറഞ്ഞു. പിന്നീട് ആ പ്രവാചകൻ അല്ലാഹുവിനോട് എന്താണ് പറഞ്ഞതെന്ന് അറിയാമോ? 🤍\n\n950 വർഷം നൂഹ് നബി (അ) തന്റെ ജനതയെ അല്ലാഹുവിലേക്ക് ക്ഷണിച്ചു; കുറച്ച് പേർ മാത്രമേ വിശ്വസിച്ചുള്ളൂ (ഖുർആൻ 29:14, 11:40). പ്രളയം വന്നപ്പോൾ പർവതം പോലുള്ള തിരമാലകൾക്കിടയിലൂടെ കപ്പൽ നീങ്ങി. അദ്ദേഹം മകനെ വിളിച്ചു: “എന്റെ കുഞ്ഞുമകനേ, നീ ഞങ്ങളോടൊപ്പം കയറിക്കൊള്ളുക. നീ സത്യനിഷേധികളുടെ കൂടെ ആയിപ്പോകരുത്.” മകൻ മലയിൽ അഭയം തേടാമെന്ന് പറഞ്ഞു. അവർക്കിടയിൽ തിരമാല മറയിട്ടു. (ഖുർആൻ 11:42–43)\n\nനൂഹ് നബി (അ) പറഞ്ഞു: “എന്റെ രക്ഷിതാവേ, എന്റെ മകൻ എന്റെ കുടുംബത്തിൽ പെട്ടവനാണല്ലോ. നിന്റെ വാഗ്ദാനം സത്യവുമാണ്.” അല്ലാഹു പറഞ്ഞു: “നൂഹേ, തീർച്ചയായും അവൻ നിന്റെ കുടുംബത്തിൽ പെട്ടവനല്ല. അവൻ ശരിയല്ലാത്തത് ചെയ്തവനാണ്.” (ഖുർആൻ 11:45–46) കുടുംബത്തിലെ വിശ്വാസികളെ രക്ഷിക്കാമെന്നായിരുന്നു വാഗ്ദാനം (തഫ്സീർ ഇബ്നു കസീർ).\n\nഅപ്പോൾ നൂഹ് നബി (അ) പറഞ്ഞു: “എന്റെ രക്ഷിതാവേ, എനിക്ക് അറിവില്ലാത്ത കാര്യം നിന്നോട് ആവശ്യപ്പെടുന്നതിൽ നിന്ന് ഞാൻ നിന്നോട് ശരണം തേടുന്നു. നീ എനിക്ക് പൊറുത്തുതരികയും, നീ എന്നോട് കരുണ കാണിക്കുകയും ചെയ്യാത്ത പക്ഷം ഞാൻ നഷ്ടക്കാരുടെ കൂട്ടത്തിലായിരിക്കും.” (ഖുർആൻ 11:47)\n\nഅല്ലാഹുവിന്റെ വിധി മനസ്സിലാകാത്തപ്പോൾ നൂഹ് നബി ചെയ്തത് പോലെ, അവന്റെ പാപമോചനവും കരുണയും തേടുക.\n\nഇത് സേവ് ചെയ്യൂ. ഈ കപ്പലിൽ കൂടെ വേണമെന്ന് നിങ്ങൾ ആഗ്രഹിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #prophetstories #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "Prophet Nuh",
+    "Noah",
+    "Quran 11:47",
+    "prophet stories",
+    "islamic reminder",
+    "dua",
+    "Islam",
+    "Shorts"
+   ],
+   "yt_ml_tags": [
+    "നൂഹ് നബി",
+    "Prophet Nuh",
+    "Malayalam Islamic",
+    "Quran 11:47",
+    "dua",
+    "ഇസ്ലാം",
+    "Shorts"
+   ]
   }
  ],
  "learnings": [
@@ -2806,6 +2885,10 @@
   {
    "date": "2026-12-21",
    "note": "14-day IG refresh (~03:45Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 20 Dec EN (Qur'an 9:40 + Bukhari 3653; 4th run of the question-to-viewer hook, but posted 08:41Z instead of ~08:05Z and with the new one-take voice) at ~19h: 140 views/124 reach, 9.0s avg watch, 2 saves - back on the 106-136 EN floor after the 19th's 268 reach (now settled at 311 views/268 reach/8.4s/3 saves). Watch 9.0s keeps the question-to-viewer hook in its band (5 readable runs, all >= 8.4s vs 4.2-4.8s for narrative/quote hooks), so the hook is settled; what moves EN reach is still unexplained (19th high, 17th/20th floor). ML IG 20 Dec distributed (150 views/140 reach) but only 4.7s watch (ML 18th 9.0s); ML distribution pattern since 12 Dec: on 12/15/16/18/20, off 13/14/17/19 - it now alternates almost day by day, independent of order or gap. Apply today (one variable): undo the timing change - post EN first at ~08:05Z, ML right after, YT after the quota reset - keeping the one-take voice and the question-to-viewer hook ('The Prophet ﷺ took a man by the shoulder and gave him one sentence to live by. Do you know what it was?'), so the 20th's dip can be pinned on timing or not. Rotation: hadith (Sahih al-Bukhari 6416). Spoken EN ~41s, ML ~44s; Orus, card_hold false. YT addendum (08:12Z after quota reset): 20 Dec EN Short 364 views at ~23h (above the 19th's 66, but under the 680-1020 EN band), ML 845 (in band); 19 Dec EN stuck at 66 while 19 Dec ML is 1276, so EN YT has now dipped on 3 of the last 8 days (13th 76, 16th 165, 19th 66) with no shared hook or topic. 18 Dec EN 1017, ML 748; 17 Dec EN 968, ML 1477; 11 Dec ML 3685 still the top Short."
+  },
+  {
+   "date": "2026-12-22",
+   "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 21 Dec EN (Bukhari 6416; question-to-viewer hook; posted back at 08:05Z) at ~20h: 324 views/291 reach, 7.0s watch, 2 saves, 9 shares (most EN shares ever; previous best 4 on 8 Dec), 31 interactions - the 2nd-best EN reach after 8 Dec (286 reach at ~2 weeks, so the 21st is on track to pass it). So undoing the 20th's 08:41Z slot brought reach back: 08:05-08:06Z posts on 19th/21st = 268/291 reach vs 124 at 08:41Z on the 20th (the 17th at 08:06Z was 109, so timing alone is not the whole story, but keep ~08:05Z). Shares jumped with the CTA naming a person to send it to ('someone you'd want beside you on the road'). ML IG 21 Dec: 0 views (posted 08:07Z) - ML now strictly alternates on/off since 15 Dec (on 15/16/18/20, off 17/19/21), which predicts 'on' today; still account-level, not content. Apply today (one deliberate change): keep the hook shape, ~08:05Z EN-first, and the 'send it to someone you want beside you on ...' CTA; the one change is length - a prophet story told in full per Adhil's 2026-12-20 rule (never compress a story until it stops making sense), so EN runs 99s (spoken ~92s) vs ~50s. Watch whether avg watch time (s) holds and whether completion-driven reach drops. Rotation: prophet_story (Nuh and his son, Qur'an 11:42-48 + 29:14, Ibn Kathir)."
   }
  ]
 }
