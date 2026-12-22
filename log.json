@@ -2729,6 +2729,10 @@
     "ig_ml": "https://www.instagram.com/reel/DhPlfqThjOE/",
     "yt_en": "https://youtube.com/shorts/eEa3ScgK1r0",
     "yt_ml": "https://youtube.com/shorts/ISWdIU2fFfI"
+   },
+   "deleted": {
+    "yt_en": "eEa3ScgK1r0 deleted 2026-12-22 ~08:45Z at Adhil's request",
+    "ig_en": "18208197874376667 still live: Instagram API refused delete (code 100/33); Adhil to delete in the app"
    }
   }
  ],
