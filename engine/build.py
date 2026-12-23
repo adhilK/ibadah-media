@@ -255,8 +255,27 @@ def one_take(S, lang, voice, seg):
         # Chirp 3 HD varies per request. Adhil (2026-12-21) heard the fast, tightly paced takes as robotic; his
         # "voice B" ran ~3.0 words/s with ~25 % pauses. Record a few takes and keep the one closest to that.
         words = len(full.split()); best = None
+        # Google's limit is 5000 bytes per request (Malayalam is 3 bytes/char): long scripts are voiced in a few
+        # chunks of whole lines, joined with a natural pause
+        chunks, cur = [], ""
+        for ln in lines:
+            nxt = (cur + " " + ln.strip()).strip()
+            if cur and len(nxt.encode()) > 4600: chunks.append(cur); cur = ln.strip()
+            else: cur = nxt
+        chunks.append(cur)
+        def synth_full(out):
+            if len(chunks) == 1: _tts(full, lang, voice, str(out)); return
+            parts = []
+            for c, txt in enumerate(chunks):
+                pc = seg / f"chunk_{c}.wav"; _tts(txt, lang, voice, str(pc)); parts.append(pc)
+            g = seg / "chunk_gap.wav"
+            subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.45", str(g)], check=True)
+            seq = []
+            for c, pc in enumerate(parts): seq += ([g] if c else []) + [pc]
+            lst = seg / "chunks.txt"; lst.write_text("".join(f"file '{x.resolve()}'\n" for x in seq))
+            subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst.resolve()), "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(out)], check=True)
         for k in range(4 if lang == "en" else 1):
-            tk = seg / f"cand_{k}.wav"; _tts(full, lang, voice, str(tk)); n = dur(tk)
+            tk = seg / f"cand_{k}.wav"; synth_full(tk); n = dur(tk)
             ps = sum(b - a for a, b in silences(tk, -34, 0.12)) / n; wps = words / n
             score = abs(wps - 3.0) + max(0.0, 0.24 - ps) * 4
             print(f"take {k}: {wps:.2f} words/s, pauses {ps:.0%}, score {score:.2f}", flush=True)
