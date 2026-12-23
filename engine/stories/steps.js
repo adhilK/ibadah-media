@@ -88,7 +88,7 @@ S.build = function (W, TL) { T = W.T; const {TT, P, rep, mesh, jitter, V3, H} = 
   const tones = W3.SKIN, robes = [0xf6f1e4, 0xcfd8d2, 0xe9dcc0, 0xd8e4ea, 0xf0e6d0]; for (let k = 0; k < 10; k++) { const p = W3.person(robes[k % 5], 0xffffff, tones[k % 4], {turban: k % 3 === 0}); G.town.add(p); CROWD.push(p) }
   DROPS = W3.points(60, .09, 0x9ad8ff, false); MOTES = W3.points(200, .16, 0xffe2a0);
   // counters (DOM chips under the captions)
-  const css = 'position:absolute;top:1650px;height:64px;padding:0 30px;border-radius:32px;display:flex;align-items:center;font-family:Inter;font-weight:700;font-size:32px;letter-spacing:2px;opacity:0;z-index:5';
+  const css = 'position:absolute;top:1650px;height:64px;padding:0 30px;border-radius:32px;display:flex;align-items:center;font-family:Inter,ML;font-weight:700;font-size:32px;letter-spacing:2px;opacity:0;z-index:5';
   chipD = document.createElement('div'); chipD.style.cssText = css + ';left:110px;background:#f0c96a;color:#06221a'; document.getElementById('stage').appendChild(chipD);
   chipS = document.createElement('div'); chipS.style.cssText = css + ';right:110px;background:rgba(14,18,16,.82);color:#fbf5e6'; document.getElementById('stage').appendChild(chipS) };
 function show(...ks) { for (const k in G) G[k].visible = ks.includes(k) }
@@ -119,6 +119,6 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp,
       const k = clamp((ts * .9) / (z0 - z1), 0, 1); p.position.set(mx + lane * (1 - .5 * k), 0, lerp(z0, z1, k)); p.rotation.y = Math.PI; W.pose(p, {walk: k < 1 ? 1 : 0, ph: t * 5.4 + i, y: .0}) });
     const k = sm(ts / 10); camAt(V3(mx + lerp(1.6, 1, k), lerp(3.4, 3.8, k), lerp(14, 16, k)), V3(mx, 2.0, 0)); POST.focus = 0; POST.cInf = 3 }
   const n = stepsUpTo(t), on = (walking || id === 15) ? clamp((t - WM.w0 + .3) / .5, 0, 1) : 0;
-  chipD.textContent = `▲ ${n} DEGREES`; chipS.textContent = `✕ ${n} SINS ERASED`; chipD.style.opacity = chipS.style.opacity = on;
+  const ml = TL.lang === 'ml'; chipD.textContent = ml ? `▲ ${n} പദവികൾ` : `▲ ${n} DEGREES`; chipS.textContent = ml ? `✕ ${n} പാപങ്ങൾ മായ്ച്ചു` : `✕ ${n} SINS ERASED`; chipD.style.opacity = chipS.style.opacity = on;
   return id >= 16 ? CROWD.slice(0, 4) : [MAN] };
 return S })();
