@@ -3037,7 +3037,7 @@
     "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-23/ibadah-daily.mp4",
     "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-23/ibadah-malayalam.mp4"
    },
-   "status": "rendered and pushed; scheduled to publish ~08:05Z",
+   "status": "published: IG EN 08:04:36Z, IG ML 08:05:31Z, YT EN+ML ~08:07Z",
    "caption_en": "Two prophets, one facing a fire and one facing an army, said the very same words. Do you know what they were? 🤍\n\nIbn ‘Abbas said these words were said by Ibrahim (Abraham) when he was thrown into the fire, and by Muhammad ﷺ when they said, “A great army is gathering against you, therefore, fear them,” but it only increased their faith. (Sahih al-Bukhari 4563)\n\nحَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ\nHasbunallahu wa ni‘mal wakil\n“Allah is Sufficient for us, and He is the Best Disposer (of affairs, for us).”\n\n“So they returned with favor from Allah and bounty, no harm having touched them.” (Qur'an 3:173–174)\nIbn Kathir: when they relied on Allah, Allah took care of their worries.\n\nThe next time fear tells you what is gathering against you, say what they said.\n\nSave this, and send it to someone who is afraid of what's coming.\n\n#islamicreminder #dua #hadith #quran #sunnah #islam",
    "caption_ml": "ഒരാൾ തീയുടെ മുന്നിൽ, മറ്റൊരാൾ ഒരു സൈന്യത്തിന്റെ മുന്നിൽ. രണ്ട് പ്രവാചകന്മാർ ഒരേ വാക്കുകളാണ് പറഞ്ഞത്. അത് എന്താണെന്ന് അറിയാമോ? 🤍\n\nഇബ്നു അബ്ബാസ് (റ) പറയുന്നു: ഇബ്റാഹീം നബി (അ) തീയിലേക്ക് എറിയപ്പെട്ടപ്പോൾ ഈ വാക്കുകൾ പറഞ്ഞു. “ഒരു വലിയ സൈന്യം നിങ്ങൾക്കെതിരെ ഒരുമിച്ചുകൂടിയിരിക്കുന്നു, അവരെ ഭയപ്പെടുക” എന്ന് ആളുകൾ പറഞ്ഞപ്പോൾ മുഹമ്മദ് നബി ﷺ യും ഇതേ വാക്കുകൾ പറഞ്ഞു. (സ്വഹീഹുൽ ബുഖാരി 4563)\n\nحَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ\nഹസ്ബുനല്ലാഹു വ നിഅ്മൽ വകീൽ\n“അല്ലാഹു ഞങ്ങൾക്ക് മതി, ഏൽപ്പിക്കാൻ ഏറ്റവും നല്ലവൻ അവനാണ്.”\n\n“അങ്ങനെ അല്ലാഹുവിങ്കൽ നിന്നുള്ള അനുഗ്രഹവും ഔദാര്യവും കൊണ്ട് യാതൊരു ദോഷവും ബാധിക്കാതെ അവർ മടങ്ങി.” (ഖുർആൻ 3:173–174)\nഇബ്നു കസീർ: അവർ അല്ലാഹുവിൽ ഭരമേൽപ്പിച്ചപ്പോൾ, അവരുടെ ആശങ്കകൾ അല്ലാഹു ഏറ്റെടുത്തു.\n\nഇത് സേവ് ചെയ്യൂ, വരാനിരിക്കുന്നതിനെ പേടിക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#islamicreminder #dua #hadith #malayalamislamic #ഇസ്ലാം #quran",
    "yt_en_title": "What Ibrahim said when he was thrown into the fire | Hasbunallahu wa ni'mal wakil #Shorts",
@@ -3062,7 +3062,17 @@
     "quran malayalam",
     "islamic reminder",
     "ibrahim nabi"
-   ]
+   ],
+   "ig_en_id": "18151280068582861",
+   "ig_ml_id": "18046667864848576",
+   "yt_en_id": "iNeszb53RNo",
+   "yt_ml_id": "woiBtodAFAY",
+   "links": {
+    "ig_en": "https://www.instagram.com/reel/DhSJ97gvqPm/",
+    "ig_ml": "https://www.instagram.com/reel/DhSJ--2TVUw/",
+    "yt_en": "https://youtube.com/shorts/iNeszb53RNo",
+    "yt_ml": "https://youtube.com/shorts/woiBtodAFAY"
+   }
   }
  ],
  "learnings": [
@@ -3240,7 +3250,7 @@
   },
   {
    "date": "2026-12-23",
-   "note": "14-day IG refresh (~03:55Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 22 Dec EN (Nuh, full 99s story) was deleted (YT at Adhil's request on the 22nd, IG no longer returned today), so yesterday's length test has no EN reading; ML 22 Dec got 1 view - the predicted 'on' day of the ML alternation did not happen (ML now off 21st and 22nd), so the alternation was noise; ML reach is account-level and still unexplained. EN settled: 21 Dec 331 views/297 reach/9 shares (CTA naming a person), 19 Dec 312/268, 20 Dec (08:41Z) 140/124. Question-to-viewer hook: 6 readable EN runs, watch 7.0-11.0s vs 4.2-4.8s for quote/narrative hooks. Apply today: back to the ~50s daily length (the full-story length stays for prophet stories only), keep the question hook, ~08:05Z EN-first, and the person-naming share CTA; the one change is the first EN reel in the new en-IN Orus voice with the salawat said inline (Adhil 2026-12-22), so watch whether avg watch time holds against the en-US band. Rotation: dua_adhkar (Hasbunallahu wa ni'mal wakil, Bukhari 4563 + Qur'an 3:173-174)."
+   "note": "14-day IG refresh (~03:55Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 22 Dec EN (Nuh, full 99s story) was deleted (YT at Adhil's request on the 22nd, IG no longer returned today), so yesterday's length test has no EN reading; ML 22 Dec got 1 view - the predicted 'on' day of the ML alternation did not happen (ML now off 21st and 22nd), so the alternation was noise; ML reach is account-level and still unexplained. EN settled: 21 Dec 331 views/297 reach/9 shares (CTA naming a person), 19 Dec 312/268, 20 Dec (08:41Z) 140/124. Question-to-viewer hook: 6 readable EN runs, watch 7.0-11.0s vs 4.2-4.8s for quote/narrative hooks. Apply today: back to the ~50s daily length (the full-story length stays for prophet stories only), keep the question hook, ~08:05Z EN-first, and the person-naming share CTA; the one change is the first EN reel in the new en-IN Orus voice with the salawat said inline (Adhil 2026-12-22), so watch whether avg watch time holds against the en-US band. Rotation: dua_adhkar (Hasbunallahu wa ni'mal wakil, Bukhari 4563 + Qur'an 3:173-174). YT addendum (08:07Z after quota reset): 22 Dec ML Short (Nuh, 102s) only 1 view at ~24h vs the ML band of 1000-1600 - the first ML YT miss; the long full-story length is the obvious suspect (the EN twin was deleted, so no comparison). 21 Dec EN 538 / ML 1092; 20 Dec EN 418 / ML 1021; 19 Dec EN 67 / ML 1351. EN YT still trails ML YT."
   }
  ]
 }
