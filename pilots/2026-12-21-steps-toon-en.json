@@ -92,5 +92,10 @@
   }
  },
  "card_hold": false,
- "story": "steps"
+ "story": "steps",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.92
+ }
 }

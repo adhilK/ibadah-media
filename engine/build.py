@@ -132,6 +132,10 @@ KOKORO_PRON = {
     "musa": "mˈuːsɑː", "rabbishrahlee sadree": "ɹˈɑbbɪʃ ɹˈɑːh liː sˈɑdɹiː", "wayassirlee amree": "wɐjˈæsɪɹ liː ˈɑmɹiː",
     "surely increase": "ʃˈʊɹli ɪnkɹˈiːs",  # verb stress (2026-11-30, Qur'an 14:7)
     "qur'an": "kʊɹˈɑːn",  # espeak gave kwɚɹˈæn (2026-12-01)
+    # 2026-12-23 (Kokoro "Heart" narration): espeak's guesses were Hijrah=heɪɹə, Musalla=mjuːzælə, Bukhari=bʌkɑːɹi ...
+    "sallallahu alaihi wasallam": "sˌɑllɑlˈɑːhu ɑlˈeɪhi wɑsˈɑlləm", "abu bakr": "ˈɑbu bˈɑkəɹ", "thawr": "θˈaʊɹ",
+    "hijrah": "hˈɪdʒɹə", "wudu": "wʊdˈuː", "musalla": "mʊsˈɑllɑ", "bukhari": "bʊkˈɑːɹi", "iblis": "ɪblˈiːs",
+    "shaytan": "ʃeɪtˈɑːn", "umm salamah": "ˈʊm sˈɑlɑmə", "sunnah": "sˈʊnnə", "hadith": "hɑdˈiːθ", "dua": "dˈuːɑː",
 }
 
 
@@ -182,6 +186,42 @@ def _tts(text, lang, voice, out):
                 if e.code not in (429, 500, 503): break
                 import time; time.sleep(30)
     raise SystemExit("TTS failed for all voices")
+
+
+def kokoro_take(S, voice, seg):
+    """Kokoro narration (Adhil 2026-12-23, "use this audio"): voice af_heart, every sentence synthesized on its own so
+    the stops are clean, a short breath between sentences and a longer one between lines, pace slightly slowed,
+    loudness evened per sentence, hard words through KOKORO_PRON. Returns the same per-line dicts as one_take()."""
+    import re
+    lines = [L["say"] for L in S["lines"]]
+    br_s, br_l = S.get("breath", 0.28), S.get("line_breath", 0.5)
+    tmp = seg / "kk"; tmp.mkdir(exist_ok=True); seq = []; spans = []; t = 0.0
+    def gap(sec):
+        g = tmp / f"gap_{int(sec*1000)}.wav"
+        if not g.exists(): subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{sec}", str(g)], check=True)
+        return g
+    for i, line in enumerate(lines):
+        sents = [x.strip() for x in re.split(r"(?<=[.?!])\s+", line.strip()) if x.strip()]
+        a0 = t
+        for j, sn in enumerate(sents):
+            raw = tmp / f"r{i:02d}_{j}.wav"; out = tmp / f"s{i:02d}_{j}.wav"
+            _kokoro(sn, voice, str(raw))
+            subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(raw), "-af",
+                            "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
+                            "loudnorm=I=-18:TP=-2:LRA=7", "-ar", "24000", "-ac", "1", str(out)], check=True)
+            if j: seq.append(gap(br_s)); t += br_s
+            seq.append(out); t += dur(out)
+        spans.append((a0, t))
+        if i < len(lines) - 1: seq.append(gap(br_l)); t += br_l
+    take = seg / "kokoro_take.wav"; lst = tmp / "l.txt"; lst.write_text("".join(f"file '{x.resolve()}'\n" for x in seq))
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst.resolve()), "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(take)], check=True)
+    res = []
+    for i, (a0, a1) in enumerate(spans):
+        f = seg / f"take_{i:02d}.wav"
+        subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(take), "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}", str(f)], check=True)
+        res.append({"f": f, "start": a0, "end": a1, "take": take})
+    print("kokoro take:", " | ".join(f"{b - a:.1f}s" for a, b in spans), flush=True)
+    return res
 
 
 def one_take(S, lang, voice, seg):
@@ -302,7 +342,8 @@ def main(d):
     seg = d / "seg"; shutil.rmtree(seg, ignore_errors=True); seg.mkdir()
     parts, caps, spans, bg, chunks = [], [], {}, [], []
     sil = seg / "gap.wav"
-    take = one_take(S, lang, voice, seg)  # Adhil 2026-12-20: whole script in ONE take, played back uninterrupted
+    take = (kokoro_take(S, voice, seg) if voice.get("engine") == "kokoro"
+            else one_take(S, lang, voice, seg))  # Adhil 2026-12-20: whole script in ONE take, played back uninterrupted
     t0 = t
     for i, L in enumerate(S["lines"]):
         f = seg / f"{i:02d}.wav"

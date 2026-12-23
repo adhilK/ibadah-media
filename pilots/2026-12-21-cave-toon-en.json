@@ -107,5 +107,10 @@
   }
  },
  "card_hold": false,
- "story": "cave"
+ "story": "cave",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.92
+ }
 }
