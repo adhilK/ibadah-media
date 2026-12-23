@@ -98,3 +98,8 @@ Adhil wants to test reels in the style of two reference reels he liked plus the 
 - **Show everyone the narration is about.** If the line is about three men, all three are in frame; check every preview frame for cropped or missing characters.
 - **Characters stay in frame:** toon3d checks every frame that the story's subjects are on screen (QA line in the build log / "OFF-FRAME" in previews); fix every hit before the full render.
 - **No glitches:** check doors, hinges and anything that moves for z-fighting or clipping through walls in the preview frames before the full render.
+
+### Kokoro "Heart" narration (Adhil, 2026-12-23; pilots for now)
+- Script `voice: {"engine": "kokoro", "name": "af_heart", "rate": 0.92}` -> build.py kokoro_take(): each sentence voiced separately, short breaths between sentences, longer between lines, loudness evened, played as one uninterrupted track.
+- Kokoro is bad at Arabic words: in English `say` lines write "peace be upon him" (NOT "sallallahu alaihi wasallam"), and use English wherever possible (ablution, not wudu; prayer, supplication...). Names that have no English form (Allah, Abu Bakr...) go through KOKORO_PRON.
+- A dua said in Arabic goes in `{{Arabic with harakat}}` and is spoken by the Arabic voice (`ar_voice`, default ar-XA-Chirp3-HD-Aoede, female to match Heart); give the line a `cap`. Qur'an is still never recited by any voice (§1) unless Adhil changes that rule.

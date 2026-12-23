@@ -201,11 +201,25 @@ def kokoro_take(S, voice, seg):
         if not g.exists(): subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{sec}", str(g)], check=True)
         return g
     for i, line in enumerate(lines):
-        sents = [x.strip() for x in re.split(r"(?<=[.?!])\s+", line.strip()) if x.strip()]
+        sents = [x.strip() for x in re.split(r"(?<=[.?!])\s+(?![^{]*\}\})", line.strip()) if x.strip()]
         a0 = t
         for j, sn in enumerate(sents):
             raw = tmp / f"r{i:02d}_{j}.wav"; out = tmp / f"s{i:02d}_{j}.wav"
-            _kokoro(sn, voice, str(raw))
+            parts = _split_arabic(sn) if "{{" in sn else [(False, sn)]
+            if len(parts) == 1 and not parts[0][0]:
+                _kokoro(sn, voice, str(raw))
+            else:  # Adhil 2026-12-23: Kokoro is bad at Arabic - duas inside a line are spoken by the Arabic voice
+                pcs = []
+                for k, (ar, txt) in enumerate(parts):
+                    pf = tmp / f"p{i:02d}_{j}_{k}.wav"
+                    if ar: _tts(txt, "ar", {**AR_VOICE, "name": S.get("ar_voice", "ar-XA-Chirp3-HD-Aoede")}, str(pf))
+                    else: _kokoro(txt.strip(), voice, str(pf))
+                    pn = tmp / f"q{i:02d}_{j}_{k}.wav"
+                    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(pf), "-af", "loudnorm=I=-18:TP=-2:LRA=7", "-ar", "24000", "-ac", "1", str(pn)], check=True)
+                    if pcs: pcs.append(gap(br_s))
+                    pcs.append(pn)
+                l2 = tmp / f"l{i:02d}_{j}.txt"; l2.write_text("".join(f"file '{x.resolve()}'\n" for x in pcs))
+                subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(l2.resolve()), "-c:a", "pcm_s16le", str(raw)], check=True)
             subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(raw), "-af",
                             "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
                             "loudnorm=I=-18:TP=-2:LRA=7", "-ar", "24000", "-ac", "1", str(out)], check=True)
