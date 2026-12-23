@@ -1461,7 +1461,20 @@
      "en": 371,
      "ml": 688
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 346,
+      "reach": 286,
+      "saved": 11,
+      "shares": 4,
+      "interactions": 29,
+      "avg_watch_s": 13.9
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-09",
@@ -1558,7 +1571,20 @@
      "en": 1019,
      "ml": 1102
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 124,
+      "reach": 111,
+      "saved": 5,
+      "shares": 2,
+      "interactions": 16,
+      "avg_watch_s": 8.8
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -1655,7 +1681,20 @@
      "en": 684,
      "ml": 988
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 118,
+      "reach": 108,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 8.4
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-11",
@@ -1748,7 +1787,20 @@
      "en": 894,
      "ml": 3661
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 7,
+      "reach": 7,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.8
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-12",
@@ -1841,7 +1893,28 @@
      "en": 945,
      "ml": 1273
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 136,
+      "reach": 106,
+      "saved": 2,
+      "shares": 1,
+      "interactions": 14,
+      "avg_watch_s": 11.7
+     },
+     "ig_ml": {
+      "views": 165,
+      "reach": 148,
+      "saved": 1,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 7.5
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-13",
@@ -1933,7 +2006,28 @@
      "en": 76,
      "ml": 1102
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 127,
+      "reach": 108,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 4,
+      "avg_watch_s": 8.0
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.6
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -2026,7 +2120,28 @@
      "en": 796,
      "ml": 1081
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 132,
+      "reach": 113,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 12,
+      "avg_watch_s": 10.8
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 11.9
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -2130,7 +2245,28 @@
      "en": 882,
      "ml": 1532
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 112,
+      "reach": 100,
+      "saved": 0,
+      "shares": 1,
+      "interactions": 5,
+      "avg_watch_s": 4.5
+     },
+     "ig_ml": {
+      "views": 172,
+      "reach": 153,
+      "saved": 2,
+      "shares": 6,
+      "interactions": 15,
+      "avg_watch_s": 9.3
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -2226,7 +2362,28 @@
      "en": 165,
      "ml": 1016
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 81,
+      "reach": 76,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 2,
+      "avg_watch_s": 4.8
+     },
+     "ig_ml": {
+      "views": 147,
+      "reach": 130,
+      "saved": 1,
+      "shares": 1,
+      "interactions": 7,
+      "avg_watch_s": 27.3
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-17",
@@ -2313,7 +2470,28 @@
      "ml": 1477,
      "checked": "2026-12-22 08:15Z"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 129,
+      "reach": 109,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 13,
+      "avg_watch_s": 10.9
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-18",
@@ -2401,7 +2579,28 @@
      "ml": 1035,
      "checked": "2026-12-22 08:15Z"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 3,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 24.8
+     },
+     "ig_ml": {
+      "views": 146,
+      "reach": 137,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 9.0
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-19",
@@ -2489,7 +2688,28 @@
      "ml": 1336,
      "checked": "2026-12-22 08:15Z"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 312,
+      "reach": 268,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 16,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-20",
@@ -2577,7 +2797,28 @@
      "ml": 1010,
      "checked": "2026-12-22 08:15Z"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 140,
+      "reach": 124,
+      "saved": 2,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 9.0
+     },
+     "ig_ml": {
+      "views": 152,
+      "reach": 142,
+      "saved": 1,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 4.9
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-21",
@@ -2665,7 +2906,28 @@
      "ml": 1051,
      "checked": "2026-12-22 08:15Z"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_en": {
+      "views": 331,
+      "reach": 297,
+      "saved": 2,
+      "shares": 9,
+      "interactions": 31,
+      "avg_watch_s": 7.0
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 3.9
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-22",
@@ -2732,8 +2994,50 @@
    },
    "deleted": {
     "yt_en": "eEa3ScgK1r0 deleted 2026-12-22 ~08:45Z at Adhil's request",
-    "ig_en": "18208197874376667 still live: Instagram API refused delete (code 100/33); Adhil to delete in the app"
-   }
+    "ig_en": "18208197874376667 no longer returned by the API on 2026-12-23 (deleted in the app)"
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-23 ~03:55Z",
+     "ig_ml": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 15.7
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "type": "dua_adhkar",
+   "topic": "Hasbunallahu wa ni'mal wakil: said by Ibrahim when he was thrown into the fire and by Muhammad ﷺ when told 'a great army is gathering against you, so fear them' (Sahih al-Bukhari 4563, Ibn 'Abbas); it only increased them in faith (Qur'an 3:173); they returned with favor and bounty, no harm touched them (3:174); Ibn Kathir: when they relied on Allah, Allah took care of their worries",
+   "rotation_note": "Rotation: dua_adhkar after the 22nd's prophet_story. Bukhari 4563 / Qur'an 3:173-174 / Hasbunallah never used before (grep of log/scripts; on 28 Nov Bukhari 4563 was considered but left out because sunnah.com could not be opened). Ibrahim's fire (28 Nov, 21:69) is only named as context here, from 4563; the source is different.",
+   "source": "Opened today: sunnah.com/bukhari:4563 (WebFetch via search result; Book 65 Tafseer, in-book 65/85, USC-MSA 6/60/86; no grade shown, in Sahih al-Bukhari; Ibn 'Abbas; English quoted: '...was said by Abraham when he was thrown into the fire; and it was said by Muhammad when they (i.e. hypocrites) said, A great army is gathering against you, therefore, fear them, but it only increased their faith and they said: Allah is Sufficient for us, and He is the Best Disposer (of affairs, for us).' Arabic: حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ حِينَ أُلْقِيَ فِي النَّارِ...). api.quran.com v4 3:173 and 3:174 (text_uthmani; Saheeh International id 20, footnote 196077 'The one entrusted and relied upon; sufficient to manage all matters' removed from the card; Malayalam id 37 Cheriyamundam & Parappoor, chillu normalised). api.quran.com tafsir 169 (Ibn Kathir Abridged) on 3:172-175: Hamra' al-Asad context; quotes Bukhari's Ibn 'Abbas narration; on 3:174: 'for when they relied on Allah, Allah took care of their worries, He confounded the plots of their enemies'. Malayalam translation of the hadith and of Ibn Kathir's line is our own. Not used: Bukhari 4564 (Ibrahim's 'hasbiyallah' as last words), not opened today.",
+   "hook": {
+    "en": "Two prophets, one facing a fire and one facing an army, said the very same words. Do you know what they were?",
+    "ml": "ഒരാൾ തീയുടെ മുന്നിൽ, മറ്റൊരാൾ ഒരു സൈന്യത്തിന്റെ മുന്നിൽ. രണ്ട് പ്രവാചകന്മാർ ഒരേ വാക്കുകളാണ് പറഞ്ഞത്. അത് എന്താണെന്ന് അറിയാമോ?"
+   },
+   "hook_style": "7th run of the question-to-viewer hook; back to ~50s; first EN reel in en-IN Orus with inline salawat",
+   "len_s": {
+    "en": 55.3,
+    "ml": 58.9
+   },
+   "spoken_s": {
+    "en": 49.9,
+    "ml": 53.5
+   },
+   "voices": "EN en-IN-Chirp3-HD-Orus (salawat said inline), 'Hasbunallahu wa ni'mal wakeel' spliced in ar-XA-Chirp3-HD-Orus via ARABIC_SAY; ML ml-IN-Chirp3-HD-Orus rate 1.05. Loudness -16.0 / -16.4 LUFS. No speech-to-text here, so the names (Ibn Abbas, Ibrahim, Ibn Kathir) could not be machine-checked.",
+   "motion": "Theme 'hasbunallah' (engine/themes/hasbunallah.glsl): a night plain with one small steady lamp (no people, no animals; the lamp stands for no one). NEW 'tongues of fire' (Ibrahim: six flame tongues rise beyond the plain, flames only); NEW 'gathering torches' (torch lights appear one by one on the horizon and crowd together for 'a great army is gathering'); NEW 'the steady flame' (torches flicker hard while the lamp does not, under the words); NEW 'light that grows' (the lamp's glow widens as the torches fade, on 'increased them in faith'); dawn with a path of light home on 3:174; NEW 'clouds lifting' (low clouds part on Ibn Kathir's 'took care of their worries').",
+   "visual_variant": "ML uses 'hasbunallah_ml' (mirrored, emerald tint).",
+   "posting_plan": "IG EN ~08:05Z first, IG ML right after, then YT EN+ML after the 08:00Z quota reset.",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-23/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-23/ibadah-malayalam.mp4"
+   },
+   "status": "rendered and pushed; scheduled to publish ~08:05Z"
   }
  ],
  "learnings": [
@@ -2908,6 +3212,10 @@
   {
    "date": "2026-12-22",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 21 Dec EN (Bukhari 6416; question-to-viewer hook; posted back at 08:05Z) at ~20h: 324 views/291 reach, 7.0s watch, 2 saves, 9 shares (most EN shares ever; previous best 4 on 8 Dec), 31 interactions - the 2nd-best EN reach after 8 Dec (286 reach at ~2 weeks, so the 21st is on track to pass it). So undoing the 20th's 08:41Z slot brought reach back: 08:05-08:06Z posts on 19th/21st = 268/291 reach vs 124 at 08:41Z on the 20th (the 17th at 08:06Z was 109, so timing alone is not the whole story, but keep ~08:05Z). Shares jumped with the CTA naming a person to send it to ('someone you'd want beside you on the road'). ML IG 21 Dec: 0 views (posted 08:07Z) - ML now strictly alternates on/off since 15 Dec (on 15/16/18/20, off 17/19/21), which predicts 'on' today; still account-level, not content. Apply today (one deliberate change): keep the hook shape, ~08:05Z EN-first, and the 'send it to someone you want beside you on ...' CTA; the one change is length - a prophet story told in full per Adhil's 2026-12-20 rule (never compress a story until it stops making sense), so EN runs 99s (spoken ~92s) vs ~50s. Watch whether avg watch time (s) holds and whether completion-driven reach drops. Rotation: prophet_story (Nuh and his son, Qur'an 11:42-48 + 29:14, Ibn Kathir). YT addendum (08:15Z after quota reset): 21 Dec EN Short 461 views at ~24h (below the 680-1020 band but well above the 66 dip of the 19th), ML 1051 (in band); 20 Dec EN 403, ML 1010; 19 Dec EN still stuck at 66 vs ML 1336. EN YT keeps trailing ML YT while EN IG leads ML IG - the two platforms reward different languages for this channel."
+  },
+  {
+   "date": "2026-12-23",
+   "note": "14-day IG refresh (~03:55Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 22 Dec EN (Nuh, full 99s story) was deleted (YT at Adhil's request on the 22nd, IG no longer returned today), so yesterday's length test has no EN reading; ML 22 Dec got 1 view - the predicted 'on' day of the ML alternation did not happen (ML now off 21st and 22nd), so the alternation was noise; ML reach is account-level and still unexplained. EN settled: 21 Dec 331 views/297 reach/9 shares (CTA naming a person), 19 Dec 312/268, 20 Dec (08:41Z) 140/124. Question-to-viewer hook: 6 readable EN runs, watch 7.0-11.0s vs 4.2-4.8s for quote/narrative hooks. Apply today: back to the ~50s daily length (the full-story length stays for prophet stories only), keep the question hook, ~08:05Z EN-first, and the person-naming share CTA; the one change is the first EN reel in the new en-IN Orus voice with the salawat said inline (Adhil 2026-12-22), so watch whether avg watch time holds against the en-US band. Rotation: dua_adhkar (Hasbunallahu wa ni'mal wakil, Bukhari 4563 + Qur'an 3:173-174)."
   }
  ]
 }

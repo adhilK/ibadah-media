@@ -1,0 +1,82 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "hasbunallah",
+ "end_bg": 19,
+ "endcard": "Save this for the day fear comes",
+ "save": {
+  "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+  "tr": "“Allah is Sufficient for us, and He is the Best Disposer (of affairs, for us).”",
+  "ref": "Sahih al-Bukhari 4563 · Qur'an 3 : 173"
+ },
+ "card_hold": false,
+ "lines": [
+  {
+   "say": "Two prophets, one facing a fire and one facing an army, said the very same words. Do you know what they were?",
+   "bg": 10
+  },
+  {
+   "say": "Ibn Abbas said: Ibrahim said them when he was thrown into the fire.",
+   "cap": "Ibn ‘Abbas said: Ibrahim said them “when he was thrown into the fire”.",
+   "bg": 11
+  },
+  {
+   "say": "And the Prophet Muhammad, sallallahu alaihi wasallam, said them when people warned: A great army is gathering against you, so fear them.",
+   "cap": "And Muhammad ﷺ said them when they said: “A great army is gathering against you, therefore, fear them.”",
+   "bg": 12
+  },
+  {
+   "say": "Hasbunallahu wa ni'mal wakeel. Allah is sufficient for us, and He is the best Disposer of affairs.",
+   "scene": "d1",
+   "cap": "Ḥasbunallāhu wa ni‘mal wakīl: “Allah is Sufficient for us, and He is the Best Disposer (of affairs, for us).”",
+   "bg": 13
+  },
+  {
+   "say": "Allah tells us that the warning only increased them in faith.",
+   "scene": "v1",
+   "cap": "“But it [merely] increased them in faith…”",
+   "bg": 14
+  },
+  {
+   "say": "And how did it end? They returned with favor from Allah and bounty, no harm having touched them.",
+   "scene": "v2",
+   "cap": "“So they returned with favor from Allah and bounty, no harm having touched them.”",
+   "bg": 15
+  },
+  {
+   "say": "Ibn Kathir explains: when they relied on Allah, Allah took care of their worries.",
+   "cap": "Ibn Kathir: “when they relied on Allah, Allah took care of their worries.”",
+   "bg": 16
+  },
+  {
+   "say": "So the next time fear tells you what is gathering against you, say what they said.",
+   "bg": 17
+  },
+  {
+   "say": "Save this, and send it to someone who is afraid of what's coming.",
+   "cap": "Save this, and send it to someone who is afraid of what's coming 🤍",
+   "pause": 0.3,
+   "bg": 18
+  }
+ ],
+ "scenes": {
+  "d1": {
+   "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+   "tr": "“Allah is Sufficient for us, and He is the Best Disposer (of affairs, for us).”",
+   "ref": "Sahih al-Bukhari 4563"
+  },
+  "v1": {
+   "ar": "فَزَادَهُمْ إِيمَـٰنًا وَقَالُوا۟\nحَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+   "tr": "“…But it [merely] increased them in faith, and they said, ‘Sufficient for us is Allah, and [He is] the best Disposer of affairs.’”",
+   "ref": "Qur'an 3 : 173"
+  },
+  "v2": {
+   "ar": "فَٱنقَلَبُوا۟ بِنِعْمَةٍ مِّنَ ٱللَّهِ وَفَضْلٍ\nلَّمْ يَمْسَسْهُمْ سُوٓءٌ",
+   "tr": "“So they returned with favor from Allah and bounty, no harm having touched them.”",
+   "ref": "Qur'an 3 : 174"
+  }
+ }
+}
