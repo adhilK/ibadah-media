@@ -23,7 +23,7 @@
    "bg": 11
   },
   {
-   "say": "Then he found a well. So he climbed down, drank, and climbed back out.",
+   "say": "Then he found a well. He climbed down into it, and drank. Then he climbed back out.",
    "bg": 12
   },
   {
@@ -35,8 +35,16 @@
    "bg": 14
   },
   {
-   "say": "So he went all the way back down. He filled his shoe with water, and he gave the dog a drink.",
+   "say": "So he climbed all the way back down, and filled his shoe with water.",
    "bg": 15
+  },
+  {
+   "say": "He held the shoe in his mouth, because he needed both hands to climb.",
+   "bg": 20
+  },
+  {
+   "say": "And he gave the dog a drink.",
+   "bg": 21
   },
   {
    "say": "Allah thanked him for that, and forgave him.",
