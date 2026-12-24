@@ -436,11 +436,14 @@ def main(d):
 
 
 def toon_page(d, TL):
-    html = (ROOT / "reel.html").read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script><script src="toon3d.js"></script><script src="sets.js"></script>'
-                                    f'<script src="stories/{TL["story"]}.js"></script>')
+    html = (ROOT / "reel.html").read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script>' + (
+        '<script src="meshes.js"></script><script src="world.js"></script>' if TL.get("engine") == "world" else '<script src="toon3d.js"></script><script src="sets.js"></script>')
+        + f'<script src="stories/{TL["story"]}.js"></script>')
     # bright skies wash the white logo out: a deeper top scrim for this engine only
     html = html.replace("/*THEMECSS*/", "#shade{background:radial-gradient(ellipse 430px 210px at 50% 262px,rgba(2,12,9,.3),rgba(2,12,9,0) 100%),"
                         "linear-gradient(180deg,rgba(2,12,9,.62) 0%,rgba(2,12,9,.42) 13%,rgba(2,12,9,0) 27%,rgba(2,12,9,0) 58%,rgba(2,12,9,.5) 100%)}/*THEMECSS*/")
+    if TL.get("engine") == "world":  # the reference is clean and bright: no film grain, only a light scrim behind logo and captions
+        html = html.replace("/*THEMECSS*/", "#grain{display:none}#shade{background:linear-gradient(180deg,rgba(10,16,30,.42) 0%,rgba(10,16,30,.22) 14%,rgba(10,16,30,0) 26%,rgba(20,10,4,0) 56%,rgba(20,10,4,.22) 66%,rgba(20,10,4,.3) 100%)}.txt{text-shadow:0 2px 5px rgba(0,0,0,.75),0 4px 26px rgba(0,0,0,.6)}")
     page = ROOT / f"_reel_{d.name}.html"; page.write_text(html)
     return page
 
@@ -455,10 +458,10 @@ def render(d, TL):
     start = max(0, len(done) - 2) if resume else 0
     N = int(TL["duration"] * FPS)
     with sync_playwright() as p:
-        b = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+        b = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "--allow-file-access-from-files"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         page = ROOT / {"flat": "flat.html", "world3d": "world3d.html"}.get(TL.get("engine"), "reel.html")  # flat = cartoon pilot (2026-12-20)
-        if TL.get("engine") == "toon3d":  # painted 3D world (engine/toon3d.js + engine/stories/<story>.js) under our usual captions
+        if TL.get("engine") in ("toon3d", "world"):  # painted 3D world (engine/toon3d.js + engine/stories/<story>.js) under our usual captions
             page = toon_page(d, TL)
         if TL.get("theme") and not TL.get("engine"):  # per-video design: engine/themes/<theme>.glsl (+ optional .css)
             import re
@@ -473,7 +476,7 @@ def render(d, TL):
         pg.evaluate("tl => { window.TL = tl }", TL)
         pg.wait_for_function("window.READY === true")
         if TL.get("engine"):
-            pg.evaluate("renderAt(0)"); pg.wait_for_timeout(800)
+            pg.evaluate("renderAt(0)"); pg.wait_for_timeout(800); pg.wait_for_function("!W3.ready||W3.ready()"); pg.evaluate("renderAt(0)")
         err = pg.evaluate("window.SHERR || ''")
         if err: raise SystemExit("shader: " + err)
         if os.environ.get("PREVIEW"):
@@ -490,7 +493,7 @@ def render(d, TL):
         b.close()
     out = d / (d.name + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"),
-                    "-i", str(d / "vo.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "24" if TL.get("engine") == "toon3d" else "18",
+                    "-i", str(d / "vo.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", {"toon3d": "24", "world": "21"}.get(TL.get("engine"), "18"),
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
     shutil.rmtree(frames)
