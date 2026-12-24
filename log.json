@@ -3408,7 +3408,11 @@
    "ml_media_id": "18174661864472890",
    "ml_url": "https://www.instagram.com/reel/DhUntHKusnh/",
    "posted_utc_ml": "2026-12-24T07:03:04Z",
-   "status": "IG EN+ML published; YouTube pending (daily upload quota, retry 08:25Z)"
+   "status": "published: IG EN+ML = v1 (ablution scene missing), YouTube EN+ML = v2 (pilots/2026-12-24-steps-v2-*.mp4, quality pass, scene fixed)",
+   "yt_en_id": "qtD5bWHq2rk",
+   "yt_ml_id": "qTvRvTJqsxQ",
+   "yt_en_link": "https://youtube.com/shorts/qtD5bWHq2rk",
+   "yt_ml_link": "https://youtube.com/shorts/qTvRvTJqsxQ"
   },
   {
    "date": "2026-12-24",
