@@ -6,40 +6,50 @@ Two faceless Instagram Reel pages, posted once a day each:
 
 Both reels each day cover the **same topic**, written natively for each audience (not a word-for-word translation).
 
-## 0. CURRENT DAILY FORMAT (Adhil, 2026-12-24): read this first; it OVERRIDES anything below that disagrees
-Adhil approved the 3D painted-cartoon pilots and the Kokoro "Heart" voice as the daily format, and asked for: **better 3D quality, short but meaningful, easy to understand.** Sources, grading, translations and publishing (§1, §2, §5, §5b, §6) are unchanged, except that the old "no people" line is replaced by the rule below.
+## 0. CURRENT DAILY FORMAT (Adhil, 2026-12-24, second message: "future reels, follow this exact style and direction"): read first; it OVERRIDES anything below that disagrees
+He sent a reference reel (the story of Umar and Uwais al-Qarni). Our version of that look is `"engine": "world"`. (`toon3d` from earlier the same day is retired.) Sources, grading, translations and publishing (§1, §2, §5, §5b, §6) are unchanged. Follow the reference's STYLE and direction; never copy its characters, logo, script or shots.
 
-**What a daily reel is**
-- `"engine": "toon3d"` with a NEW `"story": "<slug>"` = `engine/stories/<slug>.js`, designed for today's topic. EN and ML share the same story file.
-- **Short: 35-50 s spoken (6-8 lines, EN about 85-115 words), then the 5 s save card.** One idea per reel. If a hadith or story cannot be told with its full context in ~60 s, pick a smaller piece of it or another topic. Never squeeze out the who/what/why (§7 lessons).
-- **Meaning first:** hook (a question or feeling) -> what the source says -> what it means for the viewer today -> one small thing to do -> save/share line. Every line must make sense to someone who has never heard the hadith.
-- **Easy words:** sentences under ~15 words, no scholarly terms; English words for Islamic ones (ablution, supplication, "peace be upon him").
-- **Pictures explain the line being spoken:** if you mute the reel, the scenes alone should tell the idea. 4-6 scenes, each showing an ACTION or change (walking, giving, a lamp being lit, rain arriving), not just someone standing.
-- **People:** adults, always faceless. No animals. Prophets, companions and the Prophet's household are never figures, not even faceless: light, a lantern, a path (§7).
+**What the style is**
+- A sunlit, richly textured miniature world: warm sand, cracked mud walls, stone, thatch, lush date palms, grass, mountains, deep blue sky with white clouds, long shadows. Golden evening and starry night for changes of mood.
+- Chunky figures in pleated robes with a dark ink outline. Crowds. Everyday props that belong to the story.
+- **The camera never rests:** high flights that swoop down to one person, slow pushes, orbits, looking down into things, close-ups of a hand or an object, and a blurred whip pan (`trans`) between places. **A new picture every 2-3 seconds.**
+- The picture always shows exactly what the sentence says, at the moment it is said.
+- Told as a story: a hook that makes people ask "why?", then who / where / what happened, a turning point, the hadith or verse itself, and what it means for the viewer today.
+
+**Adhil's decisions for it (2026-12-24)**
+- **Companions may be shown as robed figures whose face is only light** (`kind: 'glow'`). This replaces "companions only as light". The Prophet ﷺ and ALL prophets are still never shown as a figure in any form: show the listeners from behind, the place, or the path.
+- **Everyone else is faceless** (blank head, any headwear). Women modest, `kind: 'veil'`, blank face.
+- **Animals:** allowed when the story needs them, no eyes or mouth (dog, sheep, camel, birds are ready).
+- **Captions: our usual ones**, not the reference's one-word captions.
+- **Length 45-90 s depending on the story**: as short as it can be while keeping full context. EN about 110-200 words.
+- No music. Voices as below.
 
 **Voices**
-- English: `"voice": {"engine": "kokoro", "name": "af_heart", "rate": 0.92}` (free, local; `pip install kokoro-onnx soundfile`; the model downloads itself from GitHub releases). Write "peace be upon him", never "sallallahu alaihi wasallam"; captions use the sign via `cap`. Avoid Arabic words Kokoro says badly; new names go in KOKORO_PRON.
-- A dua or dhikr in Arabic: `{{Arabic with harakat}}` inside the `say` line + a `cap` (spoken by ar-XA-Chirp3-HD-Aoede). Qur'an is never recited by any voice.
-- Malayalam: `"voice": {"name": "ml-IN-Chirp3-HD-Orus", "rate": 1.05}`.
-- The narration is one uninterrupted track. Never cut or re-space it. Never add music or noise beds.
+- English: `"voice": {"engine": "kokoro", "name": "af_heart", "rate": 0.92}` (free, local; `pip install kokoro-onnx soundfile`; the model downloads itself from GitHub releases). Write "peace be upon him", never "sallallahu alaihi wasallam"; captions use the sign via `cap`. Easy words, sentences under ~15 words, English instead of Arabic terms (ablution, supplication). New names go in KOKORO_PRON.
+- A dua or dhikr in Arabic: `{{Arabic with harakat}}` in the `say` line + a `cap` (spoken by ar-XA-Chirp3-HD-Aoede). Qur'an is never recited by any voice.
+- Malayalam: `"voice": {"name": "ml-IN-Chirp3-HD-Orus", "rate": 1.05}`; leave the salawat out of `say`, keep the sign in `cap`.
+- The narration is one uninterrupted track. Never cut or re-space it.
 
-**Script fields** as §3, plus `"engine"`, `"story"`, `"voice"`, `"card_hold": false`, a `"bg"` scene id (10+) on every line, `"end_bg"`, `"tail": 5.0`, and optional discrete effects, e.g. `"sfx": [{"bg": 12, "k": "steps", "from": 0.5, "to": 4, "every": 0.5}, {"bg": 14, "k": "thud", "from": 1.2}]` (kinds: steps, thud, rumble, whoosh; mixed very low). Example: `pilots/2026-12-21-steps-toon-en.json`.
+**Script fields** as §3, plus `"engine": "world"`, `"story": "<slug>"`, `"voice"`, `"card_hold": false`, a `"bg"` scene id (10+) on every line, `"end_bg"`, `"tail": 5.0`, optional quiet effects `"sfx": [{"bg": 11, "k": "steps", "from": 0.3, "every": 0.6}, {"bg": 14, "k": "thud", "from": 1.2}]` (steps, thud, rumble, whoosh). Example: `pilots/2026-12-24-thirsty-{en,ml}.json`.
 
-**Story file:** copy `engine/stories/_template.js` (it documents the contract and framing). Ready-made parts in `engine/sets.js` (`W.sets`): house, street, mosque, hall, room, garden pieces (tree, palm, plant, hills), water, lantern, book, jar, basket, ground. In `toon3d.js`: `person`, `pose({walk, ph, dua, hold, sit})`, `grounded`, `windowArch`, `doorArch`, `gateArch`, `points`, `glow`, `textSprite`, `light(day|golden|dusk|night|dawn)`, `interior`. Build at least one new prop or set the topic needs and add it to sets.js if it is reusable. See `steps.js` for a full story.
-- Quality bar: smooth shapes use `TT({color, flat: false})` with 20+ segments; no flat single-colour rectangles for doors or windows; put people through `grounded()`; the camera always moves slowly; call `camAt` BEFORE `light()`; vary light and place between scenes.
-- Do not reuse the previous days' scene list: a new place, action or prop every day.
+**Story file** `engine/stories/<slug>.js`, shared by EN and ML so everything is timed from `ts`/`dur`: read `_world_template.js` (contract, framing numbers) and `thirsty.js` (a full story). In `engine/world.js`:
+- Land: `S.ground({height, shade, holes})`, `path`, `S.mountains`, `S.palms`, `S.grass(S.patch())`, `S.rocks`, `S.water`.
+- Buildings and props: `S.house` (mud / brick / sandstone / rubble), `S.wall`, `S.tent`, `S.canopy` (early mosque in Madinah), `S.well`, `S.kaaba`, `S.jar`, `S.basket`, `S.sack`, `S.rug`, `S.staff`, `S.fire`, `S.torch`, `box(w,h,d,texture)`.
+- People and animals: `person`, `pose` (arms by hand target: HANDS), `crowd(gather(n, x, z))`, `camel`, `dog`, `birds`, `model('sheep' | 'handopen' | 'handcup' | 'handgrip' | 'shoe')`.
+- Camera and light: `fly(ts, keyframes)`, `light('day' | 'golden' | 'dusk' | 'night', azimuth)`, `interior()` + `lamp()`.
+- New sculpted props: add an SDF to `engine/makemesh.py` (needs scikit-image) and re-run it; new materials: `engine/maketex.py`. Add at least one new prop, set or shot type per reel and keep reusable ones in world.js.
 
 **Build**
 ```
-PREVIEW=2 python3 engine/build.py work/en        # makes the voice + timeline (same for work/ml)
-python3 engine/preview.py work/en 1,3,6,9,...     # 2+ stills per scene -> prev_sheet.jpg; LOOK at it
-bash engine/go.sh work/en work/ml                 # repeat until ALL DONE (~10 min per pass, ~5 passes)
+PREVIEW=1 python3 engine/build.py work/en         # makes the voice + timeline (same for work/ml)
+python3 engine/preview.py work/en 1,3,6,8,...     # a still every ~2.5 s -> prev_sheet.jpg; LOOK at it, fix, repeat
+bash engine/go.sh work/en work/ml                 # foreground, Bash timeout 600000; repeat until ALL DONE (about 500 frames per reel per pass)
 ```
 Publish `work/en/en_sfx.mp4` and `work/ml/ml_sfx.mp4`.
-**Check before rendering, one still per scene in both languages:** every `bg` id really shows its own scene (2026-12-24: an `if (id <= 14)` placed before `id === 11` meant the ablution scene never appeared and a published reel showed a man standing at his door instead); heads clear of the hook, card and caption text; nobody cropped; no black sky or gaps; `OFF-FRAME at []`; no page errors. Fix, then render. After rendering, look at a contact sheet of the finished MP4 and check its length and sound level.
+**Check before rendering, in both languages:** every `bg` id shows its own scene and matches the words being spoken; nobody cropped or hidden behind a palm; no stretched textures, floating or sinking objects; heads clear of captions; `OFF-FRAME` empty except where someone deliberately walks into the shot; no page errors. After rendering, look at a contact sheet of the finished MP4 and check its length and sound level.
 
 ## 1. Content rules (non-negotiable)
-- **No faces, no animals, no depictions of prophets/companions.** Faceless adults are allowed in the toon3d format (§0, §7).
+- **No faces, no animals, no depictions of prophets/companions.** Faceless adults, light-faced companions and eyeless animals are allowed only as §0 describes; prophets never.
 - **No music.** Voice only.
 - **The voice never recites Qur'an.** Arabic appears on screen; the voice reads the translation and explanation only.
 - **Qur'an:** text and translations from Quran.com (api.quran.com v4). English = Saheeh International (id 20). Malayalam = Cheriyamundam Abdul Hameed & Kunhi Mohammed Parappoor (id 37). Copy translations exactly.
@@ -116,7 +126,7 @@ Both reels also go to the YouTube channel **Ibadah Daily** (@ibadahdailyquran, c
 ## 6. Learn and improve
 Every run, first pull the last 14 days of reels for both accounts (Composio `INSTAGRAM_GET_IG_USER_MEDIA` with `insights.metric(views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time)`), and append them to `log.json`. Compare hooks, topic types, length and posting time. Write one line in `log.json` → `learnings` on what to try next, and apply it to today's script. Change one variable at a time.
 
-## 7. Cartoon style: decisions and lessons (daily format since 2026-12-24, see §0)
+## 7. Cartoon style: decisions and lessons (background only; §0 has the current rules)
 Adhil wants to test reels in the style of two reference reels he liked plus the "2D characters in a painted 3D world" look of github.com/mromidev/claude-animated-shorts (use its backgrounds/camera/light ideas, not its character design or music). Decisions:
 - **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never drawn as figures, not even faceless (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Adhil, 2026-12-20: show their presence as **light or another non-human form**, e.g. a soft glow or orb, a lantern, a lit path, footprints of light, or the camera's point of view with faceless side characters reacting. Never a human-shaped light or silhouette, never a face, and the light never stands for Allah. Still no animals.
 - **Sound:** voice + REALLY subtle discrete SFX (footsteps, the rock, a soft whoosh on scene changes), mixed ~27 dB under the voice (engine/sfx.py). Never music, never constant noise beds (wind/crackle): Adhil heard those as "weird annoying music" (2026-12-20).
