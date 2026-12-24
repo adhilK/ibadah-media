@@ -493,7 +493,8 @@ def render(d, TL):
         b.close()
     out = d / (d.name + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"),
-                    "-i", str(d / "vo.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", {"toon3d": "24", "world": "21"}.get(TL.get("engine"), "18"),
+                    "-i", str(d / "vo.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", {"toon3d": "24", "world": "24"}.get(TL.get("engine"), "18"),
+                    *(["-maxrate", "9M", "-bufsize", "18M"] if TL.get("engine") == "world" else []),  # GitHub refuses files over 100 MB
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
     shutil.rmtree(frames)
