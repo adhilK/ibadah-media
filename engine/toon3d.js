@@ -9,7 +9,7 @@
 // People are 3D capsules with plain heads: NO faces, ever. No animals. Prophets/companions are never figures.
 (function () {
 const T = THREE; T.ColorManagement.legacyMode = false;
-const W = 720, HH = 1280;                       // render size (CSS-scaled to 1080x1920); ink widths scale with HH
+const Q = +(window.W3Q || 1080), W = Q, HH = Math.round(Q * 16 / 9);                       // render size (CSS-scaled to 1080x1920); ink widths scale with HH
 const canvas = document.getElementById('w3');
 canvas.width = W; canvas.height = HH;
 const R = new T.WebGLRenderer({canvas, antialias: false, preserveDrawingBuffer: true});
@@ -28,7 +28,7 @@ const V3 = (x, y, z) => new T.Vector3(x, y, z);
 
 // ---------------- two-tone shading (shade.ts) ----------------
 const TONE = {uLitCol: {value: V3(1.5, 1.44, 1.32)}, uShadeCol: {value: V3(.6, .58, .86)}, uShadeLift: {value: V3(.05, .06, .11)},
-  uLambert: {value: .35}, uSideK: {value: .84}, uTerm: {value: .2}, uSat: {value: 1.08}, uTT: {value: 1}};
+  uLambert: {value: .35}, uSideK: {value: .84}, uTerm: {value: .2}, uSat: {value: 1.08}, uTT: {value: 1}, uRim: {value: .28}};
 const LFB = T.ShaderChunk.lights_fragment_begin
   .replace("directLight.color *= ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap[ i ]",
            "sunVis = ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap[ i ]")
@@ -41,6 +41,10 @@ const TWO = `
   float skyK = mix( uSideK, 1.0, 0.5 + 0.5 * dot( geometry.normal, upV ) ); vec3 lit = uLitCol * mix( 1.0, ndl, uLambert );
   vec3 alb = max( mix( vec3( dot( diffuseColor.rgb, vec3( 0.2126, 0.7152, 0.0722 ) ) ), diffuseColor.rgb, uSat ), 0.0 );
   vec3 tt = alb * mix( uShadeCol, lit, sunTerm ) * skyK + uShadeLift * ( 1.0 - sunTerm );
+  float rimK = pow( 1.0 - max( dot( geometry.normal, geometry.viewDir ), 0.0 ), 3.0 ) * smoothstep( -0.2, 0.7, dot( geometry.normal, upV ) * 0.5 + dot( geometry.normal, sunV ) * 0.5 + 0.3 );
+  #ifndef FLAT_SHADED
+  tt += uLitCol * alb * rimK * uRim;
+  #endif
   reflectedLight.directDiffuse = mix( reflectedLight.directDiffuse, tt, uTT );
   reflectedLight.indirectDiffuse = mix( reflectedLight.indirectDiffuse, vec3( 0.0 ), uTT ); }
 #endif`;
@@ -49,9 +53,9 @@ function TT(o) { // o: color | {color, map, side, emissive}
   const m = new T.MeshLambertMaterial({color: o.color ?? 0xffffff, map: o.map || null, side: o.side || T.FrontSide, flatShading: o.flat !== false,
     emissive: o.emissive || 0x000000, vertexColors: !!o.vc});
   m.onBeforeCompile = sh => { Object.assign(sh.uniforms, TONE);
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uLitCol; uniform vec3 uShadeCol; uniform vec3 uShadeLift; uniform float uLambert; uniform float uSideK; uniform float uTerm; uniform float uSat; uniform float uTT;')
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uLitCol; uniform vec3 uShadeCol; uniform vec3 uShadeLift; uniform float uLambert; uniform float uSideK; uniform float uTerm; uniform float uSat; uniform float uTT; uniform float uRim;')
       .replace('#include <lights_fragment_begin>', 'float sunVis = 1.0;\n' + LFB).replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\n' + TWO) };
-  m.customProgramCacheKey = () => 'tt2'; return m }
+  m.customProgramCacheKey = () => 'tt3'; return m }
 
 // ---------------- painted textures (paint.ts style) ----------------
 function rng(seed) { let s = (seed * 9301 + 49297) % 233280 || 1; return () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646 } }
@@ -152,25 +156,61 @@ function interior(lit = .9) { // lamps/point lights do the work: ordinary Lamber
 
 // ---------------- faceless people ----------------
 const SKIN = [0xc58a5e, 0x9a6440, 0xe0b08a, 0xb07850];
-function person(robe, wrap, skin, opt = {}) { const g = new T.Group();
-  const rb = TT(robe), sk = TT(skin), wr = TT(wrap);
-  const pts = []; for (let i = 0; i <= 10; i++) { const y = i / 10 * 1.35; pts.push(new T.Vector2(.42 - .16 * (i / 10) + .04 * Math.sin(i * .9), y)) }
-  g.add(mesh(new T.LatheGeometry(pts, 12), rb));
-  const sh = mesh(new T.SphereGeometry(.3, 12, 8), rb); sh.scale.set(1, .55, 1); sh.position.y = 1.34; g.add(sh);
-  const head = mesh(new T.SphereGeometry(.27, 16, 12), sk); head.position.y = 1.66; head.scale.set(.95, 1.05, .95); g.add(head);   // plain head: NO face
-  const cap = mesh(new T.SphereGeometry(.29, 16, 8, 0, Math.PI * 2, 0, Math.PI * .42), wr); cap.position.y = 1.68; g.add(cap);
-  if (opt.turban) { const tb = mesh(new T.TorusGeometry(.25, .09, 8, 18), wr); tb.rotation.x = Math.PI / 2; tb.position.y = 1.76; g.add(tb) }
-  if (opt.tail) { const tl = mesh(new T.BoxGeometry(.18, .5, .06), wr); tl.position.set(0, 1.45, -.24); g.add(tl) }
-  const arms = []; for (const s of [-1, 1]) { const p = new T.Group(); p.position.set(.36 * s, 1.3, 0);
-    const a = mesh(new T.CapsuleGeometry(.09, .5, 4, 8), rb); a.position.y = -.3; p.add(a);
-    const hd = mesh(new T.SphereGeometry(.09, 8, 6), sk); hd.position.y = -.6; p.add(hd); p.rotation.z = .12 * s; g.add(p); arms.push(p) }
-  const legs = []; for (const s of [-1, 1]) { const l = mesh(new T.CapsuleGeometry(.08, .18, 4, 6), TT(0x3a2a22)); l.position.set(.15 * s, .1, 0); g.add(l); legs.push(l) }
-  g.userData = {arms, legs}; return g }
-function pose(p, o = {}) { const a = p.userData.arms, L = p.userData.legs; const dua = o.dua || 0, walk = o.walk || 0, ph = o.ph || 0, hold = o.hold || 0;
+// Smooth-shaded (flat:false) with enough segments that neither the shading nor the ink pass shows facets.
+const cloth = hex => ctex('cloth' + hex, 256, 256, (g, r) => { g.fillStyle = '#fff'; g.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 46; i++) { g.strokeStyle = pick(r, ['rgba(120,100,120,.10)', 'rgba(255,255,255,.5)', 'rgba(90,80,110,.07)']); g.lineWidth = 2 + r() * 7; const x = r() * 256; g.beginPath(); g.moveTo(x, 256); g.quadraticCurveTo(x + (r() - .5) * 18, 130, x + (r() - .5) * 10, r() * 110); g.stroke() } });
+function person(robe, wrap, skin, opt = {}) { const g = new T.Group(), top = new T.Group(), S = (c, m) => TT({color: c, map: m || null, flat: false});
+  const rb = S(robe, cloth('a')), sk = S(skin), wr = S(wrap);
+  // robe: narrow shoulders, straight body, flared hem with soft folds that die out towards the chest
+  const prof = [[.40, 0], [.405, .03], [.375, .22], [.345, .45], [.325, .7], [.315, .92], [.31, 1.08], [.295, 1.2], [.24, 1.31], [.14, 1.385], [.085, 1.41]].map(q => new T.Vector2(q[0], q[1]));
+  const lg = new T.LatheGeometry(new T.SplineCurve(prof).getPoints(26), 48); { const p = lg.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), th = Math.atan2(z, x);
+    const f = 1 + .05 * Math.sin(th * 9 + 1) * Math.pow(Math.max(0, 1 - y / 1.05), 1.3); p.setXYZ(i, x * f, y, z * f * .86) } lg.computeVertexNormals();
+    // weld the seam normals of the lathe
+    const n = lg.attributes.normal, row = 27, last = 48 * row; for (let j = 0; j < row; j++) { const v = V3(n.getX(j) + n.getX(last + j), n.getY(j) + n.getY(last + j), n.getZ(j) + n.getZ(last + j)).normalize(); n.setXYZ(j, v.x, v.y, v.z); n.setXYZ(last + j, v.x, v.y, v.z) } }
+  const body = mesh(lg, rb); g.add(body); g.add(top);
+  const neck = mesh(new T.CylinderGeometry(.085, .1, .16, 18), sk); neck.position.y = 1.42; top.add(neck);
+  const head = mesh(new T.SphereGeometry(.235, 36, 26), sk); head.position.y = 1.67; head.scale.set(.92, 1.1, .96); top.add(head);   // plain head: NO face
+  if (opt.turban) { for (const [r, y, w] of [[.2, 1.79, .085], [.17, 1.87, .08]]) { const tb = mesh(new T.TorusGeometry(r, w, 14, 36), wr); tb.rotation.x = Math.PI / 2 + .1; tb.position.y = y; top.add(tb) }
+    const dm = mesh(new T.SphereGeometry(.17, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), wr); dm.position.y = 1.87; top.add(dm) }
+  else { const kp = [[.232, 0], [.236, .02], [.228, .13], [.19, .19], [.1, .215], [0, .22]].map(q => new T.Vector2(q[0], q[1])); const cap = mesh(new T.LatheGeometry(kp, 36), wr); cap.position.y = 1.745; cap.rotation.x = -.06; cap.scale.z = 1.03; top.add(cap) }
+  if (opt.tail) { const tl = mesh(new T.CapsuleGeometry(.075, .4, 6, 14), wr); tl.scale.z = .4; tl.position.set(0, 1.5, -.25); top.add(tl) }
+  const arms = []; for (const s of [-1, 1]) { const p = new T.Group(); p.position.set(.235 * s, 1.235, 0);
+    const sh = mesh(new T.SphereGeometry(.108, 24, 16), rb); sh.position.y = -.02; p.add(sh);
+    const a = mesh(new T.LatheGeometry([[.105, 0], [.1, -.2], [.112, -.42], [.13, -.56], [.1, -.555]].map(q => new T.Vector2(q[0], q[1])).reverse(), 22), rb); p.add(a);
+    const hd = mesh(new T.SphereGeometry(.075, 18, 14), sk); hd.scale.set(.8, 1.25, .95); hd.position.y = -.62; p.add(hd); p.rotation.z = .1 * s; top.add(p); arms.push(p) }
+  const legs = []; for (const s of [-1, 1]) { const l = mesh(new T.CapsuleGeometry(.075, .16, 6, 14).rotateX(Math.PI / 2), S(0x4a3226)); l.position.set(.14 * s, .07, .06); g.add(l); legs.push(l) }
+  g.userData = {arms, legs, top, body}; return g }
+// o: walk 0..1 with phase ph, dua (hands raised), hold (hands forward), sit (kneeling/sitting on the floor), y
+function pose(p, o = {}) { const u = p.userData, a = u.arms, L = u.legs; const dua = o.dua || 0, walk = o.walk || 0, ph = o.ph || 0, hold = o.hold || 0, sit = o.sit || 0;
   for (let k = 0; k < 2; k++) { const s = k ? 1 : -1;
-    a[k].rotation.x = lerp(Math.sin(ph + k * Math.PI) * .55 * walk, -1.25, Math.max(dua, hold * .9)); a[k].rotation.z = .12 * s - .35 * s * dua;
-    L[k].position.z = Math.sin(ph + k * Math.PI) * .22 * walk; L[k].position.y = .1 + Math.max(0, Math.cos(ph + k * Math.PI)) * .08 * walk }
+    a[k].rotation.x = lerp(Math.sin(ph + k * Math.PI) * .55 * walk, -1.25, Math.max(dua, hold * .9)); a[k].rotation.z = .1 * s - .42 * s * dua;
+    L[k].position.z = .06 + Math.sin(ph + k * Math.PI) * .16 * walk; L[k].position.y = .07 + Math.max(0, Math.cos(ph + k * Math.PI)) * .08 * walk; L[k].visible = sit < .5 }
+  u.top.position.y = -.56 * sit; u.body.scale.set(1 + .32 * sit, 1 - .4 * sit, 1 + .5 * sit); u.top.rotation.z = Math.sin(ph) * .02 * walk;
   p.position.y = (o.y || 0) + Math.abs(Math.sin(ph)) * .05 * walk }
+
+// ---------------- arched windows and doors (never a flat yellow rectangle) ----------------
+function archShape(w, h, S = T.Shape) { const s = new S(), r = w / 2; s.moveTo(-r, 0); s.lineTo(r, 0); s.lineTo(r, h - r); s.absarc(0, h - r, r, 0, Math.PI, false); s.lineTo(-r, 0); return s }
+function archUV(g, w, h) { const p = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) / w + .5, p.getY(i) / h); return g }
+const winTex = lit => ctex(lit ? 'winlit' : 'windark', 256, 384, (g, r) => { const gr = g.createRadialGradient(128, 250, 10, 128, 220, 260);
+  if (lit) { gr.addColorStop(0, '#ffe9ae'); gr.addColorStop(.45, '#f6b960'); gr.addColorStop(1, '#a85a28') } else { gr.addColorStop(0, '#5d7884'); gr.addColorStop(1, '#22333f') } g.fillStyle = gr; g.fillRect(0, 0, 256, 384);
+  g.fillStyle = lit ? 'rgba(150,60,30,.35)' : 'rgba(190,200,200,.14)'; g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(90, 180, 30, 384); g.lineTo(0, 384); g.fill(); g.beginPath(); g.moveTo(256, 0); g.quadraticCurveTo(166, 180, 226, 384); g.lineTo(256, 384); g.fill();
+  g.strokeStyle = '#4a2c18'; g.lineWidth = 12; g.beginPath(); g.moveTo(128, 0); g.lineTo(128, 384); g.moveTo(0, 150); g.lineTo(256, 150); g.stroke(); g.lineWidth = 5; // turned-wood lattice in the lower half
+  for (let i = -8; i < 12; i++) { g.beginPath(); g.moveTo(i * 32, 384); g.lineTo(i * 32 + 234, 150); g.moveTo(i * 32 + 234, 384); g.lineTo(i * 32, 150); g.stroke() } });
+const doorwayTex = () => ctex('doorway', 384, 640, (g, r) => { const gr = g.createLinearGradient(0, 0, 0, 640); gr.addColorStop(0, '#8a4a1e'); gr.addColorStop(.35, '#e2a04c'); gr.addColorStop(.72, '#ffdf9a'); gr.addColorStop(1, '#c98a48'); g.fillStyle = gr; g.fillRect(0, 0, 384, 640);
+  for (const [w, h, c] of [[250, 440, 'rgba(120,64,26,.55)'], [224, 414, '#f7c877'], [120, 270, 'rgba(110,60,28,.6)'], [100, 250, '#2f7a5c']]) { g.fillStyle = c; const y = 520, q = w / 2; g.beginPath(); g.moveTo(192 - q, y); g.lineTo(192 - q, y - h + q); g.arc(192, y - h + q, q, Math.PI, 0); g.lineTo(192 + q, y); g.fill() }
+  g.fillStyle = '#8f2f28'; g.beginPath(); g.moveTo(110, 520); g.lineTo(274, 520); g.lineTo(384, 640); g.lineTo(0, 640); g.fill(); g.strokeStyle = '#e0b866'; g.lineWidth = 5; for (let i = 0; i < 4; i++) { const y = 532 + i * i * 9; g.beginPath(); g.moveTo(100 - i * 26, y); g.lineTo(284 + i * 26, y); g.stroke() }
+  for (const x of [128, 192, 256]) { const y = x === 192 ? 175 : 215; g.strokeStyle = '#4a2c18'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, 0); g.lineTo(x, y); g.stroke(); const l = g.createRadialGradient(x, y + 10, 2, x, y + 10, 46); l.addColorStop(0, 'rgba(255,252,225,1)'); l.addColorStop(.3, 'rgba(255,232,160,.85)'); l.addColorStop(1, 'rgba(255,215,120,0)'); g.fillStyle = l; g.beginPath(); g.arc(x, y + 10, 46, 0, 7); g.fill() } });
+const FRAME = {};
+function arched(w, h, faceMat, frameMat, bw = .11, depth = .16) { const g = new T.Group(), k = [w, h, bw].join();
+  const F = FRAME[k] = FRAME[k] || (() => { const face = archUV(new T.ShapeGeometry(archShape(w, h), 20), w, h), sh = archShape(w + bw * 2, h + bw); sh.holes.push(archShape(w, h, T.Path)); return {face, ring: new T.ExtrudeGeometry(sh, {depth, bevelEnabled: false, curveSegments: 20})} })();
+  const f = new T.Mesh(F.face, faceMat); f.position.z = .01; g.add(f); g.add(mesh(F.ring, frameMat)); g.userData.face = f; return g }
+function windowArch(w, h, lit, frame, sill = true) { const fm = TT(frame), g = arched(w, h, new T.MeshBasicMaterial({map: winTex(lit)}), fm); if (sill) { const s = mesh(new T.BoxGeometry(w + .42, .12, .32), fm); s.position.set(0, -.06, .13); g.add(s) }
+  g.userData.lit = m => { g.userData.face.material.map = winTex(m) }; return g }
+function doorArch(w, h, wood, frame) { const g = arched(w, h, TT({map: rep(P.wood(wood), 1, 1)}), TT({map: P.plaster(frame)}), .16, .14); const st = TT(0x3a2418), br = TT({color: 0xd8b46a, flat: false});
+  const mid = mesh(new T.BoxGeometry(.05, h - .05, .05), st); mid.position.set(0, h / 2, .03); g.add(mid); for (const s of [-1, 1]) { const k = mesh(new T.SphereGeometry(.05, 14, 10), br); k.position.set(s * .12, h * .45, .06); g.add(k) } return g }
+function gateArch(w, h, frame) { return arched(w, h, new T.MeshBasicMaterial({map: doorwayTex()}), TT(frame), .22, .4) }   // lit open doorway of a mosque
+// soft round contact shadow so people never look pasted on the ground
+function grounded(p, r = .62) { const m = new T.Mesh(new T.PlaneGeometry(r * 2, r * 2).rotateX(-Math.PI / 2), new T.MeshBasicMaterial({map: DOT, color: 0x120c1c, transparent: true, opacity: .42, depthWrite: false})); m.position.y = .015; m.layers.set(NOINK); p.add(m); return p }
 
 // ---------------- particles (NOINK) ----------------
 const DOT = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); const r = g.createRadialGradient(32, 32, 0, 32, 32, 32);
@@ -232,6 +272,7 @@ const gradeMat = fs(`uniform sampler2D tC;uniform float sat,expo;uniform vec3 ti
 vec3 enc(vec3 c){c=clamp(c,0.,1.);return mix(c*12.92,1.055*pow(c,vec3(1./2.4))-.055,step(vec3(.0031308),c));}
 void main(){vec3 c=texture2D(tC,vUv).rgb*expo;float pk=max(c.r,max(c.g,c.b));if(pk>.78){float k=.78+.22*(1.-exp(-(pk-.78)/.22));c*=k/pk;}
  vec3 s=enc(c);s=mix(s,s*s*(3.-2.*s),.22);float y=dot(s,vec3(.2126,.7152,.0722));s=vec3(y)+sat*(s-vec3(y));s+=tintS*(1.-smoothstep(0.,.55,y));
+ vec2 q=vUv-.5;s*=1.-.16*smoothstep(.34,.80,length(q*vec2(1.,.86)));s+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)/255.;
  gl_FragColor=vec4(clamp(s,0.,1.),1.);}`, {tC: {value: rtB.texture}, sat: {value: 1.06}, expo: {value: 1}, tintS: {value: V3(.006, .0, .02)}});
 const fsScene = new T.Scene(), fsCam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1), quad = new T.Mesh(new T.PlaneGeometry(2, 2), maskMat); quad.frustumCulled = false; fsScene.add(quad);
 const POST = {focus: 10, cInf: 0, ink: 1, expo: 1, sat: 1.06};
@@ -251,7 +292,7 @@ function frameRender() {
 let LOOK = new T.Vector3();
 function camAt(p, l, fov) { cam.position.copy(p); cam.lookAt(l); LOOK.copy(l); if (fov) { cam.fov = fov; cam.updateProjectionMatrix() } sun.target.position.copy(l); sun.target.updateMatrixWorld() }
 const shake = (t, a) => V3(Math.sin(t * 61) * a, Math.sin(t * 47 + 1) * a, 0);
-const W3 = window.W3 = {T, scene, cam, sun, hemi, R, TT, P, rep, jitter, mesh, rock, box, person, pose, points, glow, textSprite, light, interior, camAt, shake,
+const W3 = window.W3 = {T, scene, cam, sun, hemi, R, TT, P, rep, jitter, mesh, rock, box, windowArch, doorArch, gateArch, arched, grounded, person, pose, points, glow, textSprite, light, interior, camAt, shake,
   POST, H, fbm, clamp, lerp, sm, V3, SKIN, NOINK, moon,
   story: null,
   render(t, TL) { if (!this.story) return; if (!this._built) { this.story.build(this, TL); this._built = true }

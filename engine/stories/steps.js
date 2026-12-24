@@ -25,15 +25,12 @@ S.build = function (W, TL) { T = W.T; const {TT, P, rep, mesh, jitter, V3, H} = 
     if (Math.abs(x + w / 2 - X1) < 13) { x = X1 + 13; i++; continue }
     const hs = new T.Group(); const body = mesh(new T.BoxGeometry(w, h, 5), TT({map: rep(P.plaster(c), w / 4, h / 4)})); body.position.set(0, h / 2, -2.5); hs.add(body);
     const par = mesh(new T.BoxGeometry(w + .3, .35, 5.3), TT({map: rep(P.plaster(c), 1, .2)})); par.position.set(0, h + .17, -2.5); hs.add(par);
-    const door = mesh(new T.BoxGeometry(1.3, 2.3, .15), TT({map: P.wood(acc === '#2f5d8a' ? '#2f5d8a' : '#7a4a2a')})); door.position.set(-w / 4, 1.15, .02); hs.add(door);
-    const da = mesh(new T.CylinderGeometry(.65, .65, .15, 16, 1, false, 0, Math.PI), door.material); da.rotation.set(Math.PI / 2, 0, Math.PI / 2); da.position.set(-w / 4, 2.3, .02); hs.add(da);
+    const door = W.doorArch(1.3, 2.7, acc === '#2f5d8a' ? '#3a6a96' : '#8a5630', '#d8bc90'); door.position.set(-w / 4, 0, .0); hs.add(door);
     const rows = Math.floor((h - 2.6) / 2.2); for (let r = 0; r < Math.max(1, rows); r++) for (const wx of [w / 4, -w / 4 + (r ? 0 : 99)]) { if (wx > 50) continue;
-      const lit = H(i * 7 + r) > .45; const wm = new T.MeshBasicMaterial({color: lit ? 0xffd48a : 0x3a4a5a});
-      const wn = new T.Mesh(new T.PlaneGeometry(.9, 1.3), wm); wn.position.set(wx, 3.2 + r * 2.2, .03); hs.add(wn); const wt = new T.Mesh(new T.CircleGeometry(.45, 12, 0, Math.PI), wm); wt.position.set(wx, 3.85 + r * 2.2, .03); hs.add(wt);
-      const fr = mesh(new T.BoxGeometry(1.1, .12, .25), TT(acc)); fr.position.set(wx, 2.5 + r * 2.2, .1); hs.add(fr); wn.userData.lit = lit; (S.wins = S.wins || []).push(wn) }
+      const lit = H(i * 7 + r) > .45, wn = W.windowArch(.9, 1.55, lit, acc); wn.position.set(wx, 2.85 + r * 2.2, 0); hs.add(wn); if (lit) (S.wins = S.wins || []).push(wn) }
     if (H(i + 9) > .45) { const aw = mesh(new T.BoxGeometry(2, .08, 1.2), TT({map: P.fabric(acc, '#f2e6cc')})); aw.position.set(w / 4, 2.55, .55); aw.rotation.x = .35; hs.add(aw) }
     if (H(i + 11) > .5) { const pot = mesh(new T.CylinderGeometry(.3, .22, .5, 8), TT({map: P.plaster('#b0603a')})); pot.position.set(w / 2 - .5, .45, .4); hs.add(pot);
-      const pl = mesh(jitter(new T.IcosahedronGeometry(.5, 0), .2, i), TT(0x4f9a46)); pl.position.set(w / 2 - .5, 1.0, .4); hs.add(pl) }
+      const pl = mesh(jitter(new T.IcosahedronGeometry(.5, 2), .13, i), TT(0x4f9a46)); pl.position.set(w / 2 - .5, 1.0, .4); hs.add(pl) }
     if (i % 3 === 1) { const ln = W3.glow(0xffc070, 1.2); ln.position.set(w / 2 - .1, 2.9, .5); hs.add(ln); (S.lamps = S.lamps || []).push(ln) }
     hs.position.set(x + w / 2, 0, -4); G.town.add(hs); if (i === 8) S.doorX = x + w / 2 - w / 4; x += w + .05; i++ }
   // palms/trees on the south edge (foreground, framing)
@@ -49,16 +46,14 @@ S.build = function (W, TL) { T = W.T; const {TT, P, rep, mesh, jitter, V3, H} = 
     const body = mesh(new T.BoxGeometry(16, 8, 12), wall); body.position.set(0, 4, -8); g.add(body);
     const cor = mesh(new T.BoxGeometry(16.6, .6, 12.6), TT({map: P.plaster('#d8c49a')})); cor.position.set(0, 8.2, -8); g.add(cor);
     const drum = mesh(new T.CylinderGeometry(4.6, 4.8, 2, 20), wall); drum.position.set(0, 9.4, -8); g.add(drum);
-    const dome = mesh(new T.SphereGeometry(4.6, 24, 14, 0, Math.PI * 2, 0, Math.PI / 2), TT(0x2f8a62)); dome.scale.y = 1.15; dome.position.set(0, 10.4, -8); g.add(dome);
+    const dome = mesh(new T.SphereGeometry(4.95, 48, 28, 0, Math.PI * 2, 0, Math.PI / 2), TT({color: 0x2f8a62, flat: false})); dome.scale.y = 1.15; dome.position.set(0, 10.3, -8); g.add(dome);
     const fin = mesh(new T.CylinderGeometry(.08, .08, 1.6, 6), TT(0xd8b46a)); fin.position.set(0, 16.4, -8); g.add(fin);
     const cr = mesh(new T.TorusGeometry(.45, .1, 6, 16, Math.PI * 1.5), TT(0xd8b46a)); cr.position.set(0, 17.5, -8); cr.rotation.z = Math.PI * .75; g.add(cr);
     const mn = mesh(new T.CylinderGeometry(1, 1.2, 20, 12), wall); mn.position.set(10, 10, -10); g.add(mn);
     const bal = mesh(new T.CylinderGeometry(1.6, 1.6, .4, 12), TT({map: P.plaster('#d8c49a')})); bal.position.set(10, 15, -10); g.add(bal);
     const cap = mesh(new T.ConeGeometry(1.1, 3, 12), TT(0x2f8a62)); cap.position.set(10, 21.5, -10); g.add(cap);
-    const door = new T.Mesh(new T.PlaneGeometry(3, 4.4), new T.MeshBasicMaterial({color: 0xffd98a})); door.position.set(0, 2.2, -1.95); g.add(door); S.mdoor = door;
-    const da = new T.Mesh(new T.CircleGeometry(1.5, 16, 0, Math.PI), door.material); da.position.set(0, 4.4, -1.95); g.add(da);
-    const arch = mesh(new T.TorusGeometry(1.75, .25, 8, 20, Math.PI), TT(0xd8b46a)); arch.position.set(0, 4.4, -1.9); g.add(arch);
-    for (const s of [-1, 1]) for (let k = 0; k < 2; k++) { const wn = new T.Mesh(new T.PlaneGeometry(1.2, 2.2), new T.MeshBasicMaterial({color: 0xffd48a})); wn.position.set(s * (3.8 + k * 2.8), 3.2, -1.95); g.add(wn) }
+    const gate = W.gateArch(3.2, 5.4, 0xd8b46a); gate.position.set(0, 0, -1.99); g.add(gate);
+    for (const s of [-1, 1]) for (let k = 0; k < 2; k++) { const wn = W.windowArch(1.2, 2.8, true, 0xd8c49a); wn.position.set(s * (3.8 + k * 2.6), 2, -1.99); g.add(wn) }
     const dg = W3.glow(0xffd28a, 9); dg.position.set(0, 2.4, -1.5); g.add(dg); S.mglow = dg;
     const steps = mesh(new T.BoxGeometry(5, .3, 1.2), TT({map: P.stone('#d8c0a0')})); steps.position.set(0, .15, -1.4); g.add(steps);
     g.position.set(X1, 0, 0); G.town.add(g) }
@@ -80,12 +75,12 @@ S.build = function (W, TL) { T = W.T; const {TT, P, rep, mesh, jitter, V3, H} = 
     for (let k = 0; k < 5; k++) { const l = W3.glow(0xffc070, 1.8); l.position.set(-7 + k * 3.5, 7, -2); g.add(l) }
     S.ml = new T.PointLight(0xffd8a0, 0, 40, 1.4); S.ml.position.set(0, 8, 2); S.ml.castShadow = true; g.add(S.ml);
     g.position.set(0, 0, -200) }
-  MAN = W3.person(0xf6f1e4, 0xffffff, W3.SKIN[0]); G.town.add(MAN);
+  MAN = W3.grounded(W3.person(0xf6f1e4, 0xffffff, W3.SKIN[0])); G.town.add(MAN);
   for (let k = 0; k < 40; k++) { const b = W3.textSprite('+1', '#ffd25a', .55); b.visible = false; W.scene.add(b); BUDS.push(b) }
   const blot = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#1a1412'; g.beginPath(); for (let a = 0; a < 6.3; a += .5) { const r = 34 + Math.sin(a * 3) * 8; g.lineTo(64 + Math.cos(a) * r, 64 + Math.sin(a) * r) } g.fill();
     g.strokeStyle = '#ffd25a'; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(34, 34); g.lineTo(94, 94); g.moveTo(94, 34); g.lineTo(34, 94); g.stroke(); const t = new T.CanvasTexture(c); t.encoding = T.sRGBEncoding; return t })();
   for (let k = 0; k < 40; k++) { const s = new T.Sprite(new T.SpriteMaterial({map: blot, transparent: true, depthWrite: false, depthTest: false})); s.scale.set(.45, .45, 1); s.layers.set(W.NOINK); s.visible = false; W.scene.add(s); SINS.push(s) }
-  const tones = W3.SKIN, robes = [0xf6f1e4, 0xcfd8d2, 0xe9dcc0, 0xd8e4ea, 0xf0e6d0]; for (let k = 0; k < 10; k++) { const p = W3.person(robes[k % 5], 0xffffff, tones[k % 4], {turban: k % 3 === 0}); G.town.add(p); CROWD.push(p) }
+  const tones = W3.SKIN, robes = [0xf6f1e4, 0xcfd8d2, 0xe9dcc0, 0xd8e4ea, 0xf0e6d0]; for (let k = 0; k < 10; k++) { const p = W3.grounded(W3.person(robes[k % 5], 0xffffff, tones[k % 4], {turban: k % 3 === 0})); G.town.add(p); CROWD.push(p) }
   DROPS = W3.points(60, .09, 0x9ad8ff, false); MOTES = W3.points(200, .16, 0xffe2a0);
   // counters (DOM chips under the captions)
   const css = 'position:absolute;top:1650px;height:64px;padding:0 30px;border-radius:32px;display:flex;align-items:center;font-family:Inter,ML;font-weight:700;font-size:32px;letter-spacing:2px;opacity:0;z-index:5';
@@ -96,10 +91,10 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp,
   BUDS.forEach(b => b.visible = false); SINS.forEach(b => b.visible = false); DROPS.visible = MOTES.visible = false; CROWD.forEach(p => p.visible = false); S.ml.intensity = 0;
   const walking = id >= 12 && id <= 14, x = S.doorX + WM.pos(t), ph = t < WM.w0 ? 0 : (t < WM.f0 ? (t - WM.w0) / WM.p1 * Math.PI : ((WM.w1 - WM.w0) / WM.p1 + (t - WM.f0) / WM.p2) * Math.PI);
   const day = clamp((t - 2) / 30, 0, 1);
-  if (id <= 14) { show('town'); MAN.visible = true; if (MAN.parent !== G.town) G.town.add(MAN);
+  if (id <= 14 && id !== 11) { show('town'); MAN.visible = true; if (MAN.parent !== G.town) G.town.add(MAN);
     MAN.position.set(x, 0, -.9); MAN.rotation.y = id === 10 ? Math.PI * .25 : Math.PI / 2; W.pose(MAN, {walk: walking && t >= WM.w0 && t < WM.f1 + .1 ? 1 : 0, ph, y: .18});
-    if (S.wins) S.wins.forEach(w => w.material.color.set(w.userData.lit && day < .5 ? 0xffd48a : 0x55707a));
-    if (id === 10) { const k = sm(ts / 6); camAt(V3(x + lerp(1.2, .8, k), lerp(2.6, 2.2, k), lerp(9, 7, k)), V3(x, 1.2, -1)); W.light('dawn', 'dawn', 0, 150); POST.focus = 0; POST.cInf = 10 }
+    if (S.wins && S.litNow !== day < .5) { S.litNow = day < .5; S.wins.forEach(w => w.userData.lit(S.litNow)) }
+    if (id === 10) { const k = sm(ts / 6); camAt(V3(x + lerp(2.6, 2.0, k), lerp(3.2, 2.9, k), lerp(12, 10.2, k)), V3(x + .2, 2.35, -1)); W.light('dawn', 'dawn', 0, 150); POST.focus = 0; POST.cInf = 10 }
     else if (id === 12 || id === 13) { const k = sm(ts / 4); camAt(V3(x + lerp(.6, .3, k), 2.2, lerp(8, 7.2, k)), V3(x + .3, 1.1, -1)); W.light('dawn', 'golden', day * .5, 140); POST.focus = 0; POST.cInf = 9 }
     else { const k = sm(ts / 2); camAt(V3(x + .3, lerp(2.2, 3.4, k), lerp(7.2, 11, k)), V3(x + .3, 1.1, -1)); W.light('golden', 'day', sm(ts / 4) * .7, 120); POST.focus = 0; POST.cInf = 3 }
     if (walking) { let n = 0; for (const st of WM.steps) { const dt = t - st.t; if (dt < 0 || dt > 1.1 || n >= 40) continue; if (st.fast && H(st.t * 7) > .4) continue; const k = dt / 1.1;
@@ -110,14 +105,14 @@ S.frame = function (W, t, id, ts, TL) { const {V3, sm, lerp, camAt, POST, clamp,
     const p = DROPS.geometry.attributes.position; DROPS.visible = true; for (let k = 0; k < p.count; k++) { const y = 1.6 - ((t * 2.2 + H(k)) % 1) * .9; p.setXYZ(k, 1.6 + (H(k + 1) - .5) * .06, y, -60 - 1.45 + (H(k + 2) - .5) * .06) } p.needsUpdate = true;
     const k = sm(ts / 4); camAt(V3(lerp(-2.2, -1.6, k), lerp(2.6, 2.3, k), -60 + lerp(6.2, 5.2, k)), V3(1.4, 1.2, -60.6)); W.light('dawn', 'dawn', 0, 120); POST.focus = 0; POST.cInf = 11;
     const mp = MOTES.geometry.attributes.position; MOTES.visible = true; for (let i = 0; i < 40; i++) { const a = t * 1.5 + i, r = .5 + .2 * Math.sin(t * 3 + i); mp.setXYZ(i, 1.5 + Math.cos(a) * r, 1.6 + Math.sin(a * 1.3) * .6, -60.5 + Math.sin(a) * r * .4) } for (let i = 40; i < 200; i++) mp.setXYZ(i, 0, -99, 0); mp.needsUpdate = true; MOTES.material.opacity = .8 }
-  else if (id === 15) { show('masjid'); W.interior(1); MAN.visible = true; if (MAN.parent !== G.masjid) G.masjid.add(MAN); MAN.position.set(0, 0, 1); MAN.rotation.y = Math.PI; W.pose(MAN, {y: -.55, dua: .35});
+  else if (id === 15) { show('masjid'); W.interior(1); MAN.visible = true; if (MAN.parent !== G.masjid) G.masjid.add(MAN); MAN.position.set(0, 0, 1); MAN.rotation.y = Math.PI; W.pose(MAN, {y: 0, sit: 1, dua: .45});
     S.ml.intensity = 2.4; W.hemi.intensity = .5; W.hemi.color.set(0xffe8c0); const mp = MOTES.geometry.attributes.position; MOTES.visible = true;
     for (let i = 0; i < mp.count; i++) { const y = 9 - ((t * (.5 + H(i) * .5) + H(i + 1) * 9) % 9); mp.setXYZ(i, (H(i + 2) - .5) * 14, y, -200 + (H(i + 3) - .5) * 10) } mp.needsUpdate = true; MOTES.material.opacity = .9;
     const k = sm(ts / 6); camAt(V3(lerp(3.2, 2.6, k), lerp(3.0, 2.7, k), -200 + lerp(6.5, 5.5, k)), V3(0, .9, -199)); POST.focus = 0; POST.cInf = 9; POST.expo = 1.15 }
-  else { show('town'); MAN.visible = false; const mx = S.MX; W.light('day', 'day', 0, 110);
+  else { show('town'); MAN.visible = false; const mx = S.MX;
     CROWD.forEach((p, i) => { p.visible = true; const lane = ((i % 4) - 1.5) * 1.1, z0 = 5 + (i >> 2) * 2.2 + (i % 2) * .8, z1 = -.6 - (i >> 2) * .3;
       const k = clamp((ts * .9) / (z0 - z1), 0, 1); p.position.set(mx + lane * (1 - .5 * k), 0, lerp(z0, z1, k)); p.rotation.y = Math.PI; W.pose(p, {walk: k < 1 ? 1 : 0, ph: t * 5.4 + i, y: .0}) });
-    const k = sm(ts / 10); camAt(V3(mx + lerp(1.6, 1, k), lerp(3.4, 3.8, k), lerp(14, 16, k)), V3(mx, 2.0, 0)); POST.focus = 0; POST.cInf = 3 }
+    const k = sm(ts / 10); camAt(V3(mx + lerp(1.6, 1, k), lerp(4.4, 4.8, k), lerp(19, 21, k)), V3(mx, 4.2, 0)); W.light('day', 'day', 0, 110); POST.focus = 0; POST.cInf = 3 }
   const n = stepsUpTo(t), on = (walking || id === 15) ? clamp((t - WM.w0 + .3) / .5, 0, 1) : 0;
   const ml = TL.lang === 'ml'; chipD.textContent = ml ? `▲ ${n} പദവികൾ` : `▲ ${n} DEGREES`; chipS.textContent = ml ? `✕ ${n} പാപങ്ങൾ മായ്ച്ചു` : `✕ ${n} SINS ERASED`; chipD.style.opacity = chipS.style.opacity = on;
   return id >= 16 ? CROWD.slice(0, 4) : [MAN] };

@@ -435,6 +435,16 @@ def main(d):
     render(d, TL)
 
 
+def toon_page(d, TL):
+    html = (ROOT / "reel.html").read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script><script src="toon3d.js"></script>'
+                                    f'<script src="stories/{TL["story"]}.js"></script>')
+    # bright skies wash the white logo out: a deeper top scrim for this engine only
+    html = html.replace("/*THEMECSS*/", "#shade{background:radial-gradient(ellipse 430px 210px at 50% 262px,rgba(2,12,9,.3),rgba(2,12,9,0) 100%),"
+                        "linear-gradient(180deg,rgba(2,12,9,.62) 0%,rgba(2,12,9,.42) 13%,rgba(2,12,9,0) 27%,rgba(2,12,9,0) 58%,rgba(2,12,9,.5) 100%)}/*THEMECSS*/")
+    page = ROOT / f"_reel_{d.name}.html"; page.write_text(html)
+    return page
+
+
 def render(d, TL):
     from playwright.sync_api import sync_playwright
     frames = d / "frames"
@@ -449,9 +459,7 @@ def render(d, TL):
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         page = ROOT / {"flat": "flat.html", "world3d": "world3d.html"}.get(TL.get("engine"), "reel.html")  # flat = cartoon pilot (2026-12-20)
         if TL.get("engine") == "toon3d":  # painted 3D world (engine/toon3d.js + engine/stories/<story>.js) under our usual captions
-            html = page.read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script><script src="toon3d.js"></script>'
-                                            f'<script src="stories/{TL["story"]}.js"></script>')
-            page = ROOT / f"_reel_{d.name}.html"; page.write_text(html)
+            page = toon_page(d, TL)
         if TL.get("theme") and not TL.get("engine"):  # per-video design: engine/themes/<theme>.glsl (+ optional .css)
             import re
             th = ROOT / "themes" / TL["theme"]
