@@ -429,14 +429,14 @@ def main(d):
         hold = S.get("card_hold", True)
         b = spans[keys[j + 1]][0] if (j + 1 < len(keys) and hold) else b + .6
         scenes.append({"start": round(a, 3), "end": round(b, 3), **S["scenes"][k]})
-    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"), "engine": S.get("engine"), "walk": S.get("walk"), "source": S.get("source"), "story": S.get("story"), "lines": [{"hi": L.get("hi", [])} for L in S["lines"]],
+    TL = {"lang": lang, "duration": total, "handle": S["handle"], "scenes": scenes, "caps": caps, "endcard": S.get("endcard", ""), "bg": bg, "chunks": chunks, "seed": S.get("seed", 3), "save": S.get("save"), "hook_on_card": bool(S["lines"][0].get("scene")), "card_hold": S.get("card_hold", True), "theme": S.get("theme"), "engine": S.get("engine"), "walk": S.get("walk"), "sfx": S.get("sfx"), "source": S.get("source"), "story": S.get("story"), "lines": [{"hi": L.get("hi", [])} for L in S["lines"]],
           "logo": (ROOT.parent / "brand" / ("logo-daily-gold.png" if lang == "en" else "logo-malayalam-gold.png")).as_uri()}
     (d / "timeline.json").write_text(json.dumps(TL, ensure_ascii=False, indent=1))
     render(d, TL)
 
 
 def toon_page(d, TL):
-    html = (ROOT / "reel.html").read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script><script src="toon3d.js"></script>'
+    html = (ROOT / "reel.html").read_text().replace("<!--W3-->", '<script src="vendor/three-0.150.1.min.js"></script><script src="toon3d.js"></script><script src="sets.js"></script>'
                                     f'<script src="stories/{TL["story"]}.js"></script>')
     # bright skies wash the white logo out: a deeper top scrim for this engine only
     html = html.replace("/*THEMECSS*/", "#shade{background:radial-gradient(ellipse 430px 210px at 50% 262px,rgba(2,12,9,.3),rgba(2,12,9,0) 100%),"

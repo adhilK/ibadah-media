@@ -6,8 +6,40 @@ Two faceless Instagram Reel pages, posted once a day each:
 
 Both reels each day cover the **same topic**, written natively for each audience (not a word-for-word translation).
 
+## 0. CURRENT DAILY FORMAT (Adhil, 2026-12-24): read this first; it OVERRIDES anything below that disagrees
+Adhil approved the 3D painted-cartoon pilots and the Kokoro "Heart" voice as the daily format, and asked for: **better 3D quality, short but meaningful, easy to understand.** Sources, grading, translations and publishing (§1, §2, §5, §5b, §6) are unchanged, except that the old "no people" line is replaced by the rule below.
+
+**What a daily reel is**
+- `"engine": "toon3d"` with a NEW `"story": "<slug>"` = `engine/stories/<slug>.js`, designed for today's topic. EN and ML share the same story file.
+- **Short: 35-50 s spoken (6-8 lines, EN about 85-115 words), then the 5 s save card.** One idea per reel. If a hadith or story cannot be told with its full context in ~60 s, pick a smaller piece of it or another topic. Never squeeze out the who/what/why (§7 lessons).
+- **Meaning first:** hook (a question or feeling) -> what the source says -> what it means for the viewer today -> one small thing to do -> save/share line. Every line must make sense to someone who has never heard the hadith.
+- **Easy words:** sentences under ~15 words, no scholarly terms; English words for Islamic ones (ablution, supplication, "peace be upon him").
+- **Pictures explain the line being spoken:** if you mute the reel, the scenes alone should tell the idea. 4-6 scenes, each showing an ACTION or change (walking, giving, a lamp being lit, rain arriving), not just someone standing.
+- **People:** adults, always faceless. No animals. Prophets, companions and the Prophet's household are never figures, not even faceless: light, a lantern, a path (§7).
+
+**Voices**
+- English: `"voice": {"engine": "kokoro", "name": "af_heart", "rate": 0.92}` (free, local; `pip install kokoro-onnx soundfile`; the model downloads itself from GitHub releases). Write "peace be upon him", never "sallallahu alaihi wasallam"; captions use the sign via `cap`. Avoid Arabic words Kokoro says badly; new names go in KOKORO_PRON.
+- A dua or dhikr in Arabic: `{{Arabic with harakat}}` inside the `say` line + a `cap` (spoken by ar-XA-Chirp3-HD-Aoede). Qur'an is never recited by any voice.
+- Malayalam: `"voice": {"name": "ml-IN-Chirp3-HD-Orus", "rate": 1.05}`.
+- The narration is one uninterrupted track. Never cut or re-space it. Never add music or noise beds.
+
+**Script fields** as §3, plus `"engine"`, `"story"`, `"voice"`, `"card_hold": false`, a `"bg"` scene id (10+) on every line, `"end_bg"`, `"tail": 5.0`, and optional discrete effects, e.g. `"sfx": [{"bg": 12, "k": "steps", "from": 0.5, "to": 4, "every": 0.5}, {"bg": 14, "k": "thud", "from": 1.2}]` (kinds: steps, thud, rumble, whoosh; mixed very low). Example: `pilots/2026-12-21-steps-toon-en.json`.
+
+**Story file:** copy `engine/stories/_template.js` (it documents the contract and framing). Ready-made parts in `engine/sets.js` (`W.sets`): house, street, mosque, hall, room, garden pieces (tree, palm, plant, hills), water, lantern, book, jar, basket, ground. In `toon3d.js`: `person`, `pose({walk, ph, dua, hold, sit})`, `grounded`, `windowArch`, `doorArch`, `gateArch`, `points`, `glow`, `textSprite`, `light(day|golden|dusk|night|dawn)`, `interior`. Build at least one new prop or set the topic needs and add it to sets.js if it is reusable. See `steps.js` for a full story.
+- Quality bar: smooth shapes use `TT({color, flat: false})` with 20+ segments; no flat single-colour rectangles for doors or windows; put people through `grounded()`; the camera always moves slowly; call `camAt` BEFORE `light()`; vary light and place between scenes.
+- Do not reuse the previous days' scene list: a new place, action or prop every day.
+
+**Build**
+```
+PREVIEW=2 python3 engine/build.py work/en        # makes the voice + timeline (same for work/ml)
+python3 engine/preview.py work/en 1,3,6,9,...     # 2+ stills per scene -> prev_sheet.jpg; LOOK at it
+bash engine/go.sh work/en work/ml                 # repeat until ALL DONE (~10 min per pass, ~5 passes)
+```
+Publish `work/en/en_sfx.mp4` and `work/ml/ml_sfx.mp4`.
+**Check before rendering, one still per scene in both languages:** every `bg` id really shows its own scene (2026-12-24: an `if (id <= 14)` placed before `id === 11` meant the ablution scene never appeared and a published reel showed a man standing at his door instead); heads clear of the hook, card and caption text; nobody cropped; no black sky or gaps; `OFF-FRAME at []`; no page errors. Fix, then render. After rendering, look at a contact sheet of the finished MP4 and check its length and sound level.
+
 ## 1. Content rules (non-negotiable)
-- **No faces, people, animals or depictions of prophets/companions.** Visuals are the engine's scenes only (dunes, arch corridor, lanterns).
+- **No faces, no animals, no depictions of prophets/companions.** Faceless adults are allowed in the toon3d format (§0, §7).
 - **No music.** Voice only.
 - **The voice never recites Qur'an.** Arabic appears on screen; the voice reads the translation and explanation only.
 - **Qur'an:** text and translations from Quran.com (api.quran.com v4). English = Saheeh International (id 20). Malayalam = Cheriyamundam Abdul Hameed & Kunhi Mohammed Parappoor (id 37). Copy translations exactly.
@@ -84,22 +116,22 @@ Both reels also go to the YouTube channel **Ibadah Daily** (@ibadahdailyquran, c
 ## 6. Learn and improve
 Every run, first pull the last 14 days of reels for both accounts (Composio `INSTAGRAM_GET_IG_USER_MEDIA` with `insights.metric(views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time)`), and append them to `log.json`. Compare hooks, topic types, length and posting time. Write one line in `log.json` → `learnings` on what to try next, and apply it to today's script. Change one variable at a time.
 
-## 7. Cartoon-style pilot (Adhil, 2026-12-20; NOT yet the daily format)
+## 7. Cartoon style: decisions and lessons (daily format since 2026-12-24, see §0)
 Adhil wants to test reels in the style of two reference reels he liked plus the "2D characters in a painted 3D world" look of github.com/mromidev/claude-animated-shorts (use its backgrounds/camera/light ideas, not its character design or music). Decisions:
 - **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never drawn as figures, not even faceless (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Adhil, 2026-12-20: show their presence as **light or another non-human form**, e.g. a soft glow or orb, a lantern, a lit path, footprints of light, or the camera's point of view with faceless side characters reacting. Never a human-shaped light or silhouette, never a face, and the light never stands for Allah. Still no animals.
 - **Sound:** voice + REALLY subtle discrete SFX (footsteps, the rock, a soft whoosh on scene changes), mixed ~27 dB under the voice (engine/sfx.py). Never music, never constant noise beds (wind/crackle): Adhil heard those as "weird annoying music" (2026-12-20).
 - **Voice:** build.py records up to 4 one-take candidates and keeps the one closest to ~3.0 words/s with ≥24 % pauses (Adhil, 2026-12-21: fast tight takes sound robotic; his "voice B" ran ~3.0 w/s). The one-take narration is played back uninterrupted; never cut it into pieces or re-space it (that made it sound "cut cut cut").
-- **Rollout:** one pilot reel, sent to Adhil and not posted. Daily runs keep the current format until he approves the pilot.
+- **Rollout:** approved by Adhil 2026-12-24; it is now the daily format.
 - Every other content rule in §1 (sources, grading, no Qur'an recitation in the voice) still applies.
 
 ### Lessons from the cave pilot (Adhil, 2026-12-20): apply to EVERY reel, daily format included
-- **Tell the whole story, with context.** Never compress a story so far that it stops making sense. Each beat needs who, what, why: not "my old parents always drank first" but "every night I gave my old parents their milk before anyone else in my family". Not "a worker's unpaid wage" but "I hired workers and paid them all, except one man who left without taking his wage". A viewer who has never heard the hadith must follow every line. Use the source's own details (they are already verified); a story reel may run longer (90-120 s) rather than cut context.
+- **Tell the whole story, with context.** Never compress a story so far that it stops making sense. Each beat needs who, what, why: not "my old parents always drank first" but "every night I gave my old parents their milk before anyone else in my family". Not "a worker's unpaid wage" but "I hired workers and paid them all, except one man who left without taking his wage". A viewer who has never heard the hadith must follow every line. Use the source's own details (they are already verified); if a story will not fit ~60 s with its context, tell one smaller part of it completely (Adhil, 2026-12-24: short but meaningful).
 - **Every story ends properly:** each part gets its outcome on screen and in words (the rock moved a little / more / completely), never cut off mid-thought.
 - **Show everyone the narration is about.** If the line is about three men, all three are in frame; check every preview frame for cropped or missing characters.
 - **Characters stay in frame:** toon3d checks every frame that the story's subjects are on screen (QA line in the build log / "OFF-FRAME" in previews); fix every hit before the full render.
 - **No glitches:** check doors, hinges and anything that moves for z-fighting or clipping through walls in the preview frames before the full render.
 
-### Kokoro "Heart" narration (Adhil, 2026-12-23; pilots for now)
+### Kokoro "Heart" narration (Adhil, 2026-12-23; the daily English voice since 2026-12-24)
 - Script `voice: {"engine": "kokoro", "name": "af_heart", "rate": 0.92}` -> build.py kokoro_take(): each sentence voiced separately, short breaths between sentences, longer between lines, loudness evened, played as one uninterrupted track.
 - Kokoro is bad at Arabic words: in English `say` lines write "peace be upon him" (NOT "sallallahu alaihi wasallam"), and use English wherever possible (ablution, not wudu; prayer, supplication...). Names that have no English form (Allah, Abu Bakr...) go through KOKORO_PRON.
 - A dua said in Arabic goes in `{{Arabic with harakat}}` and is spoken by the Arabic voice (`ar_voice`, default ar-XA-Chirp3-HD-Aoede, female to match Heart); give the line a `cap`. Qur'an is still never recited by any voice (§1) unless Adhil changes that rule.

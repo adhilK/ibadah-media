@@ -100,7 +100,16 @@ def main(d):
         i = int(t * SR); j = min(N, i + len(x)); mix[i:j] += x[:j - i] * g
     if TL.get("engine") == "world3d" or TL.get("story") == "cave":
         world3d_cues(TL, add, N)
-    else:
+    elif TL.get("sfx"):  # script "sfx": [{"bg": 12, "k": "steps", "from": .5, "to": 4, "every": .5}, {"bg": 14, "k": "thud", "from": 1.2}]
+        sp = {}
+        for k, b in enumerate(TL["bg"]):
+            sp.setdefault(b["scene"], (b["start"], TL["bg"][k + 1]["start"] if k + 1 < len(TL["bg"]) else TL["duration"]))
+        for c in TL["sfx"]:
+            if c["bg"] not in sp: continue
+            a, e = sp[c["bg"]]; t = a + c.get("from", 0); end = min(e, a + c["to"]) if "to" in c else (e if c["k"] == "steps" else t + .01)
+            while t < end:
+                add({"steps": lambda: step(False), "thud": thud, "rumble": lambda: rumble(c.get("dur", 1.4), .005), "whoosh": whoosh}[c["k"]](), t, c.get("gain", .9)); t += c.get("every", .5)
+    elif TL.get("story") == "steps":
         for t, fast in walk_steps(TL):
             add(step(fast), t, .9)
     for b in TL["bg"][1:]:
@@ -123,7 +132,7 @@ def main(d):
     # so the voice is untouched)
     r = subprocess.run(["ffmpeg", "-nostdin", "-i", str(d / "sfx.wav"), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     I = float([l for l in r.splitlines() if " I:" in l][-1].split()[1])
-    g = 10 ** ((-41 - I) / 20)
+    g = min(1.0, 10 ** ((-41 - max(I, -60)) / 20))
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(d / "vo.wav"), "-i", str(d / "sfx.wav"), "-filter_complex",
                     f"[1]volume={g:.4f}[s];[0][s]amix=inputs=2:normalize=0:duration=first[a]", "-map", "[a]", "-ar", "48000", str(d / "mix.wav")], check=True)
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(src), "-i", str(d / "mix.wav"), "-map", "0:v:0", "-map", "1:a:0",

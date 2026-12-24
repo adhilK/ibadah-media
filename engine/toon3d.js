@@ -276,7 +276,9 @@ void main(){vec3 c=texture2D(tC,vUv).rgb*expo;float pk=max(c.r,max(c.g,c.b));if(
  gl_FragColor=vec4(clamp(s,0.,1.),1.);}`, {tC: {value: rtB.texture}, sat: {value: 1.06}, expo: {value: 1}, tintS: {value: V3(.006, .0, .02)}});
 const fsScene = new T.Scene(), fsCam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1), quad = new T.Mesh(new T.PlaneGeometry(2, 2), maskMat); quad.frustumCulled = false; fsScene.add(quad);
 const POST = {focus: 10, cInf: 0, ink: 1, expo: 1, sat: 1.06};
+CLOUDS.forEach(c => c.userData.o = c.position.clone()); const MOON0 = moon.position.clone();
 function frameRender() {
+  sky.position.copy(cam.position); const cx = cam.position.x, cz = cam.position.z; CLOUDS.forEach(c => c.position.set(c.userData.o.x + cx, c.userData.o.y, c.userData.o.z + cz)); moon.position.set(MOON0.x + cx, MOON0.y, MOON0.z + cz);   // the sky travels with the camera
   const e = cam.projectionMatrix.elements;
   for (const m of [maskMat, dofMat]) { m.uniforms.cN.value = cam.near; m.uniforms.cF.value = cam.far }
   maskMat.uniforms.p00.value = e[0]; maskMat.uniforms.p11.value = e[5];
