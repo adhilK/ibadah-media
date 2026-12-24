@@ -1693,6 +1693,29 @@
       "interactions": 7,
       "avg_watch_s": 8.4
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 118,
+      "reach": 108,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     },
+     "yt_views": {
+      "en": 691,
+      "ml": 991
+     }
     }
    ]
   },
@@ -1798,6 +1821,29 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 0.8
+     }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 7,
+      "reach": 7,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.8
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     },
+     "yt_views": {
+      "en": 894,
+      "ml": 3694
      }
     }
    ]
@@ -1913,6 +1959,29 @@
       "interactions": 6,
       "avg_watch_s": 7.5
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 136,
+      "reach": 106,
+      "saved": 2,
+      "shares": 1,
+      "interactions": 14,
+      "avg_watch_s": 11.7
+     },
+     "ig_ml": {
+      "views": 165,
+      "reach": 148,
+      "saved": 1,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 7.5
+     },
+     "yt_views": {
+      "en": 945,
+      "ml": 1277
+     }
     }
    ]
   },
@@ -2025,6 +2094,29 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 0.6
+     }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 127,
+      "reach": 108,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 4,
+      "avg_watch_s": 8.0
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.6
+     },
+     "yt_views": {
+      "en": 76,
+      "ml": 1102
      }
     }
    ]
@@ -2139,6 +2231,29 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 11.9
+     }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 132,
+      "reach": 113,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 12,
+      "avg_watch_s": 10.8
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 11.9
+     },
+     "yt_views": {
+      "en": 796,
+      "ml": 1082
      }
     }
    ]
@@ -2265,6 +2380,29 @@
       "interactions": 15,
       "avg_watch_s": 9.3
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 112,
+      "reach": 100,
+      "saved": 0,
+      "shares": 1,
+      "interactions": 5,
+      "avg_watch_s": 4.5
+     },
+     "ig_ml": {
+      "views": 172,
+      "reach": 153,
+      "saved": 2,
+      "shares": 6,
+      "interactions": 15,
+      "avg_watch_s": 9.3
+     },
+     "yt_views": {
+      "en": 912,
+      "ml": 1618
+     }
     }
    ]
   },
@@ -2382,6 +2520,29 @@
       "interactions": 7,
       "avg_watch_s": 27.3
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 81,
+      "reach": 76,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 2,
+      "avg_watch_s": 4.8
+     },
+     "ig_ml": {
+      "views": 147,
+      "reach": 130,
+      "saved": 1,
+      "shares": 1,
+      "interactions": 7,
+      "avg_watch_s": 27.3
+     },
+     "yt_views": {
+      "en": 166,
+      "ml": 1064
+     }
     }
    ]
   },
@@ -2489,6 +2650,29 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 0.0
+     }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 129,
+      "reach": 109,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 13,
+      "avg_watch_s": 10.9
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     },
+     "yt_views": {
+      "en": 971,
+      "ml": 1479
      }
     }
    ]
@@ -2599,6 +2783,29 @@
       "interactions": 6,
       "avg_watch_s": 9.0
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 3,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 24.8
+     },
+     "ig_ml": {
+      "views": 146,
+      "reach": 137,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 9.0
+     },
+     "yt_views": {
+      "en": 752,
+      "ml": 1037
+     }
     }
    ]
   },
@@ -2707,6 +2914,29 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 0.0
+     }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 312,
+      "reach": 268,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 16,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     },
+     "yt_views": {
+      "en": 69,
+      "ml": 1354
      }
     }
    ]
@@ -2817,6 +3047,29 @@
       "interactions": 7,
       "avg_watch_s": 4.9
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 141,
+      "reach": 125,
+      "saved": 2,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.9
+     },
+     "ig_ml": {
+      "views": 152,
+      "reach": 142,
+      "saved": 1,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 4.9
+     },
+     "yt_views": {
+      "en": 431,
+      "ml": 1025
+     }
     }
    ]
   },
@@ -2926,6 +3179,29 @@
       "interactions": 0,
       "avg_watch_s": 3.9
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 331,
+      "reach": 297,
+      "saved": 2,
+      "shares": 9,
+      "interactions": 31,
+      "avg_watch_s": 7.0
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 3.9
+     },
+     "yt_views": {
+      "en": 540,
+      "ml": 1102
+     }
     }
    ]
   },
@@ -3007,6 +3283,20 @@
       "interactions": 0,
       "avg_watch_s": 15.7
      }
+    },
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_ml": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 15.7
+     },
+     "yt_views": {
+      "ml": 1
+     }
     }
    ]
   },
@@ -3072,7 +3362,32 @@
     "ig_ml": "https://www.instagram.com/reel/DhSJ--2TVUw/",
     "yt_en": "https://youtube.com/shorts/iNeszb53RNo",
     "yt_ml": "https://youtube.com/shorts/woiBtodAFAY"
-   }
+   },
+   "metrics_history": [
+    {
+     "checked": "2026-12-24 ~03:50Z",
+     "ig_en": {
+      "views": 92,
+      "reach": 83,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 5,
+      "avg_watch_s": 10.2
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.8
+     },
+     "yt_views": {
+      "en": 4,
+      "ml": 654
+     }
+    }
+   ]
   }
  ],
  "learnings": [

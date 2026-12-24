@@ -1,0 +1,71 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "theme": "salah",
+ "end_bg": 18,
+ "endcard": "Save this for the heavy days",
+ "save": {
+  "ar": "ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ\nإِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+  "tr": "“…seek help through patience and prayer. Indeed, Allāh is with the patient.”",
+  "ref": "Qur'an 2 : 153"
+ },
+ "card_hold": false,
+ "lines": [
+  {
+   "say": "When something troubled the Prophet, sallallahu alaihi wasallam, he turned to one thing. Do you know what it was?",
+   "cap": "When something troubled the Prophet ﷺ, he turned to one thing. Do you know what it was?",
+   "bg": 10
+  },
+  {
+   "say": "Hudhaifah said: When anything distressed the Prophet, sallallahu alaihi wasallam, he prayed.",
+   "scene": "h1",
+   "cap": "Hudhaifah said: “When anything distressed the Prophet ﷺ, he prayed.”",
+   "bg": 11
+  },
+  {
+   "say": "Not after the worry had passed. While it was still there.",
+   "bg": 12
+  },
+  {
+   "say": "And Allah tells every believer: O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",
+   "scene": "v1",
+   "cap": "“O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.”",
+   "bg": 13
+  },
+  {
+   "say": "Ibn Kathir explains: a servant is always either enjoying a blessing he should be thankful for, or facing a hardship he should meet with patience.",
+   "cap": "Ibn Kathir: the servant “is either enjoying a bounty that he should be thankful for, or suffering a calamity that he should meet with patience.”",
+   "bg": 14
+  },
+  {
+   "say": "And he says Allah has told us the best tools to ease a hardship: patience and prayer.",
+   "cap": "Ibn Kathir: “the best tools to help ease the effects of the afflictions are patience and prayer.”",
+   "bg": 15
+  },
+  {
+   "say": "So whatever is weighing on you today, don't carry it alone. Take it into your prayer.",
+   "bg": 16
+  },
+  {
+   "say": "Save this, and send it to someone who is carrying something heavy right now.",
+   "cap": "Save this, and send it to someone who is carrying something heavy right now 🤍",
+   "pause": 0.3,
+   "bg": 17
+  }
+ ],
+ "scenes": {
+  "h1": {
+   "ar": "كَانَ النَّبِيُّ ﷺ إِذَا حَزَبَهُ\nأَمْرٌ صَلَّى",
+   "tr": "“When anything distressed the Prophet ﷺ, he prayed.”",
+   "ref": "Sunan Abi Dawud 1319 · Hasan"
+  },
+  "v1": {
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ\nإِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+   "tr": "“O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.”",
+   "ref": "Qur'an 2 : 153"
+  }
+ }
+}
