@@ -3388,6 +3388,60 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "type": "ayah",
+   "topic": "Qur'an 2:153 'seek help through patience and prayer; Allah is with the patient', with Sunan Abi Dawud 1319 (Hudhaifah: 'When anything distressed the Prophet ﷺ, he prayed', hasan) and Ibn Kathir: the servant is either in a blessing to be thankful for or a hardship to meet with patience; the best tools to ease afflictions are patience and prayer",
+   "rotation_note": "Rotation: ayah after the 23rd's dua_adhkar. 2:153 / 2:45 / Abu Dawud 1319 never used before (grep of log/scripts/pilots). Last ayah: 20 Dec (9:40).",
+   "source": "Opened today: api.quran.com v4 2:153 (text_uthmani; Saheeh International id 20: 'O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.'; Malayalam id 37 quoted exactly, ZWJ chillus normalised). api.quran.com tafsir 169 (Ibn Kathir Abridged) on 2:153: 'the servant is either enjoying a bounty that he should be thankful for, or suffering a calamity that he should meet with patience'; 'Allah has stated that the best tools to help ease the effects of the afflictions are patience and prayer'. Tafsir 169 on 2:45 also read (no hazabahu hadith in the abridged text). sunnah.com/abudawud/5/70 = Sunan Abi Dawud 1319 (in-book 5/70, English ref 5/1314), Hudhaifah: 'When anything distressed the Prophet (ﷺ), he prayed.' Arabic كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا حَزَبَهُ أَمْرٌ صَلَّى, grade shown: Hasan (Al-Albani). dorar.net cross-check attempted (two encyclopedia pages, the hadith not in the readable part); not required since sunnah.com shows a grade. 'Not after the worry had passed. While it was still there.' and 'Take it into your prayer' are our own reflection on the hadith. (sunnah.com via WebSearch+WebFetch; quran.com API direct.)",
+   "hook": {
+    "en": "When something troubled the Prophet ﷺ, he turned to one thing. Do you know what it was?",
+    "ml": "നബി ﷺ യെ എന്തെങ്കിലും വിഷമിപ്പിച്ചാൽ, അവിടുന്ന് ഒരു കാര്യത്തിലേക്കാണ് തിരിഞ്ഞിരുന്നത്. അത് എന്താണെന്ന് അറിയാമോ?"
+   },
+   "hook_style": "8th run of the question-to-viewer hook; held constant with the ~50s length, ~08:05Z EN-first and the person-naming share CTA; 2nd en-IN Orus reel (replication of the 23rd)",
+   "len_s": {
+    "en": 53.2,
+    "ml": 56.2
+   },
+   "spoken_s": {
+    "en": 39.1,
+    "ml": 46.2
+   },
+   "voices": "EN en-IN-Chirp3-HD-Orus one take (salawat said inline, no Arabic splice today), ML ml-IN-Chirp3-HD-Orus rate 1.05 one take. Loudness -16.2 / -16.3 LUFS. No speech-to-text here, so 'Hudhaifah' and 'Ibn Kathir' could not be machine-checked.",
+   "motion": "Theme 'salah' (engine/themes/salah.glsl): storm over a dark plain vs an empty mihrab niche with a hanging lamp and a prayer mat (no people, no animals; the lamp stands for no one). NEW 'pressing clouds' (hook: the cloud base sinks while rain falls); NEW 'lamp kindling' (hadith card: the lamp catches and light pools on the mat); rain on the wall outside the niche while the mat stays lit; NEW 'two columns of light' (2:153 card: patience and prayer rise either side of the niche); NEW 'split sky' (Ibn Kathir blessing/hardship: calm gold half vs rain half with a wavering gold seam); NEW 'rain into light' (rain slows, shortens and turns to gold motes); NEW 'dawn beam' across the wall on the CTA/end card.",
+   "visual_variant": "ML uses 'salah_ml' (mirrored, emerald tint).",
+   "posting_plan": "IG EN ~08:05Z first, IG ML right after, then YT EN+ML (quota already open at 03:50Z today).",
+   "video_urls": {
+    "en": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-24/ibadah-daily.mp4",
+    "ml": "https://raw.githubusercontent.com/adhilK/ibadah-media/main/reels/2026-12-24/ibadah-malayalam.mp4"
+   },
+   "status": "rendered and pushed; publishing scheduled ~08:05Z",
+   "caption_en": "When something troubled the Prophet ﷺ, he turned to one thing. Do you know what it was? 🤍\n\nHudhaifah said: “When anything distressed the Prophet ﷺ, he prayed.” (Sunan Abi Dawud 1319, graded hasan by al-Albani)\n\nٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ\n“O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.” (Qur'an 2:153)\n\nIbn Kathir: “the best tools to help ease the effects of the afflictions are patience and prayer.”\n\nWhatever is weighing on you today, don't carry it alone. Take it into your prayer.\n\nSave this, and send it to someone who is carrying something heavy right now.\n\n#islamicreminder #quran #hadith #sunnah #salah #patience",
+   "caption_ml": "നബി ﷺ യെ എന്തെങ്കിലും വിഷമിപ്പിച്ചാൽ, അവിടുന്ന് ഒരു കാര്യത്തിലേക്കാണ് തിരിഞ്ഞിരുന്നത്. അത് എന്താണെന്ന് അറിയാമോ? 🤍\n\nഹുദൈഫ (റ) പറയുന്നു: “എന്തെങ്കിലും ഒരു കാര്യം നബി ﷺ യെ വിഷമിപ്പിച്ചാൽ, അവിടുന്ന് നമസ്കരിക്കുമായിരുന്നു.” (സുനനു അബീദാവൂദ് 1319, ഹസൻ - അൽബാനി)\n\nٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ\n“സത്യവിശ്വാസികളെ, നിങ്ങൾ സഹനവും നമസ്കാരവും മുഖേന (അല്ലാഹുവിനോട്) സഹായം തേടുക. തീർച്ചയായും ക്ഷമിക്കുന്നവരോടൊപ്പമാകുന്നു അല്ലാഹു.” (ഖുർആൻ 2:153)\n\nഇബ്നു കസീർ: പ്രയാസങ്ങൾ ലഘൂകരിക്കാൻ ഏറ്റവും നല്ല മാർഗങ്ങൾ സ്വബ്റും നമസ്കാരവുമാണ്.\n\nഇന്ന് എന്ത് ഭാരം മനസ്സിലുണ്ടെങ്കിലും, അത് ഒറ്റയ്ക്ക് ചുമക്കേണ്ട. അത് നമസ്കാരത്തിലേക്ക് കൊണ്ടുപോകൂ.\n\nഇത് സേവ് ചെയ്യൂ, ഇപ്പോൾ എന്തെങ്കിലും ഭാരം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #islamicreminder #quran #hadith #salah",
+   "yt_en_title": "What the Prophet ﷺ did when something distressed him | Qur'an 2:153 #Shorts",
+   "yt_ml_title": "നബി ﷺ യെ വിഷമിപ്പിച്ചാൽ അവിടുന്ന് ചെയ്തിരുന്നത് | ഖുർആൻ 2:153 | Malayalam #Shorts",
+   "yt_en_description": "When something troubled the Prophet ﷺ, he turned to one thing. Do you know what it was? 🤍\n\nHudhaifah said: “When anything distressed the Prophet ﷺ, he prayed.” (Sunan Abi Dawud 1319, graded hasan by al-Albani)\n\nٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ\n“O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.” (Qur'an 2:153)\n\nIbn Kathir: “the best tools to help ease the effects of the afflictions are patience and prayer.”\n\nWhatever is weighing on you today, don't carry it alone. Take it into your prayer.\n\nSave this, and send it to someone who is carrying something heavy right now.\n\n#islamicreminder #quran #hadith #sunnah #salah #patience\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "നബി ﷺ യെ എന്തെങ്കിലും വിഷമിപ്പിച്ചാൽ, അവിടുന്ന് ഒരു കാര്യത്തിലേക്കാണ് തിരിഞ്ഞിരുന്നത്. അത് എന്താണെന്ന് അറിയാമോ? 🤍\n\nഹുദൈഫ (റ) പറയുന്നു: “എന്തെങ്കിലും ഒരു കാര്യം നബി ﷺ യെ വിഷമിപ്പിച്ചാൽ, അവിടുന്ന് നമസ്കരിക്കുമായിരുന്നു.” (സുനനു അബീദാവൂദ് 1319, ഹസൻ - അൽബാനി)\n\nٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ\n“സത്യവിശ്വാസികളെ, നിങ്ങൾ സഹനവും നമസ്കാരവും മുഖേന (അല്ലാഹുവിനോട്) സഹായം തേടുക. തീർച്ചയായും ക്ഷമിക്കുന്നവരോടൊപ്പമാകുന്നു അല്ലാഹു.” (ഖുർആൻ 2:153)\n\nഇബ്നു കസീർ: പ്രയാസങ്ങൾ ലഘൂകരിക്കാൻ ഏറ്റവും നല്ല മാർഗങ്ങൾ സ്വബ്റും നമസ്കാരവുമാണ്.\n\nഇന്ന് എന്ത് ഭാരം മനസ്സിലുണ്ടെങ്കിലും, അത് ഒറ്റയ്ക്ക് ചുമക്കേണ്ട. അത് നമസ്കാരത്തിലേക്ക് കൊണ്ടുപോകൂ.\n\nഇത് സേവ് ചെയ്യൂ, ഇപ്പോൾ എന്തെങ്കിലും ഭാരം ചുമക്കുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #islamicreminder #quran #hadith #salah\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "salah",
+    "patience",
+    "quran 2:153",
+    "hadith",
+    "islamic reminder",
+    "sunan abi dawud",
+    "sabr",
+    "islam"
+   ],
+   "yt_ml_tags": [
+    "malayalam islamic",
+    "namaz malayalam",
+    "quran malayalam",
+    "hadith malayalam",
+    "sabr",
+    "islamic reminder",
+    "salah"
+   ]
   }
  ],
  "learnings": [
@@ -3566,6 +3620,10 @@
   {
    "date": "2026-12-23",
    "note": "14-day IG refresh (~03:55Z; YouTube Data API quotaExceeded again, retry after the 08:00Z reset). 22 Dec EN (Nuh, full 99s story) was deleted (YT at Adhil's request on the 22nd, IG no longer returned today), so yesterday's length test has no EN reading; ML 22 Dec got 1 view - the predicted 'on' day of the ML alternation did not happen (ML now off 21st and 22nd), so the alternation was noise; ML reach is account-level and still unexplained. EN settled: 21 Dec 331 views/297 reach/9 shares (CTA naming a person), 19 Dec 312/268, 20 Dec (08:41Z) 140/124. Question-to-viewer hook: 6 readable EN runs, watch 7.0-11.0s vs 4.2-4.8s for quote/narrative hooks. Apply today: back to the ~50s daily length (the full-story length stays for prophet stories only), keep the question hook, ~08:05Z EN-first, and the person-naming share CTA; the one change is the first EN reel in the new en-IN Orus voice with the salawat said inline (Adhil 2026-12-22), so watch whether avg watch time holds against the en-US band. Rotation: dua_adhkar (Hasbunallahu wa ni'mal wakil, Bukhari 4563 + Qur'an 3:173-174). YT addendum (08:07Z after quota reset): 22 Dec ML Short (Nuh, 102s) only 1 view at ~24h vs the ML band of 1000-1600 - the first ML YT miss; the long full-story length is the obvious suspect (the EN twin was deleted, so no comparison). 21 Dec EN 538 / ML 1092; 20 Dec EN 418 / ML 1021; 19 Dec EN 67 / ML 1351. EN YT still trails ML YT."
+  },
+  {
+   "date": "2026-12-24",
+   "note": "14-day refresh (~03:50Z; YouTube Data API answered before the 08:00Z reset today). 23 Dec EN (Hasbunallah; first en-IN Orus voice, salawat inline) at ~20h: IG 92 views/83 reach, 10.2s avg watch (top of the band; 21st 7.0s, 19th 8.4s), 0 saves/0 shares - so the new voice held people longer but reach fell below the 106-136 floor; YT EN Short only 4 views at ~20h (4th EN YT dip; 19th 69, 13th 76, 16th 166), while YT ML 23rd had 654. ML IG 23rd 2 views: ML IG is now off 3 days running (21/22/23) - account-level, Adhil should check Account Status. One day can't separate the voice from topic or noise, and the voice is Adhil's decision, so apply today: change nothing (2nd en-IN reading): question-to-viewer hook, ~53s (spoken 39s), ~08:05Z EN-first, person-naming share CTA ('send it to someone who is carrying something heavy right now'); only the topic changes (rotation ayah: Qur'an 2:153 + Abu Dawud 1319). Settled YT: 21 Dec EN 540/ML 1102, 20 Dec EN 431/ML 1025, 11 Dec ML 3694 still the top Short."
   }
  ]
 }
