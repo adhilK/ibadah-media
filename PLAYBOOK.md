@@ -46,6 +46,8 @@ python3 engine/preview.py work/en 1,3,6,8,...     # a still every ~2.5 s -> prev
 bash engine/go.sh work/en work/ml                 # foreground, Bash timeout 600000; repeat until ALL DONE (about 500 frames per reel per pass)
 ```
 Publish `work/en/en_sfx.mp4` and `work/ml/ml_sfx.mp4`.
+**The props must not contradict the story, and odd details need a reason (Adhil, 2026-12-24: "why would he go inside the well? thats not how wells work"):** the well had been drawn with a rope and beam, so climbing in made no sense. For each scene ask what a viewer who has never heard the story would find strange, check it in a second narration or commentary, then draw it so it makes sense and say the reason in one short line if a source gives it (he held the shoe in his mouth because he needed both hands to climb: Ibn Hajar, Fath al-Bari). Never invent a reason.
+
 **Check before rendering, in both languages:** every `bg` id shows its own scene and matches the words being spoken; nobody cropped or hidden behind a palm; no stretched textures, floating or sinking objects; heads clear of captions; `OFF-FRAME` empty except where someone deliberately walks into the shot; no page errors. After rendering, look at a contact sheet of the finished MP4 and check its length and sound level.
 
 ## 1. Content rules (non-negotiable)
