@@ -7,3 +7,4 @@ prev_*.jpg
 work/
 engine/_reel_*.html
 __pycache__/
+out/
