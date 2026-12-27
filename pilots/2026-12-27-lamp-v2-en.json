@@ -54,14 +54,18 @@
    "cap": "He had gone to the Prophet ﷺ for help."
   },
   {
-   "say": "But that day, in all of the Prophet's homes, there was only water.",
+   "say": "But that day, all of the Prophet's homes had only water.",
    "bg": 15,
-   "cap": "But that day, in all of the Prophet's ﷺ homes, there was only water."
+   "cap": "But that day, all of the Prophet's ﷺ homes had only water."
   },
   {
-   "say": "So the Prophet asked: who will take this man home tonight?",
+   "say": "So the Prophet asked:",
    "bg": 16,
-   "cap": "So the Prophet ﷺ asked: who will take this man home tonight?"
+   "cap": "So the Prophet ﷺ asked:"
+  },
+  {
+   "say": "Who will take this man home tonight?",
+   "bg": 16
   },
   {
    "say": "One man said: I will.",
@@ -132,13 +136,17 @@
    "bg": 33
   },
   {
-   "say": "But Allah did.",
+   "say": "But Allah saw it.",
    "bg": 34
   },
   {
-   "say": "In the morning, the Prophet, peace be upon him, told him: Allah was very pleased with what you two did for your guest.",
+   "say": "In the morning, the Prophet, peace be upon him, told him:",
    "bg": 35,
-   "cap": "In the morning, the Prophet ﷺ told him: Allah was very pleased with what you two did for your guest."
+   "cap": "In the morning, the Prophet ﷺ told him:"
+  },
+  {
+   "say": "Allah was very pleased with what you two did for your guest.",
+   "bg": 35
   },
   {
    "say": "And a verse came down, about people like them.",

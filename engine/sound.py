@@ -60,10 +60,10 @@ def main(d):
         while True:
             add(K[c["k"]](), q, g); q += c.get("every", 1e9)
             if q > a + c.get("to", e - a): break
-    rv = np.sqrt((vo[np.abs(vo) > .02] ** 2).mean()); room = T(.5); ir = lp(R.standard_normal(len(room)) * np.exp(-room / .09), 4200); wet = fftconvolve(fx, ir)[:n]; fx = fx + .35 * wet / (np.abs(wet).max() + 1e-9) * np.abs(fx).max(); fx *= rv / (np.sqrt((fx[np.abs(fx) > .01] ** 2).mean()) + 1e-9) * 10 ** (-13 / 20); fx = np.clip(fx, -.32, .32)
+    rv = np.sqrt((vo[np.abs(vo) > .02] ** 2).mean()); room = T(.5); ir = lp(R.standard_normal(len(room)) * np.exp(-room / .09), 4200); wet = fftconvolve(fx, ir)[:n]; fx = fx + .35 * wet / (np.abs(wet).max() + 1e-9) * np.abs(fx).max(); fx *= rv / (np.sqrt((fx[np.abs(fx) > .01] ** 2).mean()) + 1e-9) * 10 ** (-25 / 20); fx = np.clip(fx, -.12, .12)
     H = S.get("hum", {}); g = np.ones(n) * 1.; t = np.arange(n) / SR
     for b, k in [(b, .0) for b in H.get("mute", [])] + [(b, 1.7) for b in H.get("lift", [])]: a, e = sp[b]; g[(t >= a) & (t < e)] = k
-    m = int(.5 * SR); g = np.convolve(np.pad(g, m, "edge"), np.hanning(m) / np.hanning(m).sum(), "same")[m:-m]; v = np.sqrt(lp(vo ** 2, 3).clip(0)); duck = 1 - .38 * np.clip(v / (np.percentile(v, 90) + 1e-9), 0, 1); fade = np.minimum(1, t / 1.2) * np.minimum(1, (D - t) / 2.5); hm = hum(D); hm *= rv * 10 ** (-19 / 20) / hm.std() * (g * duck * fade)
+    m = int(.5 * SR); g = np.convolve(np.pad(g, m, "edge"), np.hanning(m) / np.hanning(m).sum(), "same")[m:-m]; v = np.sqrt(lp(vo ** 2, 3).clip(0)); duck = 1 - .38 * np.clip(v / (np.percentile(v, 90) + 1e-9), 0, 1); fade = np.minimum(1, t / 1.2) * np.minimum(1, (D - t) / 2.5); hm = hum(D); hm *= rv * 10 ** (-22 / 20) / hm.std() * (g * duck * fade)
     src = d / f"{d.name}.mp4"
     for tag, y in (("hum", np.stack([vo + fx + hm[0], vo + fx + hm[1]])), ("fx", np.stack([vo + fx] * 2))):
         y = np.tanh(y * .98 / .95) * .95; f = d / f"{tag}.wav"
