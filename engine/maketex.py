@@ -69,6 +69,34 @@ def rug():
     im = np.zeros((N, N, 3)); Y, X = (np.mgrid[0:N, 0:N] / N - .5) * 2; pal = [np.array(x, float) for x in ([150, 45, 38], [233, 205, 150], [40, 70, 105], [196, 120, 60])]; m = np.maximum(abs(X), abs(Y)); im[:] = pal[0]
     r = np.hypot(X, Y); th = np.arctan2(Y, X); im[r < .62 + .05 * np.cos(12 * th)] = pal[1]; im[r < .55 + .05 * np.cos(12 * th)] = pal[2]; im[r < .36 + .05 * np.cos(8 * th)] = pal[1]; im[r < .3 + .05 * np.cos(8 * th)] = pal[3]; im[r < .14] = pal[1]
     im[m > .8] = pal[1]; im[m > .83] = pal[2]; dz = (m > .84) & (m < .95) & ((abs(((X + Y) * 9) % 1 - .5) + 0 * r) < .22); im[dz] = pal[1]; im[m > .96] = pal[0]; w = np.sin(Y * np.pi * 180); save("rug", im * (1 + .05 * w + .05 * fbm(seed=99, beta=1.2, lo=8))[..., None], .15 * w, 1., ao=False)
+def plaster():
+    """old lime plaster over brick: smooth cream coat, stains, hairline cracks, patches fallen off showing brick"""
+    g = fbm(seed=201, beta=2.1); f = fbm(seed=202, beta=1.1, lo=20); st1 = fbm(seed=203, beta=1.7, lo=3); d1, d2, _, _ = voro(40, 204); crk = 1 - st(.6, 2.6, d2 - d1); crk *= st(.35, .7, u(fbm(seed=205, beta=2)))
+    hole = st(1.38, 1.5, fbm(seed=206, beta=2.0, lo=2) + .16 * f); lip = st(1.2, 1.38, fbm(seed=206, beta=2.0, lo=2) + .16 * f) * (1 - hole); Y, X = np.mgrid[0:N, 0:N].astype(float); row = np.floor(Y / 64).astype(int); fx = (X / 128 + .5 * (row % 2)) % 1; fy = (Y / 64) % 1; ed = st(1, 7, np.minimum(np.minimum(fx, 1 - fx) * 128, np.minimum(fy, 1 - fy) * 64))
+    c = col(["#b08a62", "#d3b58d", "#e6cda6", "#f0dcb9"], u(.7 * g + .35 * st1 + .25 * f) * 1.05); c = c * (1 - .16 * st(.6, 1.8, st1))[..., None]; c = c * (1 - .4 * crk)[..., None]; b = col(["#7d4a30", "#a0623f", "#b9805a"], u(f + .6 * g)) * (.45 + .55 * ed)[..., None]; c = c * (1 - hole[..., None]) + b * hole[..., None]; c = c * (1 + .12 * lip)[..., None]
+    save("plaster", c, 1.1 * (1 - hole) + .3 * hole * ed + .22 * g + .1 * f - .35 * crk, 1.5)
+def zig(X, n, amp): return amp * (2 * np.abs((X * n) % 1 - .5) - .5)
+def weave(name, bands, seed=0, n=8):
+    """flat-woven striped rug: bands = [(height share, ground, motif, kind)], tileable in x"""
+    Y, X = np.mgrid[0:N, 0:N] / N; S = 128; qx = np.floor(X * S) / S; qy = np.floor(Y * S) / S; im = np.zeros((N, N, 3)); tot = sum(b[0] for b in bands); y0 = 0.
+    h2 = lambda q: np.array([int(q[i:i + 2], 16) for i in (1, 3, 5)], float)
+    for w, a, b, k in bands:
+        w = w / tot; m = (qy >= y0 - 1e-9) & (qy < y0 + w - 1e-9); v = (qy - y0) / w; p = (qx * n) % 1; d = np.abs(p - .5) * 2; r = np.abs(v - .5) * 2
+        q = {"plain": np.zeros_like(X, bool), "dia": (d + r < .92) & ~((d + r < .62) & (d + r > .34)), "zig": np.abs(v - .5 - .5 * (d - .5)) < .17, "tri": v > d * .9 + .05, "chk": ((np.floor(qx * n * 4) + np.floor(v * 3)) % 2 == 0), "x": (np.abs(d - r) < .2) | (d + r < .3)}[k]
+        im[m] = h2(a); im[m & q] = h2(b); y0 += w
+    th = np.sin(X * 2 * np.pi * 256) * .5 + np.sin(Y * 2 * np.pi * 128) * .5; g = fbm(seed=220 + seed, beta=1.6, lo=3); save(name, im * (1 + .07 * th + .06 * g)[..., None], .22 * th + .05 * g, 1., ao=False)
+def sadu(): weave("sadu", [(3, "#1f4a40", "#ead9b4", "dia"), (1, "#ead9b4", "#1c2b2a", "chk"), (1.6, "#b5562f", "#ead9b4", "zig"), (.7, "#1c2b2a", "#1c2b2a", "plain"), (3, "#c8923c", "#1f4a40", "x"), (.7, "#1c2b2a", "#1c2b2a", "plain"), (1.6, "#b5562f", "#ead9b4", "tri"), (1, "#ead9b4", "#1c2b2a", "chk")])
+def kilim(): weave("kilim", [(2, "#e9dcc0", "#4f6b5e", "zig"), (.6, "#4f6b5e", "#4f6b5e", "plain"), (2.4, "#d9c39a", "#a34f2e", "dia"), (.6, "#a34f2e", "#a34f2e", "plain"), (2, "#e9dcc0", "#2d4a57", "x"), (.8, "#2d4a57", "#e9dcc0", "chk")], 1, 6)
+def coil():
+    """round coiled palm-leaf mat, alpha outside the circle is handled by the geometry (disc uv)"""
+    Y, X = (np.mgrid[0:N, 0:N] + .5) / N * 2 - 1; r = np.hypot(X, Y); th = np.arctan2(Y, X); k = r * 19; ri = np.floor(k); fr = k % 1; nseg = np.maximum(6, np.round(ri * 6.3)); a = (th / (2 * np.pi) * nseg + .5 * (ri % 2)) % 1; e = np.minimum(np.minimum(a, 1 - a) * 2.2, np.minimum(fr, 1 - fr) * 3); ed = st(.02, .6, e)
+    c = col(["#b98a45", "#d8ad63", "#ecc986"], .5 + .3 * fbm(seed=231, beta=1.2, lo=6) * .5); ring = np.isin(ri, [4, 5, 9, 13, 14, 17]); alt = ring & ((np.floor(th / (2 * np.pi) * nseg) % 4) < np.where(np.isin(ri, [9, 17]), 4, 2)); c[alt] = c[alt] * 0 + np.array([44., 92, 78]); c[ri == 11] = np.array([172., 84, 46]); save("coil", c * (.42 + .58 * ed)[..., None], .9 * ed, 1.4)
+def paint():
+    """old painted planks, near white so the material colour tints it; chips show wood"""
+    Y, X = np.mgrid[0:N, 0:N].astype(float); w = N / 5; fx = (X / w) % 1; ed = st(1, 8, np.minimum(fx, 1 - fx) * w); gr = fbm(seed=241, beta=1.4, ax=1., ay=7., lo=5); ch = st(1.35, 1.6, fbm(seed=242, beta=1.3, ax=1.6, ay=.5, lo=6)); c = np.full((N, N, 3), 232.) * (1 + .07 * gr)[..., None]; c = c * (1 - ch[..., None]) + np.array([150., 105, 78]) * ch[..., None]; save("paint", c * (.3 + .7 * ed)[..., None], .9 * ed + .1 * gr - .35 * ch, 1.3)
+def earth():
+    a, b, g = fbm(seed=251, beta=2.1), fbm(seed=252, beta=.7, lo=40), fbm(seed=253, beta=1.4, lo=6); d1, d2, _, _ = voro(16, 254); crk = (1 - st(.4, 2.2, d2 - d1)) * st(.4, .75, u(fbm(seed=255, beta=2))); peb = st(2.5, 3, ni.gaussian_filter(fbm(seed=256, beta=.2, lo=90), 1.6, mode="wrap") * 2.1)
+    save("earth", col(["#a98660", "#c6a47b", "#d8ba92", "#e5cda9"], u(.8 * a + .4 * g + .25 * b)) * (1 - .35 * crk - .2 * peb)[..., None], .2 * a + .1 * g + .05 * b - .5 * crk + .5 * peb, 1.4)
 def frond():
     """palm frond, alpha in PNG: midrib with ~46 leaflets each side"""
     from PIL import ImageDraw; W, H = 512, 1024; S = 2; im = Image.new("RGBA", (W * S, H * S), (70, 100, 40, 0)); d = ImageDraw.Draw(im); r = np.random.default_rng(4)
@@ -95,7 +123,7 @@ def sky(name, top, mid, hor, cl, sh, cover, sun=None, stars=0, seed=0):
     Image.fromarray(np.clip(c, 0, 255).astype("uint8")).save(OUT / f"sky_{name}.jpg", quality=92); print("sky", name)
 if __name__ == "__main__":
     import sys; only = sys.argv[1:]
-    J = {"sand": sand, "dirt": dirt, "mud": mud, "sandstone": lambda: blocks("sandstone", 12, 6, ["#a87c4c", "#c79a63", "#dcb47c", "#e9c999"], 31), "brick": lambda: blocks("brick", 14, 7, ["#8f5233", "#b06f49", "#c58a62", "#d2a17a"], 35, 1.2), "rubble": rubble, "rock": rock, "wood": wood, "bark": bark, "thatch": thatch, "cloth": cloth, "grass": grass, "rug": rug, "frond": frond, "tuft": tuft,
+    J = {"sand": sand, "dirt": dirt, "mud": mud, "sandstone": lambda: blocks("sandstone", 12, 6, ["#a87c4c", "#c79a63", "#dcb47c", "#e9c999"], 31), "brick": lambda: blocks("brick", 14, 7, ["#8f5233", "#b06f49", "#c58a62", "#d2a17a"], 35, 1.2), "rubble": rubble, "rock": rock, "wood": wood, "bark": bark, "thatch": thatch, "cloth": cloth, "grass": grass, "rug": rug, "plaster": plaster, "sadu": sadu, "kilim": kilim, "coil": coil, "paint": paint, "earth": earth, "frond": frond, "tuft": tuft,
          "sky_day": lambda: sky("day", "#1c5fae", "#4a94d8", "#b9d9ea", "#f4f4f6", "#9db0c8", .25), "sky_golden": lambda: sky("golden", "#2f6fae", "#8db4c8", "#ffd9a0", "#ffe9c8", "#c79a86", .3, seed=4), "sky_dusk": lambda: sky("dusk", "#2a3a78", "#94648e", "#f7a56a", "#f0a88c", "#6a4f80", .3, seed=8), "sky_night": lambda: sky("night", "#071538", "#14306a", "#3a5a94", "#33508a", "#12224c", .75, stars=520, seed=12)}
     for k, f in J.items():
         if not only or k in only: f()

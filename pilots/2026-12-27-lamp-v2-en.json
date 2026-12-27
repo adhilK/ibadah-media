@@ -1,0 +1,458 @@
+{
+ "lang": "en",
+ "engine": "world",
+ "story": "lamp",
+ "handle": "@ibadah.daily",
+ "offset": 0.35,
+ "gap": 0.2,
+ "breath": 0.2,
+ "line_breath": 0.3,
+ "tail": 4.0,
+ "end_bg": 40,
+ "card_hold": false,
+ "endcard": "For the one who always gives first",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.98
+ },
+ "save": {
+  "ar": "وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+  "tr": "“...but give [them] preference over themselves, even though they are in privation.”",
+  "ref": "Qur'an 59 : 9"
+ },
+ "scenes": {
+  "v1": {
+   "ar": "وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+   "tr": "“...but give [them] preference over themselves, even though they are in privation.”",
+   "ref": "Qur'an 59 : 9",
+   "hi": [
+    "preference over themselves"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "There was one small dinner left in this house.",
+   "bg": 10
+  },
+  {
+   "say": "And it was for the children.",
+   "bg": 11
+  },
+  {
+   "say": "Then, a guest came.",
+   "bg": 12
+  },
+  {
+   "say": "And he was very hungry.",
+   "bg": 13
+  },
+  {
+   "say": "He had gone to the Prophet, peace be upon him, for help.",
+   "bg": 14,
+   "cap": "He had gone to the Prophet ﷺ for help."
+  },
+  {
+   "say": "But that day, in all of the Prophet's homes, there was only water.",
+   "bg": 15,
+   "cap": "But that day, in all of the Prophet's ﷺ homes, there was only water."
+  },
+  {
+   "say": "So the Prophet asked: who will take this man home tonight?",
+   "bg": 16,
+   "cap": "So the Prophet ﷺ asked: who will take this man home tonight?"
+  },
+  {
+   "say": "One man said: I will.",
+   "bg": 17
+  },
+  {
+   "say": "So he brought him here. To the house with one small dinner.",
+   "bg": 18
+  },
+  {
+   "say": "His wife told him: this is all we have. It is for the children.",
+   "bg": 19
+  },
+  {
+   "say": "And if the guest sees how little there is, he will feel bad eating it.",
+   "bg": 20
+  },
+  {
+   "say": "So, he made a plan.",
+   "bg": 21
+  },
+  {
+   "say": "Put the children to sleep.",
+   "bg": 22
+  },
+  {
+   "say": "Bring out the food.",
+   "bg": 23
+  },
+  {
+   "say": "And then, put out the lamp.",
+   "bg": 24
+  },
+  {
+   "say": "The lamp? Yes. The lamp.",
+   "bg": 25
+  },
+  {
+   "say": "So, they all sit down to eat.",
+   "bg": 26
+  },
+  {
+   "say": "She gets up, like she is fixing the lamp.",
+   "bg": 27
+  },
+  {
+   "say": "And, dark.",
+   "bg": 28
+  },
+  {
+   "say": "The guest starts to eat.",
+   "bg": 29
+  },
+  {
+   "say": "And next to him, two people are moving their hands, like they are eating too.",
+   "bg": 30
+  },
+  {
+   "say": "But they are not eating anything.",
+   "bg": 31
+  },
+  {
+   "say": "The guest ate. And they went to sleep hungry.",
+   "bg": 32
+  },
+  {
+   "say": "Nobody saw what they did.",
+   "bg": 33
+  },
+  {
+   "say": "But Allah did.",
+   "bg": 34
+  },
+  {
+   "say": "In the morning, the Prophet, peace be upon him, told him: Allah was very pleased with what you two did for your guest.",
+   "bg": 35,
+   "cap": "In the morning, the Prophet ﷺ told him: Allah was very pleased with what you two did for your guest."
+  },
+  {
+   "say": "And a verse came down, about people like them.",
+   "bg": 36
+  },
+  {
+   "say": "They put others before themselves, even when they are in need.",
+   "bg": 37,
+   "scene": "v1"
+  },
+  {
+   "say": "You know someone like this.",
+   "bg": 38
+  },
+  {
+   "say": "They always give you the bigger piece.",
+   "bg": 39
+  },
+  {
+   "say": "Send this to them.",
+   "bg": 40
+  }
+ ],
+ "cues": [
+  {
+   "bg": 10,
+   "k": "bowl",
+   "at": 0.15,
+   "g": 0.5
+  },
+  {
+   "bg": 11,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 12,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.9
+  },
+  {
+   "bg": 12,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.8
+  },
+  {
+   "bg": 12,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 14,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 14,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.55,
+   "to": 2,
+   "g": 0.8
+  },
+  {
+   "bg": 14,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.6
+  },
+  {
+   "bg": 15,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 15,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.45,
+   "to": 1.6,
+   "g": 0.7
+  },
+  {
+   "bg": 15,
+   "k": "knock",
+   "u": 0.5
+  },
+  {
+   "bg": 15,
+   "k": "knock",
+   "u": 0.56
+  },
+  {
+   "bg": 15,
+   "k": "bowl",
+   "u": 0.64,
+   "g": 0.6
+  },
+  {
+   "bg": 16,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 17,
+   "k": "rustle",
+   "at": 0.15,
+   "g": 0.9
+  },
+  {
+   "bg": 18,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 18,
+   "k": "knock",
+   "at": 0.6
+  },
+  {
+   "bg": 18,
+   "k": "knock",
+   "at": 0.8
+  },
+  {
+   "bg": 18,
+   "k": "bowl",
+   "u": 0.52,
+   "g": 0.6
+  },
+  {
+   "bg": 19,
+   "k": "bowl",
+   "u": 0.4,
+   "g": 0.4
+  },
+  {
+   "bg": 21,
+   "k": "rustle",
+   "at": 0.1,
+   "g": 0.6
+  },
+  {
+   "bg": 22,
+   "k": "rustle",
+   "at": 0.2,
+   "every": 0.7,
+   "g": 0.8
+  },
+  {
+   "bg": 23,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.6
+  },
+  {
+   "bg": 24,
+   "k": "tick",
+   "at": 0.1,
+   "every": 0.23,
+   "g": 0.35
+  },
+  {
+   "bg": 25,
+   "k": "tick",
+   "u": 0.5,
+   "every": 0.23,
+   "g": 0.35
+  },
+  {
+   "bg": 26,
+   "k": "rustle",
+   "at": 0.1,
+   "g": 0.8
+  },
+  {
+   "bg": 26,
+   "k": "bowl",
+   "at": 0.8,
+   "g": 0.5
+  },
+  {
+   "bg": 27,
+   "k": "rustle",
+   "at": 0.05,
+   "g": 0.8
+  },
+  {
+   "bg": 27,
+   "k": "step",
+   "at": 0.3,
+   "every": 0.45,
+   "to": 1.3,
+   "g": 0.7
+  },
+  {
+   "bg": 28,
+   "k": "puff",
+   "at": 0.42,
+   "g": 1.3
+  },
+  {
+   "bg": 28,
+   "k": "thump",
+   "at": 0.48,
+   "g": 1.1
+  },
+  {
+   "bg": 29,
+   "k": "cricket",
+   "at": 0,
+   "len": 11.5,
+   "g": 0.8
+  },
+  {
+   "bg": 29,
+   "k": "clink",
+   "at": 0.35,
+   "g": 0.35
+  },
+  {
+   "bg": 29,
+   "k": "eat",
+   "at": 0.9
+  },
+  {
+   "bg": 30,
+   "k": "clink",
+   "at": 0.4,
+   "every": 1.3,
+   "g": 0.25
+  },
+  {
+   "bg": 30,
+   "k": "rustle",
+   "at": 0.7,
+   "every": 1.2,
+   "g": 0.5
+  },
+  {
+   "bg": 32,
+   "k": "bowl",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 34,
+   "k": "whoosh",
+   "at": 0,
+   "g": 0.35
+  },
+  {
+   "bg": 35,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 35,
+   "k": "birds",
+   "at": 0.1,
+   "g": 0.7
+  },
+  {
+   "bg": 35,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "to": 1.6,
+   "g": 0.8
+  },
+  {
+   "bg": 36,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 38,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 39,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.6
+  },
+  {
+   "bg": 39,
+   "k": "bowl",
+   "at": 1.1,
+   "g": 0.5
+  }
+ ],
+ "hum": {
+  "mute": [
+   28
+  ],
+  "lift": [
+   34,
+   36,
+   37
+  ]
+ }
+}
