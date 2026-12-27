@@ -2213,6 +2213,25 @@
       "interactions": 0,
       "avg_watch_s": 0.6
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 127,
+      "reach": 108,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 4,
+      "avg_watch_s": 8.0
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.6
+     }
     }
    ]
   },
@@ -2372,6 +2391,25 @@
     },
     {
      "checked": "2026-12-26 ~03:50Z",
+     "ig_en": {
+      "views": 132,
+      "reach": 113,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 12,
+      "avg_watch_s": 10.8
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 11.9
+     }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
      "ig_en": {
       "views": 132,
       "reach": 113,
@@ -2574,6 +2612,25 @@
       "interactions": 15,
       "avg_watch_s": 9.3
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 112,
+      "reach": 100,
+      "saved": 0,
+      "shares": 1,
+      "interactions": 5,
+      "avg_watch_s": 4.5
+     },
+     "ig_ml": {
+      "views": 172,
+      "reach": 153,
+      "saved": 2,
+      "shares": 6,
+      "interactions": 15,
+      "avg_watch_s": 9.3
+     }
     }
    ]
   },
@@ -2752,6 +2809,25 @@
       "interactions": 7,
       "avg_watch_s": 27.3
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 81,
+      "reach": 76,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 2,
+      "avg_watch_s": 4.8
+     },
+     "ig_ml": {
+      "views": 147,
+      "reach": 130,
+      "saved": 1,
+      "shares": 1,
+      "interactions": 7,
+      "avg_watch_s": 27.3
+     }
     }
    ]
   },
@@ -2905,6 +2981,25 @@
     },
     {
      "checked": "2026-12-26 ~03:50Z",
+     "ig_en": {
+      "views": 129,
+      "reach": 109,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 13,
+      "avg_watch_s": 10.9
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
      "ig_en": {
       "views": 129,
       "reach": 109,
@@ -3091,6 +3186,25 @@
       "interactions": 6,
       "avg_watch_s": 9.0
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 3,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 24.8
+     },
+     "ig_ml": {
+      "views": 146,
+      "reach": 137,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 9.0
+     }
     }
    ]
   },
@@ -3245,6 +3359,25 @@
     },
     {
      "checked": "2026-12-26 ~03:50Z",
+     "ig_en": {
+      "views": 312,
+      "reach": 268,
+      "saved": 3,
+      "shares": 0,
+      "interactions": 16,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
      "ig_en": {
       "views": 312,
       "reach": 268,
@@ -3431,6 +3564,25 @@
       "interactions": 7,
       "avg_watch_s": 4.9
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 142,
+      "reach": 126,
+      "saved": 2,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.9
+     },
+     "ig_ml": {
+      "views": 152,
+      "reach": 142,
+      "saved": 1,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 4.9
+     }
     }
    ]
   },
@@ -3601,6 +3753,25 @@
       "interactions": 0,
       "avg_watch_s": 3.9
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 332,
+      "reach": 298,
+      "saved": 2,
+      "shares": 9,
+      "interactions": 31,
+      "avg_watch_s": 7.0
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 3.9
+     }
     }
    ]
   },
@@ -3710,6 +3881,17 @@
     },
     {
      "checked": "2026-12-26 ~03:50Z",
+     "ig_ml": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 15.7
+     }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
      "ig_ml": {
       "views": 1,
       "reach": 1,
@@ -3845,6 +4027,25 @@
       "interactions": 0,
       "avg_watch_s": 0.8
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 107,
+      "reach": 97,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 10.1
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.8
+     }
     }
    ]
   },
@@ -3894,6 +4095,25 @@
     },
     {
      "checked": "2026-12-26 ~03:50Z",
+     "ig_en": {
+      "views": 125,
+      "reach": 110,
+      "saved": 1,
+      "shares": 0,
+      "interactions": 4,
+      "avg_watch_s": 7.5
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 1.5
+     }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
      "ig_en": {
       "views": 125,
       "reach": 110,
@@ -4012,6 +4232,25 @@
       "interactions": 0,
       "avg_watch_s": 34.9
      }
+    },
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 159,
+      "reach": 142,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 17.4
+     },
+     "ig_ml": {
+      "views": 1,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 34.9
+     }
     }
    ]
   },
@@ -4040,7 +4279,69 @@
    "yt_ml_link": "https://youtube.com/shorts/7FbCogDdLcQ",
    "yt_en_title": "He Climbed Back Down a Well for a Thirsty Dog | Sahih al-Bukhari 2466 #Shorts",
    "yt_ml_title": "ദാഹിച്ച നായയ്ക്ക് വേണ്ടി വീണ്ടും കിണറ്റിലേക്ക് | ബുഖാരി 2466 | Malayalam #Shorts",
-   "status": "published: IG EN 08:07:38Z, IG ML 08:07:20Z, YT EN+ML ~08:07Z"
+   "status": "published: IG EN 08:07:38Z, IG ML 08:07:20Z, YT EN+ML ~08:07Z",
+   "metrics_history": [
+    {
+     "checked": "2026-12-27 ~04:45Z",
+     "ig_en": {
+      "views": 217,
+      "reach": 187,
+      "saved": 4,
+      "shares": 0,
+      "interactions": 13,
+      "avg_watch_s": 15.8
+     },
+     "ig_ml": {
+      "views": 202,
+      "reach": 183,
+      "saved": 1,
+      "shares": 1,
+      "interactions": 8,
+      "avg_watch_s": 12.2
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "type": "ayah (told as its story)",
+   "format": "world",
+   "topic": "The family who fed a guest and put out the lamp: 'they give others preference over themselves, even though they are in privation' (Qur'an 59:9)",
+   "source": "Qur'an 59:9 via api.quran.com (Uthmani; Saheeh Intl id 20; Malayalam id 37, chillu letters normalised and the site's typo in 'daridryam' fixed); Sahih al-Bukhari 3798 (sunnah.com; dorar.net sharh 150544: sahih, and the reason for the dark: so the guest would not notice how little food there was or feel he was a hardship); Sahih Muslim 2054a/b (sunnah.com: 'hard pressed by hunger', 'Allah was well pleased with what you both did for your guest this night'); Tafsir Ibn Kathir on 59:9 (api.quran.com tafsir 169). All opened today; sunnah.com and dorar read through WebFetch.",
+   "hook": "Why did a husband and wife sit in the dark, and only pretend to eat?",
+   "hook_style": "story question",
+   "voices": "EN Kokoro af_heart; ML ml-IN Orus",
+   "len_s": {
+    "en": 76.5,
+    "ml": 79.7
+   },
+   "motion": "new in world.js: S.room (night interior), S.oilLamp (flame goes out, smoke), S.dish, S.waterJar, S.sleeper; new shots: light change inside a shot, look-down into a jar and a dish",
+   "caption_en": "They sat in the dark and pretended to eat. The reason is beautiful. 🤍\n\nA man came to the Prophet ﷺ, weak with hunger. In all of the Prophet's homes there was nothing but water. So a companion from Madinah took him home, but he and his wife had only their children's supper. They put the children to sleep, served the guest, and put out the lamp, so he would not see how little there was. They moved their hands as if they were eating, and went to bed hungry.\n\nIn the morning the Prophet ﷺ told him that Allah was well pleased with what they both did. And this verse was revealed:\n\n“...but give [them] preference over themselves, even though they are in privation.” (Qur'an 59:9)\n\nSource: Sahih al-Bukhari 3798, Sahih Muslim 2054\n\nSave this, and send it to someone who always feeds everyone else first.\n\n#islamicreminder #quran #hadith #islamicstories #sunnah #generosity",
+   "caption_ml": "അവർ ഇരുട്ടിലിരുന്ന് ഭക്ഷണം കഴിക്കുന്നതായി ഭാവിച്ചു. അതിന്റെ കാരണം ഹൃദയം തൊടും. 🤍\n\nവിശന്നു തളർന്ന ഒരാൾ നബി ﷺ യുടെ അടുക്കൽ വന്നു. നബി ﷺ യുടെ വീടുകളിലൊന്നും വെള്ളമല്ലാതെ മറ്റൊന്നും ഉണ്ടായിരുന്നില്ല. മദീനക്കാരനായ ഒരു സ്വഹാബി അദ്ദേഹത്തെ വീട്ടിലേക്ക് കൊണ്ടുപോയി. അവിടെ ഉണ്ടായിരുന്നത് കുട്ടികൾക്കുള്ള അത്താഴം മാത്രം. അവർ കുട്ടികളെ ഉറക്കി, അതിഥിക്ക് ഭക്ഷണം വിളമ്പി, വിളക്ക് അണച്ചു. ആ രാത്രി അവർ വിശന്നാണ് ഉറങ്ങിയത്.\n\nഅല്ലാഹു ഈ ആയത്ത് ഇറക്കി:\n“തങ്ങൾക്ക് ദാരിദ്ര്യമുണ്ടായാൽ പോലും സ്വദേഹങ്ങളെക്കാൾ മറ്റുള്ളവർക്ക് അവർ പ്രാധാന്യം നൽകുകയും ചെയ്യും.” (ഖുർആൻ 59:9)\n\nഅവലംബം: സ്വഹീഹുൽ ബുഖാരി 3798, സ്വഹീഹ് മുസ്‌ലിം 2054\n\nസേവ് ചെയ്യൂ, എന്നും മറ്റുള്ളവരെ ആദ്യം ഊട്ടുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #hadith #islamicreminder",
+   "yt_en_title": "Why They Pretended to Eat in the Dark | Qur'an 59:9 #Shorts",
+   "yt_ml_title": "അവർ ഇരുട്ടിൽ കഴിക്കുന്നതായി ഭാവിച്ചത് എന്തിന്? | ഖുർആൻ 59:9 | Malayalam #Shorts",
+   "yt_en_description": "They sat in the dark and pretended to eat. The reason is beautiful. 🤍\n\nA man came to the Prophet ﷺ, weak with hunger. In all of the Prophet's homes there was nothing but water. So a companion from Madinah took him home, but he and his wife had only their children's supper. They put the children to sleep, served the guest, and put out the lamp, so he would not see how little there was. They moved their hands as if they were eating, and went to bed hungry.\n\nIn the morning the Prophet ﷺ told him that Allah was well pleased with what they both did. And this verse was revealed:\n\n“...but give [them] preference over themselves, even though they are in privation.” (Qur'an 59:9)\n\nSource: Sahih al-Bukhari 3798, Sahih Muslim 2054\n\nSave this, and send it to someone who always feeds everyone else first.\n\n#islamicreminder #quran #hadith #islamicstories #sunnah #generosity\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "അവർ ഇരുട്ടിലിരുന്ന് ഭക്ഷണം കഴിക്കുന്നതായി ഭാവിച്ചു. അതിന്റെ കാരണം ഹൃദയം തൊടും. 🤍\n\nവിശന്നു തളർന്ന ഒരാൾ നബി ﷺ യുടെ അടുക്കൽ വന്നു. നബി ﷺ യുടെ വീടുകളിലൊന്നും വെള്ളമല്ലാതെ മറ്റൊന്നും ഉണ്ടായിരുന്നില്ല. മദീനക്കാരനായ ഒരു സ്വഹാബി അദ്ദേഹത്തെ വീട്ടിലേക്ക് കൊണ്ടുപോയി. അവിടെ ഉണ്ടായിരുന്നത് കുട്ടികൾക്കുള്ള അത്താഴം മാത്രം. അവർ കുട്ടികളെ ഉറക്കി, അതിഥിക്ക് ഭക്ഷണം വിളമ്പി, വിളക്ക് അണച്ചു. ആ രാത്രി അവർ വിശന്നാണ് ഉറങ്ങിയത്.\n\nഅല്ലാഹു ഈ ആയത്ത് ഇറക്കി:\n“തങ്ങൾക്ക് ദാരിദ്ര്യമുണ്ടായാൽ പോലും സ്വദേഹങ്ങളെക്കാൾ മറ്റുള്ളവർക്ക് അവർ പ്രാധാന്യം നൽകുകയും ചെയ്യും.” (ഖുർആൻ 59:9)\n\nഅവലംബം: സ്വഹീഹുൽ ബുഖാരി 3798, സ്വഹീഹ് മുസ്‌ലിം 2054\n\nസേവ് ചെയ്യൂ, എന്നും മറ്റുള്ളവരെ ആദ്യം ഊട്ടുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #quran #hadith #islamicreminder\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "islam",
+    "quran",
+    "hadith",
+    "islamic stories",
+    "islamic reminder",
+    "generosity",
+    "companions of the prophet",
+    "shorts"
+   ],
+   "yt_ml_tags": [
+    "islam",
+    "malayalam",
+    "islamic malayalam",
+    "quran malayalam",
+    "hadith malayalam",
+    "islamic stories",
+    "shorts"
+   ],
+   "status": "ready, waiting for the 08:05Z slot"
   }
  ],
  "learnings": [
@@ -4231,6 +4532,10 @@
   {
    "date": "2026-12-26",
    "note": "14-day IG refresh (~03:50Z; YouTube Data API quotaExceeded, second day running, so no YT numbers; last good YT reading is 24 Dec, retry after the 08:00Z reset). 25 Dec EN (cave, full story, 142s, 08:08Z) at ~20h: 158 views/141 reach, the best EN since 21 Dec and above 23 Dec (107/97) and 24 Dec (125/110), and 17.5s avg watch, the longest of any EN reel in the window with a real audience (others 4.5-11.7s). But that is only 12% of its length (24 Dec 18% of 42s, 23 Dec 18% of 55s), and 0 saves/0 shares. So on one reading a long story did not hurt reach, but most people leave well before the ending, and nobody passed it on. ML IG: 0-2 views on all five posts 21-25 Dec whatever the format: account-level, not content; Adhil should check Account Status on @ibadah.malayalam. Learning: put the reason to stay (the turning point or the question) in the first ~15s and keep stories to 45-90s so more people reach the ending and the share line. Apply: today's reel is the pre-approved thirsty-dog reel (reels/2026-12-26/post.json, posted by its own scheduled task at 08:05Z), left unchanged; it is the first reading of the reference look (engine world), at a shorter length than the cave. For the next newly made reel, use that structure plus a CTA naming a specific person to send it to (21 Dec, 9 shares)."
+  },
+  {
+   "date": "2026-12-27",
+   "note": "14-day IG refresh (~04:45Z; YouTube Data API quotaExceeded before the 08:00Z reset). 26 Dec (thirsty dog, first 'world' look, 66s) at ~20h: EN 217 views/187 reach, 4 saves (most in the window), 15.8s avg watch = 24% of its length (cave 12%, 24 Dec 18%), 0 shares. ML 202 views/183 reach, 12.2s, 1 save, 1 share: the first ML reel to be shown at all since 20 Dec (0-2 views on 21-25 Dec) and the best ML reach of the window. One reading, so the look is not proven as the cause. Saves rose but nobody shared: the CTA was 'someone who has a soft heart'; 21 Dec's 9 shares came from naming a specific person. Apply today: keep look, voice, slot and a story of 65-80s; change the hook to a question whose answer only comes at ~38s, and the CTA to one recognisable person ('someone who always feeds everyone else first')."
   }
  ]
 }
