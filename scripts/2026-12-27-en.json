@@ -1,0 +1,125 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "engine": "world",
+ "offset": 0.6,
+ "gap": 0.35,
+ "tail": 5.0,
+ "end_bg": 22,
+ "card_hold": false,
+ "story": "lamp",
+ "sfx": [
+  {
+   "bg": 11,
+   "k": "steps",
+   "from": 0.2,
+   "every": 0.55
+  },
+  {
+   "bg": 15,
+   "k": "steps",
+   "from": 0.1,
+   "to": 2.2,
+   "every": 0.55
+  },
+  {
+   "bg": 20,
+   "k": "steps",
+   "from": 0.2,
+   "to": 3.0,
+   "every": 0.55
+  },
+  {
+   "bg": 22,
+   "k": "steps",
+   "from": 0.2,
+   "to": 1.8,
+   "every": 0.5
+  }
+ ],
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.92
+ },
+ "endcard": "Give, even when you have little",
+ "save": {
+  "ar": "وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+  "tr": "“...but give [them] preference over themselves, even though they are in privation.”",
+  "ref": "Qur'an 59 : 9"
+ },
+ "lines": [
+  {
+   "say": "Why did a husband and wife sit in the dark, and only pretend to eat?",
+   "bg": 10
+  },
+  {
+   "say": "A man came to the Prophet, peace be upon him. He was weak with hunger.",
+   "cap": "A man came to the Prophet ﷺ. He was weak with hunger.",
+   "bg": 11
+  },
+  {
+   "say": "The Prophet sent to all of his wives for food. But in every one of his homes, there was nothing but water.",
+   "cap": "The Prophet ﷺ sent to all of his wives for food. But in every one of his homes, there was nothing but water.",
+   "bg": 12
+  },
+  {
+   "say": "So he asked his companions: who will host this man tonight?",
+   "bg": 13
+  },
+  {
+   "say": "One man from Madinah said: I will.",
+   "bg": 14
+  },
+  {
+   "say": "He took him home. But his wife said: we have nothing, except our children's supper.",
+   "bg": 15
+  },
+  {
+   "say": "He told her: put the children to sleep. And when our guest comes in, put out the lamp.",
+   "bg": 16
+  },
+  {
+   "say": "So she served the food. Then she stood up, as if to fix the lamp, and she put it out.",
+   "bg": 17
+  },
+  {
+   "say": "Why? So their guest would not see how little food there was, and would not feel like a burden.",
+   "bg": 18
+  },
+  {
+   "say": "In the dark, they moved their hands, as if they were eating too. But they went to bed hungry.",
+   "bg": 19
+  },
+  {
+   "say": "In the morning, the Prophet, peace be upon him, told him: Allah was well pleased with what you both did for your guest.",
+   "cap": "In the morning, the Prophet ﷺ told him: Allah was well pleased with what you both did for your guest.",
+   "bg": 20
+  },
+  {
+   "say": "And Allah revealed: they give others preference over themselves, even though they are in need.",
+   "scene": "v1",
+   "bg": 21
+  },
+  {
+   "say": "You do not need a lot, to be generous. Someone near you may be hungry tonight, and too shy to say it.",
+   "bg": 22
+  },
+  {
+   "say": "Send this to someone who always feeds everyone else first.",
+   "cap": "Send this to someone who always feeds everyone else first 🤍",
+   "pause": 0.3,
+   "bg": 22
+  }
+ ],
+ "scenes": {
+  "v1": {
+   "ar": "وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+   "tr": "“...but give [them] preference over themselves, even though they are in privation.”",
+   "ref": "Qur'an 59 : 9",
+   "hi": [
+    "preference over themselves"
+   ]
+  }
+ }
+}

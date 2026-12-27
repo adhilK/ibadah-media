@@ -37,7 +37,7 @@ FPS = 30
 def tts(text, lang, voice, out):
     import hashlib
     cache = ROOT.parent / "cache"; cache.mkdir(exist_ok=True)
-    pv = "|pron6|ar1" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
+    pv = "|pron7|ar1" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
     ck = cache / (hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{text}{pv}".encode()).hexdigest() + ".wav")
     if ck.exists():
         shutil.copy(ck, out); return
@@ -134,7 +134,7 @@ KOKORO_PRON = {
     "qur'an": "kʊɹˈɑːn",  # espeak gave kwɚɹˈæn (2026-12-01)
     # 2026-12-23 (Kokoro "Heart" narration): espeak's guesses were Hijrah=heɪɹə, Musalla=mjuːzælə, Bukhari=bʌkɑːɹi ...
     "sallallahu alaihi wasallam": "sˌɑllɑlˈɑːhu ɑlˈeɪhi wɑsˈɑlləm", "abu bakr": "ˈɑbu bˈɑkəɹ", "thawr": "θˈaʊɹ",
-    "hijrah": "hˈɪdʒɹə", "wudu": "wʊdˈuː", "musalla": "mʊsˈɑllɑ", "bukhari": "bʊkˈɑːɹi", "iblis": "ɪblˈiːs",
+    "madinah": "mɑdˈiːnɑː", "hijrah": "hˈɪdʒɹə", "wudu": "wʊdˈuː", "musalla": "mʊsˈɑllɑ", "bukhari": "bʊkˈɑːɹi", "iblis": "ɪblˈiːs",
     "shaytan": "ʃeɪtˈɑːn", "umm salamah": "ˈʊm sˈɑlɑmə", "sunnah": "sˈʊnnə", "hadith": "hɑdˈiːθ", "dua": "dˈuːɑː",
 }
 
