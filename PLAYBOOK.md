@@ -36,6 +36,8 @@ Worked example to copy from: `engine/stories/lamp.js`, scripts `scripts/2026-12-
 - Script fields: `"cues": [{"bg": 24, "k": "puff", "at": .4, "g": 1}]` (k: step, knock, bowl, clink, rustle, puff, thump, whoosh, eat, tick, cricket, birds; `at` seconds or `u` 0-1 of the shot, `every`, `to`, `len`) and `"hum": {"mute": [28], "lift": [34]}`: silence at the turning point, a small swell at the meaning.
 - Pace: EN `rate .98`, `breath .2`, `line_breath .3`, `offset .35`, `tail 4`; ML rate 1.05.
 
+Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
+
 ### D. Find the bugs before Adhil does ("there are still soooo many bugs in it")
 1. `PREVIEW=1 python3 engine/build.py work/en` (voice + timeline), then `python3 engine/shotsheet.py work/en`; same for ml. Open EVERY page at full size and write a bug list. Fix, repeat until the list is empty.
 2. `python3 engine/asr.py work/en/vo.wav`: a word it mishears is a word viewers mishear ("But Allah did" came out as "but all I did" -> "But Allah saw it"). The Malayalam voice cannot be checked this way; say so to Adhil.
