@@ -6,7 +6,44 @@ Two faceless Instagram Reel pages, posted once a day each:
 
 Both reels each day cover the **same topic**, written natively for each audience (not a word-for-word translation).
 
-## 0. CURRENT DAILY FORMAT (Adhil, 2026-12-24, second message: "future reels, follow this exact style and direction"): read first; it OVERRIDES anything below that disagrees
+## 0. THE STANDARD SINCE 2026-12-27 (Adhil, on the lamp reel: "remember everything we have done for this and make those the rules for next time")
+Read this first. It OVERRIDES everything below it, §0B included, and the older render/sound steps in the scheduled task prompt (`go.sh`, `*_sfx.mp4`). What it does not mention (sources, grading, Qur'an rules, publishing) stays as in §1, §2, §5, §5b, §6.
+Worked example to copy from: `engine/stories/lamp.js`, scripts `scripts/2026-12-27-{en,ml}.json`.
+
+**How we got here.** v1 of this story was correct but Adhil stopped it: "very boring and a hard watch". He sent a reel on the same story that was easier to understand, more entertaining, with better visuals and a soothing, subtle sound. v3 was posted, with this verdict: **"this is still hard to understand story tho but we can fix that next time"**. So clarity of the story is the FIRST thing to improve in the next reel.
+
+### A. The story must be understood by someone who has never heard it (top priority)
+- Before anything else, write the story as 5-6 plain sentences a 10-year-old would follow. If that version is not clear, the reel will not be.
+- **Tell it in order.** At most one jump in time, and say it out loud ("A few hours earlier..."). Likely reasons the lamp reel was hard to follow: it started in the house, jumped back to the mosque without saying so, then returned.
+- **Always say who.** Name people by role every time they return (the guest, the husband, his wife); no "he / him / they" when two people could be meant. Introduce each person on screen, alone, the first time they are mentioned.
+- **One idea per line, and every step is there:** what they want, what is in the way, what they decide, WHY it will work, what happens. The why of the key action (why put out the lamp?) is said plainly in one line next to the action, not left to be guessed.
+- Give an important picture time: 1-2 s for simple beats, 2.5-4 s for a new person, a new place or the key idea. Fast is not the same as clear.
+- Talk like a friend: short everyday sentences (3-12 words), people speak in direct words ("One man said: I will."). No report language, no summary lines. Direct speech only when the source has it; never invent details, feelings or dialogue.
+- Open with a concrete situation with something at stake (one small dinner left, and it is for the children), not a general question. Close with a person the viewer knows and "send this to them".
+- **Clarity test before voicing:** re-read only the spoken lines and answer: who is it about, what is the problem, what did they do, why, how did it end? Rewrite until every answer is in the words. Then do the same with the pictures only.
+- Same story and shots in Malayalam, written natively and simply, line by line on the same `bg` ids.
+
+### B. Pictures
+- **One spoken line = one shot** (own `bg` id, 10+). Lines over ~2.5 s get two sub-shots. Close camera: hands, the bowl, the flame, one person filling the frame; wide only to show who is where. `orb(u, [x, y, z], {d, az, el, up})` moves around one subject and keeps it above the captions.
+- Places look lived in: `S.den()` furnished room, `S.home` street house with arched door, `S.rug2`, `S.coil`, `S.hanging`, `S.pot`, `S.bowl(r, 'stew'|'water'|'empty')`, `S.bread`, `S.oilLamp`, `S.cushion`, `S.sleeper`, `S.shafts`; materials plaster, earth, paint, sadu, kilim, coil. Our own palette (green, terracotta, mustard, cream); never copy another page's characters, colours, script or shots.
+- People: `person({kind: 'turban'|'ghutra'|'cap'|'veil'|'glow', beard, tail, light})`. Companions: `light: 1` (a softly lit blank face; `face(k)` sets how strong per scene, no halo). Everyone else has a blank face. **Nothing may look like eyes or eyebrows**: check hair and shadow lines under headwear. Prophets never shown.
+- Use light for the mood: warm lamp light, blue moonlight, golden morning; a real change of light at the turning point.
+- Captions stay our usual ones; long lines are split into two script lines on the same `bg` so a caption never has 4 lines.
+
+### C. Sound (Adhil 2026-12-27: "keep the hum but lower the volume of it a little and lower the volume of sfx a lot")
+- `python3 engine/sound.py work/<dir>` -> publish **`<name>_hum.mp4`**: voice + very quiet effects + soft hum made to sound like voices, no instruments. This replaces "voice only"; still never music or instruments.
+- Levels are set in sound.py and approved: hum ~22 dB and effects ~29 dB under the voice. Do not raise them.
+- Script fields: `"cues": [{"bg": 24, "k": "puff", "at": .4, "g": 1}]` (k: step, knock, bowl, clink, rustle, puff, thump, whoosh, eat, tick, cricket, birds; `at` seconds or `u` 0-1 of the shot, `every`, `to`, `len`) and `"hum": {"mute": [28], "lift": [34]}`: silence at the turning point, a small swell at the meaning.
+- Pace: EN `rate .98`, `breath .2`, `line_breath .3`, `offset .35`, `tail 4`; ML rate 1.05.
+
+### D. Find the bugs before Adhil does ("there are still soooo many bugs in it")
+1. `PREVIEW=1 python3 engine/build.py work/en` (voice + timeline), then `python3 engine/shotsheet.py work/en`; same for ml. Open EVERY page at full size and write a bug list. Fix, repeat until the list is empty.
+2. `python3 engine/asr.py work/en/vo.wav`: a word it mishears is a word viewers mishear ("But Allah did" came out as "but all I did" -> "But Allah saw it"). The Malayalam voice cannot be checked this way; say so to Adhil.
+3. `python3 engine/render2.py work/en`, repeated in the foreground until `wrote` (~20 min a reel); then ml. Then sound.py, then `shotsheet.py work/en final` once more, plus length and loudness.
+- Look for: hands, sleeves or cloth passing through bowls, robes or headwear; hands not matching the skin; feet or blobs sticking out; people cut off at the edges or hidden by posts, palms or heads; the camera outside or inside a wall (room: x within +-3.1, z up to 7.5); an action that misses its object (knocking next to the door); white glare; food left where it should be gone; a face hidden by the hook text; the wrong picture for the words; blur that is not a whip pan.
+- Known and not yet solved: the jagged edge where an open cloak meets the robe on a seated person (dress main seated characters without a cloak, or fix `FG.cloak`).
+
+## 0B. Earlier version of this format (Adhil, 2026-12-24, second message: "future reels, follow this exact style and direction"): background and the world.js toolbox; §0 wins where they differ
 He sent a reference reel (the story of Umar and Uwais al-Qarni). Our version of that look is `"engine": "world"`. (`toon3d` from earlier the same day is retired.) Sources, grading, translations and publishing (§1, §2, §5, §5b, §6) are unchanged. Follow the reference's STYLE and direction; never copy its characters, logo, script or shots.
 
 **What the style is**
@@ -52,7 +89,7 @@ Publish `work/en/en_sfx.mp4` and `work/ml/ml_sfx.mp4`.
 
 ## 1. Content rules (non-negotiable)
 - **No faces, no animals, no depictions of prophets/companions.** Faceless adults, light-faced companions and eyeless animals are allowed only as §0 describes; prophets never.
-- **No music.** Voice only.
+- **No music, no instruments.** Voice, very quiet effects and the soft voice-like hum of §0 C.
 - **The voice never recites Qur'an.** Arabic appears on screen; the voice reads the translation and explanation only.
 - **Qur'an:** text and translations from Quran.com (api.quran.com v4). English = Saheeh International (id 20). Malayalam = Cheriyamundam Abdul Hameed & Kunhi Mohammed Parappoor (id 37). Copy translations exactly.
 - **Hadith:** only grade *sahih* or *hasan*. Verify on sunnah.com: collection, hadith number, and the grading shown there. Cross-check the grading on dorar.net when sunnah.com shows none. Never use a hadith graded da'if/mawdu', and never attribute a scholar's saying to the Prophet ﷺ.

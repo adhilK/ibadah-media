@@ -1,4 +1,5 @@
-// TEMPLATE for engine "world" (the daily look). Copy to engine/stories/<slug>.js; a complete worked example is thirsty.js: read it first.
+// SINCE 2026-12-27: the standard is one shot per spoken line, close camera (orb), furnished sets. Read PLAYBOOK §0 and start from lamp.js; this file only explains the contract.
+// TEMPLATE for engine "world" (the daily look). Copy to engine/stories/<slug>.js; worked examples: lamp.js (current standard), thirsty.js (older, wider shots).
 //   build(W, TL)                       once: make every set far apart (x = 0, 2000, 4000...) and every character
 //   frame(W, t, id, ts, TL, dur)       every frame: t reel seconds, id = the line's "bg", ts/dur = seconds into / length of this scene.
 //                                      Everything must be a pure function of t/ts (frames can be re-rendered in any order).
