@@ -36,6 +36,13 @@ Worked example to copy from: `engine/stories/lamp.js`, scripts `scripts/2026-12-
 - Script fields: `"cues": [{"bg": 24, "k": "puff", "at": .4, "g": 1}]` (k: step, knock, bowl, clink, rustle, puff, thump, whoosh, eat, tick, cricket, birds; `at` seconds or `u` 0-1 of the shot, `every`, `to`, `len`) and `"hum": {"mute": [28], "lift": [34]}`: silence at the turning point, a small swell at the meaning.
 - Pace: EN `rate .98`, `breath .2`, `line_breath .3`, `offset .35`, `tail 4`; ML rate 1.05.
 
+### Garden reel, 2026-12-28 (Adhil before posting: "wow, you are doing alot better!" and "keep getting better and improving")
+Second worked example: `engine/stories/garden.js`, scripts `scripts/2026-12-28-{en,ml}.json`. Keep what worked, and improve at least one named weakness in every reel.
+- **What made it clear:** strictly in order, only two people, each named by role in every line (the traveler, the farmer) and each with one colour all through; a question the next shot answers (where is the garden? whose name?).
+- **New in world.js:** `S.cloud`, `S.rain`, `S.curve` + `S.stream` (`grow(k)` lets the water arrive), `S.bushes`, `S.seedling`, `S.spade` (`aim(low, up)`, add it to `userData.top` so it follows the hands), `ground({warp})` for fine channels. Sounds: `rain`, `stream`, `dig`.
+- **Fixes to reuse:** give a cloaked person a `sleeve` in the cloak's colour (hides the jagged edge where the arm crosses the cloak); aim close-ups at y ~1.58 so the head stays below the logo; light clouds from the front (az ~50); a yard with a rug needs flat ground (`height: () => 0`); to put something down use `sit`, not a big `lean` (the body comes apart).
+- **Still weak, improve next:** faint radial streaks on far ground made with `warp`; the gold logo is hard to read over white clouds and headwear; people are sometimes behind a caption for a moment during a camera move; bodies are stiff (more hand and head movement while talking).
+
 Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
 
 ### D. Find the bugs before Adhil does ("there are still soooo many bugs in it")
