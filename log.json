@@ -4774,7 +4774,24 @@
     "shorts"
    ],
    "status": "ready, publishing at 08:05Z",
-   "feedback": "Adhil, before posting: 'wow, you are doing alot better!' / 'keep getting better and improving'"
+   "feedback": "Adhil, before posting: 'wow, you are doing alot better!' / 'keep getting better and improving'",
+   "review": {
+    "worked": [
+     "story in order, two people named by role and colour",
+     "one picture per line",
+     "water arriving in the stream"
+    ],
+    "weak": [
+     "stiff bodies while talking",
+     "gold logo hard to read over white clouds and headwear",
+     "captions briefly cover people during camera moves",
+     "faint streaks on far ground (warp)"
+    ],
+    "fixed_today": [
+     "story clarity (Adhil's note on the lamp reel)",
+     "jagged sleeve edge on cloaked people"
+    ]
+   }
   }
  ],
  "learnings": [

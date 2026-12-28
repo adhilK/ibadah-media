@@ -174,6 +174,11 @@ Both reels also go to the YouTube channel **Ibadah Daily** (@ibadahdailyquran, c
 ## 6. Learn and improve
 Every run, first pull the last 14 days of reels for both accounts (Composio `INSTAGRAM_GET_IG_USER_MEDIA` with `insights.metric(views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time)`), and append them to `log.json`. Compare hooks, topic types, length and posting time. Write one line in `log.json` → `learnings` on what to try next, and apply it to today's script. Change one variable at a time.
 
+**Every day, note what to improve (Adhil, 2026-12-28: "everyday note them as well").** After the final QA and before the last commit, every run:
+1. Adds `"review"` to today's post in `log.json`: `{"worked": [...], "weak": [...], "fixed_today": [...]}`, from really looking at the finished reels, plus anything Adhil said.
+2. Updates the "Still weak, improve next" list in §0: remove what is solved (and write how), add what is new. Keep it short, most important first.
+3. Fixes at least one item from that list in the next reel, and says in the closing message which one was fixed and what is still weak.
+
 ## 7. Cartoon style: decisions and lessons (background only; §0 has the current rules)
 Adhil wants to test reels in the style of two reference reels he liked plus the "2D characters in a painted 3D world" look of github.com/mromidev/claude-animated-shorts (use its backgrounds/camera/light ideas, not its character design or music). Decisions:
 - **Everyone faceless** (blank heads, from behind, silhouettes). Prophets, companions (incl. the ten promised Paradise) and the Prophet's household are never drawn as figures, not even faceless (Dar al-Ifta Egypt fatwa 10769, citing Al-Azhar 1999). Adhil, 2026-12-20: show their presence as **light or another non-human form**, e.g. a soft glow or orb, a lantern, a lit path, footprints of light, or the camera's point of view with faceless side characters reacting. Never a human-shaped light or silhouette, never a face, and the light never stands for Allah. Still no animals.
