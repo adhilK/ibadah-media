@@ -1,0 +1,400 @@
+{
+ "lang": "en",
+ "engine": "world",
+ "story": "garden",
+ "handle": "@ibadah.daily",
+ "offset": 0.35,
+ "gap": 0.2,
+ "breath": 0.2,
+ "line_breath": 0.3,
+ "tail": 4.0,
+ "end_bg": 37,
+ "card_hold": false,
+ "endcard": "For the one who gives quietly",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.98
+ },
+ "save": {
+  "ar": "وَمَآ أَنفَقْتُم مِّن شَىْءٍ فَهُوَ يُخْلِفُهُۥ",
+  "tr": "“...But whatever thing you spend [in His cause] - He will compensate it...”",
+  "ref": "Qur'an 34 : 39"
+ },
+ "scenes": {
+  "v1": {
+   "ar": "وَمَآ أَنفَقْتُم مِّن شَىْءٍ فَهُوَ يُخْلِفُهُۥ",
+   "tr": "“...But whatever thing you spend [in His cause] - He will compensate it...”",
+   "ref": "Qur'an 34 : 39",
+   "hi": [
+    "He will compensate it"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "A man heard a voice, from inside a cloud.",
+   "bg": 10
+  },
+  {
+   "say": "He was a traveler, walking alone in the desert.",
+   "bg": 11
+  },
+  {
+   "say": "The voice told the cloud to water one farmer's garden.",
+   "bg": 12
+  },
+  {
+   "say": "And it said that farmer's name.",
+   "bg": 13
+  },
+  {
+   "say": "The Prophet, peace be upon him, told us this story.",
+   "bg": 14,
+   "cap": "The Prophet ﷺ told us this story. (Sahih Muslim 2984)"
+  },
+  {
+   "say": "So, the cloud moved.",
+   "bg": 15
+  },
+  {
+   "say": "And it poured all its rain on a field of black rocks.",
+   "bg": 16
+  },
+  {
+   "say": "But there were only rocks. So where was the garden?",
+   "bg": 17
+  },
+  {
+   "say": "Then, all the rain ran into one stream.",
+   "bg": 18
+  },
+  {
+   "say": "And the traveler followed the water.",
+   "bg": 19
+  },
+  {
+   "say": "It took him to a garden.",
+   "bg": 20
+  },
+  {
+   "say": "There was the farmer, leading the water to his plants with a spade.",
+   "bg": 21
+  },
+  {
+   "say": "The traveler asked him: What is your name?",
+   "bg": 22
+  },
+  {
+   "say": "The farmer told him.",
+   "bg": 23
+  },
+  {
+   "say": "And it was the same name he heard from the cloud.",
+   "bg": 24
+  },
+  {
+   "say": "The farmer asked: Why do you want to know my name?",
+   "bg": 25
+  },
+  {
+   "say": "The traveler said: I heard a voice in the cloud that sent this water.",
+   "bg": 26
+  },
+  {
+   "say": "It said: water his garden. And it said your name.",
+   "bg": 27
+  },
+  {
+   "say": "So, what do you do with this garden?",
+   "bg": 28
+  },
+  {
+   "say": "The farmer said: Since you told me this, I will tell you.",
+   "bg": 29
+  },
+  {
+   "say": "Everything that grows here, I divide into three.",
+   "bg": 30
+  },
+  {
+   "say": "One part, I give to the poor.",
+   "bg": 31
+  },
+  {
+   "say": "One part, I eat with my family.",
+   "bg": 32
+  },
+  {
+   "say": "And one part, I put back into the garden.",
+   "bg": 33
+  },
+  {
+   "say": "He shared what Allah gave him. And Allah sent him a cloud.",
+   "bg": 34
+  },
+  {
+   "say": "In the Qur'an, Allah says: Whatever you give for Him, He will replace it.",
+   "bg": 35,
+   "scene": "v1"
+  },
+  {
+   "say": "You know someone who gives, and never talks about it.",
+   "bg": 36
+  },
+  {
+   "say": "Send this to them.",
+   "bg": 37
+  }
+ ],
+ "cues": [
+  {
+   "bg": 10,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.6
+  },
+  {
+   "bg": 11,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 11,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.8
+  },
+  {
+   "bg": 13,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.6
+  },
+  {
+   "bg": 15,
+   "k": "whoosh",
+   "at": 0,
+   "g": 0.6
+  },
+  {
+   "bg": 16,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 16,
+   "k": "rain",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 17,
+   "k": "rain",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 18,
+   "k": "rain",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 18,
+   "k": "stream",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 19,
+   "k": "stream",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 19,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.8
+  },
+  {
+   "bg": 20,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 20,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.7
+  },
+  {
+   "bg": 20,
+   "k": "stream",
+   "at": 0,
+   "g": 0.7
+  },
+  {
+   "bg": 21,
+   "k": "stream",
+   "at": 0,
+   "g": 0.8
+  },
+  {
+   "bg": 21,
+   "k": "dig",
+   "at": 0.5,
+   "every": 1.5,
+   "g": 0.9
+  },
+  {
+   "bg": 22,
+   "k": "rustle",
+   "at": 0.1,
+   "g": 0.6
+  },
+  {
+   "bg": 22,
+   "k": "birds",
+   "at": 0.4,
+   "g": 0.4
+  },
+  {
+   "bg": 25,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.6
+  },
+  {
+   "bg": 25,
+   "k": "birds",
+   "at": 0.4,
+   "g": 0.4
+  },
+  {
+   "bg": 26,
+   "k": "rustle",
+   "at": 0.6,
+   "g": 0.6
+  },
+  {
+   "bg": 28,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 29,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.6
+  },
+  {
+   "bg": 30,
+   "k": "thump",
+   "u": 0.42,
+   "g": 0.4
+  },
+  {
+   "bg": 30,
+   "k": "thump",
+   "u": 0.56,
+   "g": 0.4
+  },
+  {
+   "bg": 30,
+   "k": "thump",
+   "u": 0.7,
+   "g": 0.4
+  },
+  {
+   "bg": 31,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.35
+  },
+  {
+   "bg": 31,
+   "k": "rustle",
+   "u": 0.35,
+   "g": 0.8
+  },
+  {
+   "bg": 32,
+   "k": "bowl",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 32,
+   "k": "eat",
+   "at": 1.1
+  },
+  {
+   "bg": 33,
+   "k": "dig",
+   "at": 0.4,
+   "g": 0.9
+  },
+  {
+   "bg": 33,
+   "k": "rustle",
+   "at": 1.2,
+   "g": 0.7
+  },
+  {
+   "bg": 34,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 34,
+   "k": "stream",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 36,
+   "k": "whoosh",
+   "at": -0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 36,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.7,
+   "to": 1.2
+  },
+  {
+   "bg": 36,
+   "k": "thump",
+   "u": 0.5,
+   "g": 0.35
+  },
+  {
+   "bg": 37,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.6
+  }
+ ],
+ "hum": {
+  "mute": [
+   24
+  ],
+  "lift": [
+   34,
+   35
+  ]
+ }
+}

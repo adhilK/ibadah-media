@@ -33,7 +33,18 @@ def birds(s):
     return y
 def eat(): t = T(.22); return bp(noise(.22), 500, 2400) * ex(t, .02, .05) * .8
 def tick(): t = T(.12); return bp(noise(.12), 2500, 7000) * ex(t, .001, .008)
-K = dict(step=step, clink=clink, rustle=rustle, knock=knock, puff=puff, thump=thump, whoosh=whoosh, eat=eat, bowl=lambda: clink(1150), tick=tick)
+def dig(): t = T(.45); return bp(noise(.45), 500, 3000) * ex(t, .03, .09) * 1.3 + lp(noise(.45), 300) * ex(t, .01, .06) * 2
+def rain(s):
+    """many small soft drops, not a noise bed"""
+    y = np.zeros(int(SR * s)); t = T(.05)
+    for q in np.sort(R.random(int(s * 70))) * (s - .06): f = 900 + 2600 * R.random(); w = (np.sin(2 * np.pi * f * t) * .5 + bp(noise(.05), 1500, 6000) * .5) * ex(t, .001, .007) * (.3 + .7 * R.random()); i = int(q * SR); y[i:i + len(w)] += w
+    return y * np.minimum(1, np.minimum(T(s)[:len(y)], s - T(s)[:len(y)]) / .4)
+def stream(s):
+    """small water: rising 'blips'"""
+    y = np.zeros(int(SR * s)); q = .02
+    while q < s - .15: e = T(.03 + .06 * R.random()); f = 380 + 900 * R.random(); w = np.sin(2 * np.pi * (f * e + f * 3.5 * e ** 2)) * np.sin(np.pi * e / e[-1]) ** 2 * (.3 + .7 * R.random()); i = int(q * SR); y[i:i + len(w)] += w; q += .03 + .09 * R.random()
+    return y * np.minimum(1, np.minimum(T(s)[:len(y)], s - T(s)[:len(y)]) / .3)
+K = dict(dig=dig, step=step, clink=clink, rustle=rustle, knock=knock, puff=puff, thump=thump, whoosh=whoosh, eat=eat, bowl=lambda: clink(1150), tick=tick)
 def hum(D):
     """wordless 'mm / oo' of a small group: every note = 5 slightly detuned throats, shaped by vocal formants, slow swells"""
     prog = [(110., 164.81, 220., 261.63), (87.31, 174.61, 220., 261.63), (98., 146.83, 196., 246.94), (110., 164.81, 196., 246.94)]; L = 6.4; n = int(SR * D); out = np.zeros((2, n))
@@ -56,7 +67,7 @@ def main(d):
         i = max(0, int(t * SR)); j = min(n, i + len(x)); fx[i:j] += x[:j - i] * g
     for c in S.get("cues", []):
         a, e = sp[c["bg"]]; q = a + c.get("at", 0) if "u" not in c else a + (e - a) * c["u"]; g = c.get("g", 1.)
-        if c["k"] in ("cricket", "birds"): add({"cricket": cricket, "birds": birds}[c["k"]](min(D, c.get("len", e - q)) if c.get("len") else e - q), q, g * .16); continue
+        if c["k"] in ("cricket", "birds", "rain", "stream"): add({"cricket": cricket, "birds": birds, "rain": rain, "stream": stream}[c["k"]](min(D, c.get("len", e - q)) if c.get("len") else e - q), q, g * .16); continue
         while True:
             add(K[c["k"]](), q, g); q += c.get("every", 1e9)
             if q > a + c.get("to", e - a): break
