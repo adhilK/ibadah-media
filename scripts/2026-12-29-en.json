@@ -1,0 +1,380 @@
+{
+ "lang": "en",
+ "engine": "world",
+ "story": "river",
+ "handle": "@ibadah.daily",
+ "offset": 0.35,
+ "gap": 0.2,
+ "breath": 0.2,
+ "line_breath": 0.3,
+ "tail": 4.0,
+ "end_bg": 35,
+ "card_hold": false,
+ "endcard": "For every mother who worries",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.98
+ },
+ "save": {
+  "ar": "فَرَدَدْنَـٰهُ إِلَىٰٓ أُمِّهِۦ كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ\nوَلِتَعْلَمَ أَنَّ وَعْدَ ٱللَّهِ حَقٌّ",
+  "tr": "“So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allāh is true...”",
+  "ref": "Qur'an 28 : 13"
+ },
+ "scenes": {
+  "v1": {
+   "ar": "فَرَدَدْنَـٰهُ إِلَىٰٓ أُمِّهِۦ كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ\nوَلِتَعْلَمَ أَنَّ وَعْدَ ٱللَّهِ حَقٌّ",
+   "tr": "“So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allāh is true...”",
+   "ref": "Qur'an 28 : 13",
+   "hi": [
+    "the promise of Allāh is true"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "A mother put her baby in a river, to save his life.",
+   "bg": 10
+  },
+  {
+   "say": "She lived in Egypt, under a cruel king called Pharaoh.",
+   "bg": 11
+  },
+  {
+   "say": "He was killing the newborn sons of her people.",
+   "bg": 12
+  },
+  {
+   "say": "And she had a newborn son.",
+   "bg": 13
+  },
+  {
+   "say": "So Allah put a message in her heart:",
+   "bg": 14
+  },
+  {
+   "say": "Feed him. And when you fear for him, put him in the river.",
+   "bg": 15,
+   "cap": "Feed him. And when you fear for him, put him in the river. (Qur'an 28:7)"
+  },
+  {
+   "say": "Do not fear, and do not grieve. We will return him to you.",
+   "bg": 16
+  },
+  {
+   "say": "So she laid her baby in a box.",
+   "bg": 17
+  },
+  {
+   "say": "And she let the river take him.",
+   "bg": 18
+  },
+  {
+   "say": "The water carried the box straight to Pharaoh's own palace.",
+   "bg": 19
+  },
+  {
+   "say": "His people pulled it out. And inside, they found the baby.",
+   "bg": 20
+  },
+  {
+   "say": "Pharaoh wanted to kill him.",
+   "bg": 21
+  },
+  {
+   "say": "But Pharaoh's wife said: Do not kill him. Maybe we can take him as a son.",
+   "bg": 22
+  },
+  {
+   "say": "At home, his mother could think of nothing but her baby.",
+   "bg": 23
+  },
+  {
+   "say": "But Allah kept her heart strong.",
+   "bg": 24
+  },
+  {
+   "say": "She told the baby's sister: Follow him.",
+   "bg": 25
+  },
+  {
+   "say": "So his sister watched him from far away. And nobody noticed.",
+   "bg": 26
+  },
+  {
+   "say": "At the palace, women came to feed the baby. He would not drink from any of them.",
+   "bg": 27
+  },
+  {
+   "say": "Then his sister said: Shall I show you a family who will take good care of him?",
+   "bg": 28
+  },
+  {
+   "say": "And she brought them to her own mother.",
+   "bg": 29
+  },
+  {
+   "say": "From her, the baby drank.",
+   "bg": 30
+  },
+  {
+   "say": "Allah had returned him, just as He promised.",
+   "bg": 31
+  },
+  {
+   "say": "In the Qur'an, Allah says: We returned him to his mother, so that she would not grieve, and would know that the promise of Allah is true.",
+   "bg": 32,
+   "scene": "v1"
+  },
+  {
+   "say": "That baby was Musa, peace be upon him, a messenger of Allah.",
+   "bg": 33,
+   "cap": "That baby was Musa (Moses), peace be upon him, a messenger of Allah."
+  },
+  {
+   "say": "You know a mother who worries about her child.",
+   "bg": 34
+  },
+  {
+   "say": "Send this to her.",
+   "bg": 35
+  }
+ ],
+ "cues": [
+  {
+   "bg": 10,
+   "k": "stream",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 10,
+   "k": "birds",
+   "at": 0.3,
+   "g": 0.4
+  },
+  {
+   "bg": 11,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 11,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 12,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.42,
+   "g": 0.9
+  },
+  {
+   "bg": 12,
+   "k": "knock",
+   "u": 0.72,
+   "g": 0.8
+  },
+  {
+   "bg": 12,
+   "k": "knock",
+   "u": 0.79,
+   "g": 0.8
+  },
+  {
+   "bg": 13,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 13,
+   "k": "cricket",
+   "at": 0.1,
+   "g": 0.4
+  },
+  {
+   "bg": 14,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.4
+  },
+  {
+   "bg": 15,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.6
+  },
+  {
+   "bg": 16,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.3
+  },
+  {
+   "bg": 17,
+   "k": "rustle",
+   "at": 0.4,
+   "g": 0.8
+  },
+  {
+   "bg": 17,
+   "k": "thump",
+   "u": 0.85,
+   "g": 0.3
+  },
+  {
+   "bg": 18,
+   "k": "stream",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 19,
+   "k": "stream",
+   "at": 0,
+   "g": 1
+  },
+  {
+   "bg": 19,
+   "k": "birds",
+   "at": 0.6,
+   "g": 0.4
+  },
+  {
+   "bg": 20,
+   "k": "stream",
+   "at": 0,
+   "g": 0.8
+  },
+  {
+   "bg": 20,
+   "k": "rustle",
+   "u": 0.55,
+   "g": 0.6
+  },
+  {
+   "bg": 21,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.6,
+   "g": 0.8,
+   "to": 1
+  },
+  {
+   "bg": 21,
+   "k": "thump",
+   "u": 0.5,
+   "g": 0.5
+  },
+  {
+   "bg": 22,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.7
+  },
+  {
+   "bg": 23,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 23,
+   "k": "cricket",
+   "at": 0.1,
+   "g": 0.4
+  },
+  {
+   "bg": 25,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.6
+  },
+  {
+   "bg": 25,
+   "k": "step",
+   "u": 0.75,
+   "every": 0.4,
+   "g": 0.7
+  },
+  {
+   "bg": 26,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 26,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 27,
+   "k": "rustle",
+   "at": 0.3,
+   "every": 1.5,
+   "g": 0.7
+  },
+  {
+   "bg": 28,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.45,
+   "g": 0.6,
+   "to": 0.8
+  },
+  {
+   "bg": 29,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.45,
+   "g": 0.9
+  },
+  {
+   "bg": 31,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 33,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 33,
+   "k": "stream",
+   "at": 0,
+   "g": 0.4
+  },
+  {
+   "bg": 34,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.4
+  },
+  {
+   "bg": 35,
+   "k": "step",
+   "at": 0.1,
+   "every": 0.5,
+   "g": 0.5,
+   "to": 1
+  }
+ ],
+ "hum": {
+  "mute": [
+   21
+  ],
+  "lift": [
+   31,
+   32
+  ]
+ }
+}

@@ -443,7 +443,7 @@ def toon_page(d, TL):
     html = html.replace("/*THEMECSS*/", "#shade{background:radial-gradient(ellipse 430px 210px at 50% 262px,rgba(2,12,9,.3),rgba(2,12,9,0) 100%),"
                         "linear-gradient(180deg,rgba(2,12,9,.62) 0%,rgba(2,12,9,.42) 13%,rgba(2,12,9,0) 27%,rgba(2,12,9,0) 58%,rgba(2,12,9,.5) 100%)}/*THEMECSS*/")
     if TL.get("engine") == "world":  # the reference is clean and bright: no film grain, only a light scrim behind logo and captions
-        html = html.replace("/*THEMECSS*/", "#grain{display:none}#shade{background:linear-gradient(180deg,rgba(10,16,30,.42) 0%,rgba(10,16,30,.22) 14%,rgba(10,16,30,0) 26%,rgba(20,10,4,0) 56%,rgba(20,10,4,.22) 66%,rgba(20,10,4,.3) 100%)}.txt{text-shadow:0 2px 5px rgba(0,0,0,.75),0 4px 26px rgba(0,0,0,.6)}")
+        html = html.replace("/*THEMECSS*/", "#grain{display:none}#logo{filter:brightness(1.12) drop-shadow(0 2px 3px rgba(6,10,18,.75)) drop-shadow(0 0 14px rgba(6,10,18,.55))}#shade{background:radial-gradient(ellipse 620px 300px at 50% 290px,rgba(8,12,22,.34),rgba(8,12,22,.25) 30%,rgba(8,12,22,.1) 65%,rgba(8,12,22,0) 100%),linear-gradient(180deg,rgba(10,16,30,.42) 0%,rgba(10,16,30,.22) 14%,rgba(10,16,30,0) 26%,rgba(20,10,4,0) 56%,rgba(20,10,4,.22) 66%,rgba(20,10,4,.3) 100%)}.txt{text-shadow:0 2px 5px rgba(0,0,0,.75),0 4px 26px rgba(0,0,0,.6)}")
     page = ROOT / f"_reel_{d.name}.html"; page.write_text(html)
     return page
 

@@ -41,7 +41,15 @@ Second worked example: `engine/stories/garden.js`, scripts `scripts/2026-12-28-{
 - **What made it clear:** strictly in order, only two people, each named by role in every line (the traveler, the farmer) and each with one colour all through; a question the next shot answers (where is the garden? whose name?).
 - **New in world.js:** `S.cloud`, `S.rain`, `S.curve` + `S.stream` (`grow(k)` lets the water arrive), `S.bushes`, `S.seedling`, `S.spade` (`aim(low, up)`, add it to `userData.top` so it follows the hands), `ground({warp})` for fine channels. Sounds: `rain`, `stream`, `dig`.
 - **Fixes to reuse:** give a cloaked person a `sleeve` in the cloak's colour (hides the jagged edge where the arm crosses the cloak); aim close-ups at y ~1.58 so the head stays below the logo; light clouds from the front (az ~50); a yard with a rug needs flat ground (`height: () => 0`); to put something down use `sit`, not a big `lean` (the body comes apart).
-- **Still weak, improve next:** faint radial streaks on far ground made with `warp`; the gold logo is hard to read over white clouds and headwear; people are sometimes behind a caption for a moment during a camera move; bodies are stiff (more hand and head movement while talking).
+- **Still weak after this reel:** faint radial streaks on far ground made with `warp`; people are sometimes behind a caption for a moment during a camera move.
+
+### River reel, 2026-12-29 (story of Musa's mother; third worked example: `engine/stories/river.js`)
+- **A prophet as a baby is never shown either:** a box with cloth and warm light inside (`S.chest`, `userData.set(open, glow, t, lid)`; lid `null` = off, `[y, z, rx]` = held above). Say so in the caption.
+- **New in world.js:** `S.chest`, `S.reeds`, `S.column`, `S.pyramid`, `S.throne`, `S.spear`; water is dimmed and tinted by `light()`. In river.js: `say()` = talking body (hands, head and lean move), copy it for every speaker.
+- **Solved:** logo on bright skies and headwear (soft shade + shadow in build.py); stiff bodies while talking (`say()`).
+- **Traps found in preview:** far-bank palms closer than ~8 m to the camera path block it; reeds in front of a shot on the bank; `lean` above ~.25 on a seated person seen from the side opens a hole at the neck; the ML hook has 4 lines, so keep the head below 50 % of the height on the first shot; an ML reel above ~88 s passes 100 MB (re-encode with `-maxrate 8M`).
+- English voice: "baby boy" is heard as "baby buy"; use "newborn son".
+- **Still weak, improve next:** seated people are stiff and their close-ups look alike; two-person shots crop someone at the edge; hard line where water meets the bank; many walls share the same cracked plaster.
 
 Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
 

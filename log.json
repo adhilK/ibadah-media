@@ -2312,21 +2312,21 @@
     "en": {
      "views": 132,
      "reach": 113,
+     "likes": 8,
      "saved": 3,
      "shares": 0,
-     "likes": 8,
-     "avg_watch_ms": 10794,
-     "interactions": 12
+     "total_interactions": 12,
+     "avg_watch_s": 10.8
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
-     "views": 5,
-     "reach": 5,
+     "views": 6,
+     "reach": 6,
+     "likes": 0,
      "saved": 0,
      "shares": 0,
-     "likes": 0,
-     "avg_watch_ms": 11878,
-     "interactions": 0
+     "total_interactions": 0,
+     "avg_watch_s": 10.2
     },
     "yt_views": {
      "en": 796,
@@ -2336,7 +2336,8 @@
     "yt_views_12-18": {
      "en": 796,
      "ml": 1081
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -2545,22 +2546,22 @@
    "posted_utc_yt": "2026-12-15 ~08:08Z",
    "metrics": {
     "en": {
-     "views": 112,
-     "reach": 100,
+     "views": 114,
+     "reach": 101,
+     "likes": 3,
      "saved": 0,
      "shares": 1,
-     "likes": 3,
-     "avg_watch_ms": 4533,
-     "interactions": 5
+     "total_interactions": 5,
+     "avg_watch_s": 4.5
     },
     "ml": {
-     "views": 172,
-     "reach": 153,
+     "views": 173,
+     "reach": 154,
+     "likes": 7,
      "saved": 2,
      "shares": 6,
-     "likes": 7,
-     "avg_watch_ms": 9261,
-     "interactions": 15
+     "total_interactions": 15,
+     "avg_watch_s": 9.2
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
@@ -2582,7 +2583,8 @@
     "yt_views_12-18": {
      "en": 882,
      "ml": 1532
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -2789,22 +2791,22 @@
    "posted_utc_yt": "2026-12-16 ~08:07Z",
    "metrics": {
     "en": {
-     "views": 81,
-     "reach": 76,
+     "views": 82,
+     "reach": 77,
+     "likes": 2,
      "saved": 0,
      "shares": 0,
-     "likes": 2,
-     "avg_watch_ms": 4781,
-     "interactions": 2
+     "total_interactions": 2,
+     "avg_watch_s": 4.7
     },
     "ml": {
-     "views": 147,
-     "reach": 130,
+     "views": 148,
+     "reach": 131,
+     "likes": 4,
      "saved": 1,
      "shares": 1,
-     "likes": 4,
-     "avg_watch_ms": 27327,
-     "interactions": 7
+     "total_interactions": 7,
+     "avg_watch_s": 27.1
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
@@ -2820,7 +2822,8 @@
     "yt_views_12-18": {
      "en": 165,
      "ml": 1016
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -3027,29 +3030,30 @@
    "posted_utc_yt": "2026-12-17 ~08:12Z",
    "metrics": {
     "en": {
-     "views": 129,
-     "reach": 109,
+     "views": 132,
+     "reach": 110,
+     "likes": 9,
      "saved": 3,
      "shares": 0,
-     "likes": 9,
-     "avg_watch_ms": 10896,
-     "interactions": 13
+     "total_interactions": 13,
+     "avg_watch_s": 10.8
     },
     "ml": {
-     "views": 0,
-     "reach": 0,
+     "views": 2,
+     "reach": 1,
+     "likes": 0,
      "saved": 0,
      "shares": 0,
-     "likes": 0,
-     "avg_watch_ms": 0,
-     "interactions": 0
+     "total_interactions": 0,
+     "avg_watch_s": 1.8
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 968,
      "ml": 1477,
      "checked": "2026-12-22 08:15Z"
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -3257,29 +3261,30 @@
    "posted_utc_yt": "2026-12-18 08:10-08:11Z",
    "metrics": {
     "en": {
-     "views": 3,
-     "reach": 1,
+     "views": 6,
+     "reach": 3,
+     "likes": 0,
      "saved": 0,
      "shares": 0,
-     "likes": 0,
-     "avg_watch_ms": 24792,
-     "interactions": 0
+     "total_interactions": 0,
+     "avg_watch_s": 13.1
     },
     "ml": {
-     "views": 145,
-     "reach": 136,
+     "views": 149,
+     "reach": 139,
+     "likes": 6,
      "saved": 0,
      "shares": 0,
-     "likes": 6,
-     "avg_watch_ms": 9015,
-     "interactions": 6
+     "total_interactions": 6,
+     "avg_watch_s": 8.9
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 749,
      "ml": 1035,
      "checked": "2026-12-22 08:15Z"
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -3487,29 +3492,30 @@
    "posted_utc_yt": "2026-12-19 ~08:10Z",
    "metrics": {
     "en": {
-     "views": 312,
-     "reach": 268,
+     "views": 316,
+     "reach": 271,
+     "likes": 13,
      "saved": 3,
      "shares": 0,
-     "interactions": 16,
-     "avg_watch_ms": 8384,
-     "likes": 13
+     "total_interactions": 16,
+     "avg_watch_s": 8.3
     },
     "ml": {
-     "views": 0,
-     "reach": 1,
+     "views": 5,
+     "reach": 4,
+     "likes": 0,
      "saved": 0,
      "shares": 0,
-     "interactions": 0,
-     "avg_watch_ms": 0,
-     "likes": 0
+     "total_interactions": 0,
+     "avg_watch_s": 12.8
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 66,
      "ml": 1336,
      "checked": "2026-12-22 08:15Z"
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -3717,29 +3723,30 @@
    "posted_utc_yt": "2026-12-20 ~08:45Z",
    "metrics": {
     "en": {
-     "views": 140,
-     "reach": 124,
+     "views": 144,
+     "reach": 128,
+     "likes": 4,
      "saved": 2,
      "shares": 0,
-     "interactions": 6,
-     "avg_watch_ms": 9007,
-     "likes": 4
+     "total_interactions": 6,
+     "avg_watch_s": 8.8
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "ml": {
-     "views": 152,
-     "reach": 142,
+     "views": 155,
+     "reach": 145,
+     "likes": 6,
      "saved": 1,
      "shares": 0,
-     "interactions": 7,
-     "avg_watch_ms": 4880,
-     "likes": 6
+     "total_interactions": 7,
+     "avg_watch_s": 5.1
     },
     "yt_views": {
      "en": 403,
      "ml": 1010,
      "checked": "2026-12-22 08:15Z"
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -3947,29 +3954,30 @@
    "posted_utc_yt": "2026-12-21 ~08:11Z",
    "metrics": {
     "en": {
-     "views": 324,
-     "reach": 291,
+     "views": 334,
+     "reach": 300,
+     "likes": 19,
      "saved": 2,
      "shares": 9,
-     "likes": 19,
-     "interactions": 31,
-     "avg_watch_ms": 7015
+     "total_interactions": 31,
+     "avg_watch_s": 7.0
     },
     "ml": {
-     "views": 0,
-     "reach": 0,
+     "views": 5,
+     "reach": 5,
+     "likes": 0,
      "saved": 0,
      "shares": 0,
-     "likes": 0,
-     "interactions": 0,
-     "avg_watch_ms": 0
+     "total_interactions": 0,
+     "avg_watch_s": 9.3
     },
     "checked": "2026-12-22 ~03:50Z (IG via API; YT 403 quotaExceeded before 08:00Z reset)",
     "yt_views": {
      "en": 461,
      "ml": 1051,
      "checked": "2026-12-22 08:15Z"
-    }
+    },
+    "read": "2026-12-29T03:50Z"
    },
    "metrics_history": [
     {
@@ -4422,7 +4430,28 @@
       "likes": 19
      }
     }
-   ]
+   ],
+   "metrics": {
+    "en": {
+     "views": 108,
+     "reach": 98,
+     "likes": 6,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 6,
+     "avg_watch_s": 9.9
+    },
+    "ml": {
+     "views": 5,
+     "reach": 5,
+     "likes": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_s": 2.0
+    },
+    "read": "2026-12-29T03:50Z"
+   }
   },
   {
    "date": "2026-12-24",
@@ -4709,7 +4738,28 @@
       "likes": 22
      }
     }
-   ]
+   ],
+   "metrics": {
+    "en": {
+     "views": 163,
+     "reach": 146,
+     "likes": 5,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 6,
+     "avg_watch_s": 16.9
+    },
+    "ml": {
+     "views": 5,
+     "reach": 6,
+     "likes": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "avg_watch_s": 9.1
+    },
+    "read": "2026-12-29T03:50Z"
+   }
   },
   {
    "date": "2026-12-26",
@@ -4798,7 +4848,28 @@
       "likes": 39
      }
     }
-   ]
+   ],
+   "metrics": {
+    "en": {
+     "views": 235,
+     "reach": 202,
+     "likes": 10,
+     "saved": 4,
+     "shares": 0,
+     "total_interactions": 14,
+     "avg_watch_s": 15.5
+    },
+    "ml": {
+     "views": 214,
+     "reach": 193,
+     "likes": 6,
+     "saved": 1,
+     "shares": 1,
+     "total_interactions": 8,
+     "avg_watch_s": 11.7
+    },
+    "read": "2026-12-29T03:50Z"
+   }
   },
   {
    "date": "2026-12-27",
@@ -4882,7 +4953,28 @@
       "likes": 87
      }
     }
-   ]
+   ],
+   "metrics": {
+    "en": {
+     "views": 1223,
+     "reach": 1054,
+     "likes": 54,
+     "saved": 10,
+     "shares": 9,
+     "total_interactions": 74,
+     "avg_watch_s": 20.3
+    },
+    "ml": {
+     "views": 206,
+     "reach": 188,
+     "likes": 4,
+     "saved": 0,
+     "shares": 2,
+     "total_interactions": 6,
+     "avg_watch_s": 15.3
+    },
+    "read": "2026-12-29T03:50Z"
+   }
   },
   {
    "date": "2026-12-28",
@@ -4951,7 +5043,88 @@
    "yt_en_id": "PVPDEvHHDZA",
    "yt_ml_id": "05hZ3y8k72k",
    "yt_en_link": "https://youtube.com/shorts/PVPDEvHHDZA",
-   "yt_ml_link": "https://youtube.com/shorts/05hZ3y8k72k"
+   "yt_ml_link": "https://youtube.com/shorts/05hZ3y8k72k",
+   "metrics": {
+    "en": {
+     "views": 1253,
+     "reach": 1119,
+     "likes": 85,
+     "saved": 10,
+     "shares": 14,
+     "total_interactions": 111,
+     "avg_watch_s": 22.8
+    },
+    "ml": {
+     "views": 10,
+     "reach": 9,
+     "likes": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 1,
+     "avg_watch_s": 21.3
+    },
+    "read": "2026-12-29T03:50Z"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "type": "prophet_story",
+   "format": "world",
+   "topic": "The mother of Musa and the river: 'do not fear and do not grieve, We will return him to you', and how Allah returned him (Qur'an 28:4-13, 20:38-40)",
+   "source": "Qur'an 28:4, 28:7-13 and 20:38-40 via api.quran.com, opened today (Uthmani; ids 20 and 37, chillu letters normalised, card ends before 'But most of them...'); Tafsir Ibn Kathir (169) on 28:4, 28:7, 28:10-11, 20:38: inspired into her heart, the river carried him to Pharaoh's home, Pharaoh wanted to kill him and his wife defended him, she could think of nothing but Musa, he took no nurse, the sister led them to his mother and he drank.",
+   "hook": "A mother put her baby in a river, to save his life.",
+   "hook_style": "concrete situation with a life at stake",
+   "voices": "EN Kokoro af_heart; ML ml-IN Orus",
+   "len_s": {
+    "en": 80.6,
+    "ml": 89.6
+   },
+   "motion": "story river.js: Nile bank village, pyramids, palace with painted columns, floating chest with lid, papyrus reeds, throne, spears; talking hands (say()); hum + quiet effects",
+   "caption_en": "A mother put her baby in a river, to save his life. 🌊\n\nPharaoh was killing the newborn sons of her people. So Allah put a message in her heart: feed him, and when you fear for him, put him in the river. Do not fear, and do not grieve. We will return him to you.\n\nThe water carried him to the palace of Pharaoh himself. Pharaoh's wife said: do not kill him. He would not drink from any of the women there. And then his own sister led them to the one woman he would drink from: his mother.\n\n“So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allāh is true...” (Qur'an 28:13)\n\nThat baby was Musa (Moses), peace be upon him. Out of respect we never show a prophet, so in this video you only see the box and a light.\n\nSource: Qur'an 28:4-13 and 20:38-40, with Tafsir Ibn Kathir\n\nYou know a mother who worries about her child. Send this to her. 🤍\n\n#islamicreminder #quran #prophetstories #islamicstories #musa #tawakkul",
+   "caption_ml": "ഒരു ഉമ്മ തന്റെ കുഞ്ഞിനെ നദിയിൽ ഒഴുക്കി. അവന്റെ ജീവൻ രക്ഷിക്കാൻ. 🌊\n\nആ ജനതയിലെ ആൺകുഞ്ഞുങ്ങളെ ഫിർഔൻ കൊല്ലുന്ന കാലം. അല്ലാഹു ആ ഉമ്മയുടെ മനസ്സിൽ തോന്നിപ്പിച്ചു: അവന് പാൽ കൊടുക്കുക, പേടി തോന്നിയാൽ നദിയിൽ ഇടുക. പേടിക്കേണ്ട, സങ്കടപ്പെടേണ്ട. അവനെ നാം നിനക്ക് തിരിച്ചുതരും.\n\nപെട്ടി ഒഴുകിയെത്തിയത് ഫിർഔന്റെ കൊട്ടാരത്തിൽ! അവിടെ പല സ്ത്രീകളും പാൽ കൊടുക്കാൻ നോക്കി, കുഞ്ഞ് കുടിച്ചില്ല. ഒടുവിൽ സഹോദരി അവരെ കൂട്ടിക്കൊണ്ടുപോയത് സ്വന്തം ഉമ്മയുടെ അടുത്തേക്ക്.\n\n“അങ്ങനെ അവന്റെ മാതാവിന്റെ കണ്ണ് കുളിർക്കുവാനും, അവൾ ദുഃഖിക്കാതിരിക്കുവാനും, അല്ലാഹുവിന്റെ വാഗ്ദാനം സത്യമാണെന്ന് അവൾ മനസ്സിലാക്കുവാനും വേണ്ടി അവനെ നാം അവൾക്ക് തിരിച്ചേൽപിച്ചു...” (ഖുർആൻ 28:13)\n\nആ കുഞ്ഞായിരുന്നു മൂസാ നബി (അ). ആദരവ് കാരണം നബിമാരെ ഞങ്ങൾ ഒരിക്കലും കാണിക്കാറില്ല; വീഡിയോയിൽ പെട്ടിയും വെളിച്ചവും മാത്രം.\n\nഅവലംബം: ഖുർആൻ 28:4-13, 20:38-40, തഫ്സീർ ഇബ്നു കസീർ\n\nമക്കളെ ഓർത്ത് വിഷമിക്കുന്ന ഒരു ഉമ്മയെ നിങ്ങൾക്കറിയാം. ഇത് ആ ഉമ്മയ്ക്ക് അയച്ചുകൊടുക്കൂ. 🤍\n\n#malayalamislamic #ഇസ്ലാം #quran #islamicreminder #prophetstories #musanabi",
+   "yt_en_title": "She Put Her Baby in the River to Save Him | Qur'an 28:7-13 #Shorts",
+   "yt_ml_title": "കുഞ്ഞിനെ നദിയിൽ ഒഴുക്കിയ ഉമ്മ | ഖുർആൻ 28:7-13 | Malayalam #Shorts",
+   "yt_en_description": "A mother put her baby in a river, to save his life. 🌊\n\nPharaoh was killing the newborn sons of her people. So Allah put a message in her heart: feed him, and when you fear for him, put him in the river. Do not fear, and do not grieve. We will return him to you.\n\nThe water carried him to the palace of Pharaoh himself. Pharaoh's wife said: do not kill him. He would not drink from any of the women there. And then his own sister led them to the one woman he would drink from: his mother.\n\n“So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allāh is true...” (Qur'an 28:13)\n\nThat baby was Musa (Moses), peace be upon him. Out of respect we never show a prophet, so in this video you only see the box and a light.\n\nSource: Qur'an 28:4-13 and 20:38-40, with Tafsir Ibn Kathir\n\nYou know a mother who worries about her child. Send this to her. 🤍\n\n#islamicreminder #quran #prophetstories #islamicstories #musa #tawakkul\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ഒരു ഉമ്മ തന്റെ കുഞ്ഞിനെ നദിയിൽ ഒഴുക്കി. അവന്റെ ജീവൻ രക്ഷിക്കാൻ. 🌊\n\nആ ജനതയിലെ ആൺകുഞ്ഞുങ്ങളെ ഫിർഔൻ കൊല്ലുന്ന കാലം. അല്ലാഹു ആ ഉമ്മയുടെ മനസ്സിൽ തോന്നിപ്പിച്ചു: അവന് പാൽ കൊടുക്കുക, പേടി തോന്നിയാൽ നദിയിൽ ഇടുക. പേടിക്കേണ്ട, സങ്കടപ്പെടേണ്ട. അവനെ നാം നിനക്ക് തിരിച്ചുതരും.\n\nപെട്ടി ഒഴുകിയെത്തിയത് ഫിർഔന്റെ കൊട്ടാരത്തിൽ! അവിടെ പല സ്ത്രീകളും പാൽ കൊടുക്കാൻ നോക്കി, കുഞ്ഞ് കുടിച്ചില്ല. ഒടുവിൽ സഹോദരി അവരെ കൂട്ടിക്കൊണ്ടുപോയത് സ്വന്തം ഉമ്മയുടെ അടുത്തേക്ക്.\n\n“അങ്ങനെ അവന്റെ മാതാവിന്റെ കണ്ണ് കുളിർക്കുവാനും, അവൾ ദുഃഖിക്കാതിരിക്കുവാനും, അല്ലാഹുവിന്റെ വാഗ്ദാനം സത്യമാണെന്ന് അവൾ മനസ്സിലാക്കുവാനും വേണ്ടി അവനെ നാം അവൾക്ക് തിരിച്ചേൽപിച്ചു...” (ഖുർആൻ 28:13)\n\nആ കുഞ്ഞായിരുന്നു മൂസാ നബി (അ). ആദരവ് കാരണം നബിമാരെ ഞങ്ങൾ ഒരിക്കലും കാണിക്കാറില്ല; വീഡിയോയിൽ പെട്ടിയും വെളിച്ചവും മാത്രം.\n\nഅവലംബം: ഖുർആൻ 28:4-13, 20:38-40, തഫ്സീർ ഇബ്നു കസീർ\n\nമക്കളെ ഓർത്ത് വിഷമിക്കുന്ന ഒരു ഉമ്മയെ നിങ്ങൾക്കറിയാം. ഇത് ആ ഉമ്മയ്ക്ക് അയച്ചുകൊടുക്കൂ. 🤍\n\n#malayalamislamic #ഇസ്ലാം #quran #islamicreminder #prophetstories #musanabi\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "islam",
+    "quran",
+    "musa",
+    "moses",
+    "prophet stories",
+    "islamic stories",
+    "islamic reminder",
+    "shorts"
+   ],
+   "yt_ml_tags": [
+    "islam",
+    "malayalam",
+    "islamic malayalam",
+    "quran malayalam",
+    "musa nabi",
+    "prophet stories",
+    "shorts"
+   ],
+   "status": "rendered; to publish at 08:05Z",
+   "review": {
+    "worked": [
+     "story strictly in order, four people each with one colour",
+     "the box and its light keep the baby present without ever showing a prophet",
+     "hands and heads move while people talk",
+     "every shot of the river, palace and home is a different picture"
+    ],
+    "weak": [
+     "seated bodies still stiff, all seated close-ups look alike",
+     "mother and sister are cropped a little in some two-person shots",
+     "water is flat where it meets the bank (hard edge)",
+     "many brick and plaster surfaces share one texture"
+    ],
+    "fixed_today": [
+     "logo readable on bright skies and headwear (soft shade + shadow in build.py)",
+     "stiff bodies while talking (say() gestures)",
+     "water now follows the light (night, dusk)"
+    ]
+   }
   }
  ],
  "learnings": [
@@ -5150,6 +5323,10 @@
   {
    "date": "2026-12-28",
    "note": "Lamp reel (27 Dec, new standard) EN: 1197 views / 1034 reach after ~17 h, 10 saves, 8 shares, 72 interactions, 20.4 s avg watch = 27 % of its length. That is 3.5x the best reach of the previous two weeks (298 on 21 Dec) and the longest watch time of any reel that was really shown. ML 195 views / 179 reach, 15.6 s, 2 shares: second ML reel in a row to be shown. It was also posted 2h20 later than usual, so slot and format are not separated. YouTube stats not read (quota exceeded until 08:00Z). Apply today: keep look, voice, sound, CTA to one recognisable person; change ONE thing, story clarity: strictly in order with no time jump, only two people named by role (traveler, farmer) and one colour each, one question (where is the garden? whose name?) that the next shot answers. Back to the 08:05Z slot, so compare reach with that in mind. UPDATE 08:10Z YouTube: lamp reel ML Short 3039 views / 87 likes after ~22 h, the most of any Short since 14 Dec (next: 1621); its EN Short only 7 (EN Shorts since 22 Dec: 299, 198, 39, 10, 7), although the same video did best on Instagram. To check: whether two uploads minutes apart on one channel hurt the EN Short; ask Adhil before changing the YouTube upload times."
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Garden reel (28 Dec) EN after ~20 h: 1253 views / 1119 reach, 85 likes, 10 saves, 14 shares (most of the window), 111 interactions, 22.8 s avg watch = 30 % of 76 s (lamp reel 27 %, 20.3 s). Two reels in a row above 1000 reach, this one in the usual 08:05Z slot, so the new standard is the likelier cause, not the posting time. Clearer story = longer watch and more shares. ML garden only 10 views / 9 reach although its few viewers watched 21.3 s: Instagram did not show it, as on 14, 17, 19, 21-25 Dec; no pattern found in topic or format. YouTube Data API over quota until 08:00Z. Apply today: keep look, voice, sound, slot, order and one person per colour; change ONE thing, the emotional stake: a life in danger in the first line, and a CTA to a mother who worries."
   }
  ]
 }
