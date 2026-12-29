@@ -4450,7 +4450,16 @@
      "total_interactions": 0,
      "avg_watch_s": 2.0
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "yt_en": {
+     "views": 10,
+     "likes": 0
+    },
+    "yt_ml": {
+     "views": 714,
+     "likes": 19
+    },
+    "yt_read": "2026-12-29T08:10Z"
    }
   },
   {
@@ -4758,7 +4767,16 @@
      "total_interactions": 0,
      "avg_watch_s": 9.1
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "yt_en": {
+     "views": 198,
+     "likes": 10
+    },
+    "yt_ml": {
+     "views": 1443,
+     "likes": 22
+    },
+    "yt_read": "2026-12-29T08:10Z"
    }
   },
   {
@@ -4868,7 +4886,16 @@
      "total_interactions": 8,
      "avg_watch_s": 11.7
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "yt_en": {
+     "views": 42,
+     "likes": 2
+    },
+    "yt_ml": {
+     "views": 1040,
+     "likes": 39
+    },
+    "yt_read": "2026-12-29T08:10Z"
    }
   },
   {
@@ -4973,7 +5000,16 @@
      "total_interactions": 6,
      "avg_watch_s": 15.3
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "yt_en": {
+     "views": 10,
+     "likes": 0
+    },
+    "yt_ml": {
+     "views": 3420,
+     "likes": 99
+    },
+    "yt_read": "2026-12-29T08:10Z"
    }
   },
   {
@@ -5063,7 +5099,16 @@
      "total_interactions": 1,
      "avg_watch_s": 21.3
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "yt_en": {
+     "views": 310,
+     "likes": 16
+    },
+    "yt_ml": {
+     "views": 1184,
+     "likes": 24
+    },
+    "yt_read": "2026-12-29T08:10Z"
    }
   },
   {
@@ -5105,7 +5150,7 @@
     "prophet stories",
     "shorts"
    ],
-   "status": "rendered; to publish at 08:05Z",
+   "status": "published 08:06Z",
    "review": {
     "worked": [
      "story strictly in order, four people each with one colour",
@@ -5124,7 +5169,17 @@
      "stiff bodies while talking (say() gestures)",
      "water now follows the light (night, dusk)"
     ]
-   }
+   },
+   "en_media_id": "17974438857215328",
+   "en_url": "https://www.instagram.com/reel/Dhhm1SAqRFH/",
+   "posted_utc_en": "2026-12-29T08:06:11Z",
+   "ml_media_id": "18206424592387713",
+   "ml_url": "https://www.instagram.com/reel/Dhhm1JnRN8D/",
+   "posted_utc_ml": "2026-12-29T08:06:30Z",
+   "yt_en_id": "fuV4-PRv7us",
+   "yt_ml_id": "7nR32CFhu2M",
+   "yt_en_link": "https://youtube.com/shorts/fuV4-PRv7us",
+   "yt_ml_link": "https://youtube.com/shorts/7nR32CFhu2M"
   }
  ],
  "learnings": [
@@ -5326,7 +5381,7 @@
   },
   {
    "date": "2026-12-29",
-   "note": "Garden reel (28 Dec) EN after ~20 h: 1253 views / 1119 reach, 85 likes, 10 saves, 14 shares (most of the window), 111 interactions, 22.8 s avg watch = 30 % of 76 s (lamp reel 27 %, 20.3 s). Two reels in a row above 1000 reach, this one in the usual 08:05Z slot, so the new standard is the likelier cause, not the posting time. Clearer story = longer watch and more shares. ML garden only 10 views / 9 reach although its few viewers watched 21.3 s: Instagram did not show it, as on 14, 17, 19, 21-25 Dec; no pattern found in topic or format. YouTube Data API over quota until 08:00Z. Apply today: keep look, voice, sound, slot, order and one person per colour; change ONE thing, the emotional stake: a life in danger in the first line, and a CTA to a mother who worries."
+   "note": "Garden reel (28 Dec) EN after ~20 h: 1253 views / 1119 reach, 85 likes, 10 saves, 14 shares (most of the window), 111 interactions, 22.8 s avg watch = 30 % of 76 s (lamp reel 27 %, 20.3 s). Two reels in a row above 1000 reach, this one in the usual 08:05Z slot, so the new standard is the likelier cause, not the posting time. Clearer story = longer watch and more shares. ML garden only 10 views / 9 reach although its few viewers watched 21.3 s: Instagram did not show it, as on 14, 17, 19, 21-25 Dec; no pattern found in topic or format. YouTube Data API over quota until 08:00Z. Apply today: keep look, voice, sound, slot, order and one person per colour; change ONE thing, the emotional stake: a life in danger in the first line, and a CTA to a mother who worries. UPDATE ~08:10Z YouTube: garden reel after 24 h EN 310 views / 16 likes, ML 1184 / 24. EN Shorts recovered from 10 (lamp) to 310 with the two uploads still seconds apart, so the paired upload is not clearly the cause of weak EN Shorts. Lamp ML now 3420 views / 99 likes, still the best Short. The English Short of 22 Dec (eEa3ScgK1r0, Nuh) is no longer returned by the API: ask Adhil whether he removed it."
   }
  ]
 }
