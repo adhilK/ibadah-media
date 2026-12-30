@@ -2584,7 +2584,27 @@
      "en": 882,
      "ml": 1532
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 115,
+      "reach": 102,
+      "likes": 3,
+      "saves": 0,
+      "shares": 1,
+      "interactions": 5,
+      "avg_watch_s": 4.5
+     },
+     "ig_ml": {
+      "views": 173,
+      "reach": 154,
+      "likes": 7,
+      "saves": 2,
+      "shares": 6,
+      "interactions": 15,
+      "avg_watch_s": 9.2
+     }
+    }
    },
    "metrics_history": [
     {
@@ -2823,7 +2843,27 @@
      "en": 165,
      "ml": 1016
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 83,
+      "reach": 78,
+      "likes": 2,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 2,
+      "avg_watch_s": 4.7
+     },
+     "ig_ml": {
+      "views": 148,
+      "reach": 132,
+      "likes": 4,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 7,
+      "avg_watch_s": 27.1
+     }
+    }
    },
    "metrics_history": [
     {
@@ -3053,7 +3093,27 @@
      "ml": 1477,
      "checked": "2026-12-22 08:15Z"
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 133,
+      "reach": 111,
+      "likes": 9,
+      "saves": 3,
+      "shares": 0,
+      "interactions": 13,
+      "avg_watch_s": 10.7
+     },
+     "ig_ml": {
+      "views": 2,
+      "reach": 2,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 1.4
+     }
+    }
    },
    "metrics_history": [
     {
@@ -3284,7 +3344,27 @@
      "ml": 1035,
      "checked": "2026-12-22 08:15Z"
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 6,
+      "reach": 3,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 13.1
+     },
+     "ig_ml": {
+      "views": 149,
+      "reach": 140,
+      "likes": 6,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.9
+     }
+    }
    },
    "metrics_history": [
     {
@@ -3515,7 +3595,27 @@
      "ml": 1336,
      "checked": "2026-12-22 08:15Z"
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 317,
+      "reach": 272,
+      "likes": 13,
+      "saves": 3,
+      "shares": 0,
+      "interactions": 16,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 22.4
+     }
+    }
    },
    "metrics_history": [
     {
@@ -3746,7 +3846,27 @@
      "ml": 1010,
      "checked": "2026-12-22 08:15Z"
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 145,
+      "reach": 129,
+      "likes": 4,
+      "saves": 2,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.8
+     },
+     "ig_ml": {
+      "views": 155,
+      "reach": 145,
+      "likes": 6,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 5.1
+     }
+    }
    },
    "metrics_history": [
     {
@@ -3977,7 +4097,27 @@
      "ml": 1051,
      "checked": "2026-12-22 08:15Z"
     },
-    "read": "2026-12-29T03:50Z"
+    "read": "2026-12-29T03:50Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 337,
+      "reach": 302,
+      "likes": 19,
+      "saves": 2,
+      "shares": 9,
+      "interactions": 31,
+      "avg_watch_s": 6.9
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 9.3
+     }
+    }
    },
    "metrics_history": [
     {
@@ -4459,7 +4599,27 @@
      "views": 714,
      "likes": 19
     },
-    "yt_read": "2026-12-29T08:10Z"
+    "yt_read": "2026-12-29T08:10Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 111,
+      "reach": 100,
+      "likes": 6,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 9.9
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 2.0
+     }
+    }
    }
   },
   {
@@ -4776,7 +4936,27 @@
      "views": 1443,
      "likes": 22
     },
-    "yt_read": "2026-12-29T08:10Z"
+    "yt_read": "2026-12-29T08:10Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 165,
+      "reach": 147,
+      "likes": 5,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 16.7
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 9.1
+     }
+    }
    }
   },
   {
@@ -4895,7 +5075,27 @@
      "views": 1040,
      "likes": 39
     },
-    "yt_read": "2026-12-29T08:10Z"
+    "yt_read": "2026-12-29T08:10Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 236,
+      "reach": 203,
+      "likes": 10,
+      "saves": 4,
+      "shares": 0,
+      "interactions": 14,
+      "avg_watch_s": 15.4
+     },
+     "ig_ml": {
+      "views": 214,
+      "reach": 193,
+      "likes": 6,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 8,
+      "avg_watch_s": 11.7
+     }
+    }
    }
   },
   {
@@ -5009,7 +5209,27 @@
      "views": 3420,
      "likes": 99
     },
-    "yt_read": "2026-12-29T08:10Z"
+    "yt_read": "2026-12-29T08:10Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 1224,
+      "reach": 1054,
+      "likes": 54,
+      "saves": 10,
+      "shares": 9,
+      "interactions": 74,
+      "avg_watch_s": 20.3
+     },
+     "ig_ml": {
+      "views": 206,
+      "reach": 188,
+      "likes": 4,
+      "saves": 0,
+      "shares": 2,
+      "interactions": 6,
+      "avg_watch_s": 15.3
+     }
+    }
    }
   },
   {
@@ -5108,7 +5328,27 @@
      "views": 1184,
      "likes": 24
     },
-    "yt_read": "2026-12-29T08:10Z"
+    "yt_read": "2026-12-29T08:10Z",
+    "2026-12-30": {
+     "ig_en": {
+      "views": 1266,
+      "reach": 1127,
+      "likes": 85,
+      "saves": 10,
+      "shares": 14,
+      "interactions": 111,
+      "avg_watch_s": 22.8
+     },
+     "ig_ml": {
+      "views": 10,
+      "reach": 9,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 1,
+      "avg_watch_s": 21.3
+     }
+    }
    }
   },
   {
@@ -5179,7 +5419,89 @@
    "yt_en_id": "fuV4-PRv7us",
    "yt_ml_id": "7nR32CFhu2M",
    "yt_en_link": "https://youtube.com/shorts/fuV4-PRv7us",
-   "yt_ml_link": "https://youtube.com/shorts/7nR32CFhu2M"
+   "yt_ml_link": "https://youtube.com/shorts/7nR32CFhu2M",
+   "metrics": {
+    "2026-12-30": {
+     "ig_en": {
+      "views": 235,
+      "reach": 215,
+      "likes": 9,
+      "saves": 2,
+      "shares": 2,
+      "interactions": 14,
+      "avg_watch_s": 14.4
+     },
+     "ig_ml": {
+      "views": 162,
+      "reach": 152,
+      "likes": 8,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 9,
+      "avg_watch_s": 11.2
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "type": "dua_adhkar",
+   "format": "world",
+   "topic": "Aban ibn Uthman and the morning and evening protection: 'Bismillahil-ladhi la yadurru ma'asmihi shay'...', three times; half paralysed, he said he was angry and forgot it that day",
+   "source": "Opened today: sunnah.com/abudawud:5088 (Book 43 Hadith 316, Sahih al-Albani: three times in the evening = no sudden affliction till morning, in the morning = till evening; Aban paralysed, the man looked at him, 'I did not lie about Uthman, nor Uthman about the Prophet', angry and forgot); sunnah.com/tirmidhi:3388 (Hasan, Darussalam; at-Tirmidhi: hasan sahih gharib; 'so Allah brought about His decree upon me'); dorar.net/hadith/sharh/28805 (Sahih, al-Albani; sudden affliction explained); hadeethenc.com 6093 (paralysis = loss of control over one half of the body). hadithunlocked.com notes that Abu Zur'a preferred another chain.",
+   "hook": "He was teaching a prayer for protection. But half of his own body could not move.",
+   "hook_style": "contradiction that makes people ask why",
+   "voices": "EN Kokoro af_heart; dua ar-XA Aoede; ML ml-IN Orus",
+   "len_s": {
+    "en": 74.5,
+    "ml": 82.2
+   },
+   "motion": "story aban.js: new limewashed courtyard (S.court), bolster, three lamps lit one by one, night lane with lit windows turning to dawn behind the dua card, matched morning/evening shot; crossed legs for seated people",
+   "caption_en": "He was teaching a prayer for protection. But half of his own body could not move. 🤲\n\nHis name was Aban, the son of Uthman, may Allah be pleased with him. The man listening kept staring at him, so Aban asked: why are you looking at me? By Allah, I did not lie about Uthman, and Uthman did not lie about the Prophet ﷺ. But on the day this happened to me, I was angry, and I forgot to say it.\n\nThe words, three times every morning and three times every evening:\n\nبِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ\n\nBismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama', wa huwas-Sami'ul-'Alim\n\n“In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the Hearer, the Knower.”\n\nSource: Sunan Abi Dawud 5088 (Sahih, al-Albani) and Jami' at-Tirmidhi 3388 (Hasan Sahih)\n\nSave it for tomorrow morning, and send it to someone who rushes out of the house every day. 🤍\n\n#islamicreminder #dua #hadith #sunnah #morningadhkar #islamicstories",
+   "caption_ml": "ആപത്തിൽ നിന്ന് കാവലിനുള്ള ദുആ പഠിപ്പിക്കുകയായിരുന്നു ഒരാൾ. പക്ഷേ, അദ്ദേഹത്തിന്റെ ശരീരത്തിന്റെ പാതി തളർന്നുപോയിരുന്നു. 🤲\n\nഉസ്മാൻ (റ) വിന്റെ മകൻ അബാൻ ആയിരുന്നു അത്. കേട്ടിരുന്നയാൾ അദ്ദേഹത്തെത്തന്നെ നോക്കിയിരുന്നു. അബാൻ ചോദിച്ചു: എന്തിനാണ് എന്നെ ഇങ്ങനെ നോക്കുന്നത്? അല്ലാഹുവാണെ, ഉസ്മാന്റെ പേരിൽ ഞാൻ കള്ളം പറഞ്ഞിട്ടില്ല. നബി ﷺ യുടെ പേരിൽ ഉസ്മാനും കള്ളം പറഞ്ഞിട്ടില്ല. പക്ഷേ, എനിക്കിത് സംഭവിച്ച ദിവസം ഞാൻ ദേഷ്യത്തിലായിരുന്നു. ഈ വാക്കുകൾ ചൊല്ലാൻ മറന്നുപോയി.\n\nരാവിലെ മൂന്ന് തവണ, വൈകുന്നേരം മൂന്ന് തവണ:\n\nبِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ\n\n“അല്ലാഹുവിന്റെ നാമത്തിൽ. അവന്റെ നാമത്തോടൊപ്പം ഭൂമിയിലോ ആകാശത്തോ ഉള്ള യാതൊന്നും ഉപദ്രവം ചെയ്യില്ല. അവൻ എല്ലാം കേൾക്കുന്നവനും അറിയുന്നവനുമാണ്.”\n\nഅവലംബം: സുനനു അബീദാവൂദ് 5088 (സ്വഹീഹ്), ജാമിഉത്തിർമിദി 3388\n\nനാളെ രാവിലേക്ക് സേവ് ചെയ്യൂ. എന്നും തിരക്കിട്ട് വീട്ടിൽ നിന്നിറങ്ങുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ. 🤍\n\n#malayalamislamic #ഇസ്ലാം #dua #hadith #islamicreminder #adhkar",
+   "yt_en_title": "He Taught a Prayer for Protection, But Half His Body Could Not Move #Shorts",
+   "yt_ml_title": "കാവലിനുള്ള ദുആ മറന്ന ഒരു ദിവസം | അബാന്റെ കഥ | Malayalam #Shorts",
+   "yt_en_description": "He was teaching a prayer for protection. But half of his own body could not move. 🤲\n\nHis name was Aban, the son of Uthman, may Allah be pleased with him. The man listening kept staring at him, so Aban asked: why are you looking at me? By Allah, I did not lie about Uthman, and Uthman did not lie about the Prophet ﷺ. But on the day this happened to me, I was angry, and I forgot to say it.\n\nThe words, three times every morning and three times every evening:\n\nبِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ\n\nBismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama', wa huwas-Sami'ul-'Alim\n\n“In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the Hearer, the Knower.”\n\nSource: Sunan Abi Dawud 5088 (Sahih, al-Albani) and Jami' at-Tirmidhi 3388 (Hasan Sahih)\n\nSave it for tomorrow morning, and send it to someone who rushes out of the house every day. 🤍\n\n#islamicreminder #dua #hadith #sunnah #morningadhkar #islamicstories\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ആപത്തിൽ നിന്ന് കാവലിനുള്ള ദുആ പഠിപ്പിക്കുകയായിരുന്നു ഒരാൾ. പക്ഷേ, അദ്ദേഹത്തിന്റെ ശരീരത്തിന്റെ പാതി തളർന്നുപോയിരുന്നു. 🤲\n\nഉസ്മാൻ (റ) വിന്റെ മകൻ അബാൻ ആയിരുന്നു അത്. കേട്ടിരുന്നയാൾ അദ്ദേഹത്തെത്തന്നെ നോക്കിയിരുന്നു. അബാൻ ചോദിച്ചു: എന്തിനാണ് എന്നെ ഇങ്ങനെ നോക്കുന്നത്? അല്ലാഹുവാണെ, ഉസ്മാന്റെ പേരിൽ ഞാൻ കള്ളം പറഞ്ഞിട്ടില്ല. നബി ﷺ യുടെ പേരിൽ ഉസ്മാനും കള്ളം പറഞ്ഞിട്ടില്ല. പക്ഷേ, എനിക്കിത് സംഭവിച്ച ദിവസം ഞാൻ ദേഷ്യത്തിലായിരുന്നു. ഈ വാക്കുകൾ ചൊല്ലാൻ മറന്നുപോയി.\n\nരാവിലെ മൂന്ന് തവണ, വൈകുന്നേരം മൂന്ന് തവണ:\n\nبِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ\n\n“അല്ലാഹുവിന്റെ നാമത്തിൽ. അവന്റെ നാമത്തോടൊപ്പം ഭൂമിയിലോ ആകാശത്തോ ഉള്ള യാതൊന്നും ഉപദ്രവം ചെയ്യില്ല. അവൻ എല്ലാം കേൾക്കുന്നവനും അറിയുന്നവനുമാണ്.”\n\nഅവലംബം: സുനനു അബീദാവൂദ് 5088 (സ്വഹീഹ്), ജാമിഉത്തിർമിദി 3388\n\nനാളെ രാവിലേക്ക് സേവ് ചെയ്യൂ. എന്നും തിരക്കിട്ട് വീട്ടിൽ നിന്നിറങ്ങുന്ന ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ. 🤍\n\n#malayalamislamic #ഇസ്ലാം #dua #hadith #islamicreminder #adhkar\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "islam",
+    "dua",
+    "morning adhkar",
+    "evening adhkar",
+    "protection dua",
+    "hadith",
+    "islamic stories",
+    "shorts"
+   ],
+   "yt_ml_tags": [
+    "islam",
+    "malayalam",
+    "islamic malayalam",
+    "dua malayalam",
+    "adhkar",
+    "hadith malayalam",
+    "shorts"
+   ],
+   "status": "ready, publish at 08:05Z",
+   "review": {
+    "worked": [
+     "one question (why was he not protected?) held for 30 seconds and answered in his own words",
+     "seated people now have legs, knees and feet; each seated close-up has its own angle and gesture",
+     "clean courtyard walls instead of the cracked plaster",
+     "night turns to dawn behind the dua card, so the long card is not a still picture"
+    ],
+    "weak": [
+     "the listener has little to do",
+     "the town lane is one straight corridor and its far ground shows streaks",
+     "headwear touches the logo in a few close-ups",
+     "in two-person shots the weak arm looks a little like a gesture"
+    ],
+    "fixed_today": [
+     "stiff, shapeless seated bodies (crossed legs in person(), tilt in pose())",
+     "same cracked plaster everywhere (new lime texture)",
+     "people cropped in two-person shots (wider framing)"
+    ]
+   }
   }
  ],
  "learnings": [
@@ -5382,6 +5704,10 @@
   {
    "date": "2026-12-29",
    "note": "Garden reel (28 Dec) EN after ~20 h: 1253 views / 1119 reach, 85 likes, 10 saves, 14 shares (most of the window), 111 interactions, 22.8 s avg watch = 30 % of 76 s (lamp reel 27 %, 20.3 s). Two reels in a row above 1000 reach, this one in the usual 08:05Z slot, so the new standard is the likelier cause, not the posting time. Clearer story = longer watch and more shares. ML garden only 10 views / 9 reach although its few viewers watched 21.3 s: Instagram did not show it, as on 14, 17, 19, 21-25 Dec; no pattern found in topic or format. YouTube Data API over quota until 08:00Z. Apply today: keep look, voice, sound, slot, order and one person per colour; change ONE thing, the emotional stake: a life in danger in the first line, and a CTA to a mother who worries. UPDATE ~08:10Z YouTube: garden reel after 24 h EN 310 views / 16 likes, ML 1184 / 24. EN Shorts recovered from 10 (lamp) to 310 with the two uploads still seconds apart, so the paired upload is not clearly the cause of weak EN Shorts. Lamp ML now 3420 views / 99 likes, still the best Short. The English Short of 22 Dec (eEa3ScgK1r0, Nuh) is no longer returned by the API: ask Adhil whether he removed it."
+  },
+  {
+   "date": "2026-12-30",
+   "note": "River reel (29 Dec) after ~20 h: EN 235 views / 215 reach, 14.4 s avg watch = 18 % of 81 s, 2 saves, 2 shares; the garden reel had 1253 / 1119 and 30 % at the same age, the lamp reel 1197 / 1034 and 27 %. Same look, voice and slot, so the story is the likelier cause: lamp and garden were little-known stories about ordinary people with an open question; the river is a story most Muslims already know. One reading, not proof. ML river 162 / 152 (garden ML 9 reach), so ML was shown again. Apply today: keep look, voice, sound and slot; change ONE thing back: a little-known story whose hook is a contradiction, with the answer held until ~36 s."
   }
  ]
 }

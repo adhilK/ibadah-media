@@ -49,7 +49,13 @@ Second worked example: `engine/stories/garden.js`, scripts `scripts/2026-12-28-{
 - **Solved:** logo on bright skies and headwear (soft shade + shadow in build.py); stiff bodies while talking (`say()`).
 - **Traps found in preview:** far-bank palms closer than ~8 m to the camera path block it; reeds in front of a shot on the bank; `lean` above ~.25 on a seated person seen from the side opens a hole at the neck; the ML hook has 4 lines, so keep the head below 50 % of the height on the first shot; an ML reel above ~88 s passes 100 MB (re-encode with `-maxrate 8M`).
 - English voice: "baby boy" is heard as "baby buy"; use "newborn son".
-- **Still weak, improve next:** seated people are stiff and their close-ups look alike; two-person shots crop someone at the edge; hard line where water meets the bank; many walls share the same cracked plaster.
+
+### Aban reel, 2026-12-30 (a dua told as a story; fourth worked example: `engine/stories/aban.js`)
+- **Topic choice:** little-known stories of ordinary people (lamp, garden) reached ~5x more than the well-known river story. Prefer an unfamiliar story with a contradiction in the hook, and hold the answer.
+- **New in world.js:** `S.court` (limewashed courtyard), `S.bolster`, texture `lime` (clean wall, also `S.den({wall: 'lime'})`), crossed legs for every seated person, `pose(..., {tilt})`, `person({grey: 1})` for a grey beard.
+- **Traps:** `S.canopy` posts block the camera (hide `children[i]`); a hand resting on something needs `y` about .06 higher when the body tilts that way; two seated people 1.7 m apart need orb d ~5.3; a dua card over ~10 s needs a changing background; if `render2.py` shows all frames but not `wrote`, the encode was cut off: run it again.
+- **Dua words:** split the Arabic over two `say` lines on one `bg`; the line before the card shares that `bg`, or it gets no time.
+- **Still weak, improve next:** listeners have little to do; the town lane is one straight corridor with streaky far ground; headwear touches the logo in some close-ups; hard line where water meets the bank.
 
 Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
 

@@ -75,6 +75,10 @@ def plaster():
     hole = st(1.38, 1.5, fbm(seed=206, beta=2.0, lo=2) + .16 * f); lip = st(1.2, 1.38, fbm(seed=206, beta=2.0, lo=2) + .16 * f) * (1 - hole); Y, X = np.mgrid[0:N, 0:N].astype(float); row = np.floor(Y / 64).astype(int); fx = (X / 128 + .5 * (row % 2)) % 1; fy = (Y / 64) % 1; ed = st(1, 7, np.minimum(np.minimum(fx, 1 - fx) * 128, np.minimum(fy, 1 - fy) * 64))
     c = col(["#b08a62", "#d3b58d", "#e6cda6", "#f0dcb9"], u(.7 * g + .35 * st1 + .25 * f) * 1.05); c = c * (1 - .16 * st(.6, 1.8, st1))[..., None]; c = c * (1 - .4 * crk)[..., None]; b = col(["#7d4a30", "#a0623f", "#b9805a"], u(f + .6 * g)) * (.45 + .55 * ed)[..., None]; c = c * (1 - hole[..., None]) + b * hole[..., None]; c = c * (1 + .12 * lip)[..., None]
     save("plaster", c, 1.1 * (1 - hole) + .3 * hole * ed + .22 * g + .1 * f - .35 * crk, 1.5)
+def lime():
+    """smooth limewash: soft brush clouds, a few hairline cracks, no bricks (2026-12-30)"""
+    a, b, f = fbm(seed=301, beta=2.1), fbm(seed=302, beta=1.5, ax=2.2, ay=.8, lo=4), fbm(seed=303, beta=.8, lo=30); crk = st(.035, .0, np.abs(fbm(seed=304, beta=1.7, lo=2) - .55)) * st(.6, 1.1, fbm(seed=305, beta=2))
+    save("lime", col(["#dcc9a8", "#ecdfc4", "#f5ecd8", "#fbf5e6"], u(.7 * a + .55 * b + .25 * f)) * (1 - .3 * crk)[..., None], .25 * b + .12 * f - .4 * crk, 1.2)
 def zig(X, n, amp): return amp * (2 * np.abs((X * n) % 1 - .5) - .5)
 def weave(name, bands, seed=0, n=8):
     """flat-woven striped rug: bands = [(height share, ground, motif, kind)], tileable in x"""
@@ -123,7 +127,7 @@ def sky(name, top, mid, hor, cl, sh, cover, sun=None, stars=0, seed=0):
     Image.fromarray(np.clip(c, 0, 255).astype("uint8")).save(OUT / f"sky_{name}.jpg", quality=92); print("sky", name)
 if __name__ == "__main__":
     import sys; only = sys.argv[1:]
-    J = {"sand": sand, "dirt": dirt, "mud": mud, "sandstone": lambda: blocks("sandstone", 12, 6, ["#a87c4c", "#c79a63", "#dcb47c", "#e9c999"], 31), "brick": lambda: blocks("brick", 14, 7, ["#8f5233", "#b06f49", "#c58a62", "#d2a17a"], 35, 1.2), "rubble": rubble, "rock": rock, "wood": wood, "bark": bark, "thatch": thatch, "cloth": cloth, "grass": grass, "rug": rug, "plaster": plaster, "sadu": sadu, "kilim": kilim, "coil": coil, "paint": paint, "earth": earth, "frond": frond, "tuft": tuft,
+    J = {"sand": sand, "dirt": dirt, "mud": mud, "sandstone": lambda: blocks("sandstone", 12, 6, ["#a87c4c", "#c79a63", "#dcb47c", "#e9c999"], 31), "brick": lambda: blocks("brick", 14, 7, ["#8f5233", "#b06f49", "#c58a62", "#d2a17a"], 35, 1.2), "rubble": rubble, "rock": rock, "wood": wood, "bark": bark, "thatch": thatch, "cloth": cloth, "grass": grass, "rug": rug, "plaster": plaster, "lime": lime, "sadu": sadu, "kilim": kilim, "coil": coil, "paint": paint, "earth": earth, "frond": frond, "tuft": tuft,
          "sky_day": lambda: sky("day", "#1c5fae", "#4a94d8", "#b9d9ea", "#f4f4f6", "#9db0c8", .25), "sky_golden": lambda: sky("golden", "#2f6fae", "#8db4c8", "#ffd9a0", "#ffe9c8", "#c79a86", .3, seed=4), "sky_dusk": lambda: sky("dusk", "#2a3a78", "#94648e", "#f7a56a", "#f0a88c", "#6a4f80", .3, seed=8), "sky_night": lambda: sky("night", "#071538", "#14306a", "#3a5a94", "#33508a", "#12224c", .75, stars=520, seed=12)}
     for k, f in J.items():
         if not only or k in only: f()

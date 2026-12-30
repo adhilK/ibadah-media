@@ -136,6 +136,7 @@ KOKORO_PRON = {
     "sallallahu alaihi wasallam": "sˌɑllɑlˈɑːhu ɑlˈeɪhi wɑsˈɑlləm", "abu bakr": "ˈɑbu bˈɑkəɹ", "thawr": "θˈaʊɹ",
     "madinah": "mɑdˈiːnɑː", "hijrah": "hˈɪdʒɹə", "wudu": "wʊdˈuː", "musalla": "mʊsˈɑllɑ", "bukhari": "bʊkˈɑːɹi", "iblis": "ɪblˈiːs",
     "shaytan": "ʃeɪtˈɑːn", "umm salamah": "ˈʊm sˈɑlɑmə", "sunnah": "sˈʊnnə", "hadith": "hɑdˈiːθ", "dua": "dˈuːɑː",
+    "aban": "ɑbˈɑːn", "uthman": "ʊθmˈɑːn",  # 2026-12-30
 }
 
 

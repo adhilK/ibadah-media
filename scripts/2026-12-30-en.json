@@ -1,0 +1,316 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "engine": "world",
+ "story": "aban",
+ "offset": 0.35,
+ "gap": 0.2,
+ "breath": 0.2,
+ "line_breath": 0.3,
+ "tail": 4.0,
+ "end_bg": 33,
+ "card_hold": true,
+ "endcard": "3 times every morning and evening",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.98
+ },
+ "save": {
+  "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ\nفِي الْأَرْضِ وَلَا فِي السَّمَاءِ\nوَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "tr": "“In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the Hearer, the Knower.”",
+  "ref": "Sunan Abi Dawud 5088 · Sahih"
+ },
+ "scenes": {
+  "d1": {
+   "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ\nفِي الْأَرْضِ وَلَا فِي السَّمَاءِ\nوَهُوَ السَّمِيعُ الْعَلِيمُ",
+   "tr": "“In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the Hearer, the Knower.”",
+   "ref": "Sunan Abi Dawud 5088 · Sahih"
+  }
+ },
+ "lines": [
+  {
+   "say": "He was teaching a prayer for protection.",
+   "bg": 10
+  },
+  {
+   "say": "But half of his own body could not move.",
+   "bg": 11
+  },
+  {
+   "say": "The man listening kept staring at him.",
+   "bg": 12
+  },
+  {
+   "say": "If the words are true, why did they not protect him?",
+   "bg": 13
+  },
+  {
+   "say": "The teacher's name was Aban.",
+   "bg": 14
+  },
+  {
+   "say": "His father was Uthman, a close companion of the Prophet, peace be upon him.",
+   "bg": 15,
+   "cap": "His father was Uthman, a close companion of the Prophet ﷺ."
+  },
+  {
+   "say": "And Uthman had heard the Prophet say:",
+   "bg": 16,
+   "cap": "And Uthman had heard the Prophet ﷺ say:"
+  },
+  {
+   "say": "Whoever says these words three times in the evening, no sudden harm will reach him until morning.",
+   "bg": 17
+  },
+  {
+   "say": "And whoever says them in the morning is protected until evening.",
+   "bg": 18
+  },
+  {
+   "say": "So Aban asked the man: Why are you looking at me?",
+   "bg": 20
+  },
+  {
+   "say": "By Allah, I did not lie about Uthman.",
+   "bg": 21
+  },
+  {
+   "say": "And Uthman did not lie about the Prophet.",
+   "bg": 21,
+   "cap": "And Uthman did not lie about the Prophet ﷺ."
+  },
+  {
+   "say": "But on the day this happened to me, I was angry.",
+   "bg": 23
+  },
+  {
+   "say": "And I forgot to say the words.",
+   "bg": 24
+  },
+  {
+   "say": "It was what Allah had decreed for him.",
+   "bg": 25
+  },
+  {
+   "say": "One moment of anger, and he forgot.",
+   "bg": 26
+  },
+  {
+   "say": "So these are the words:",
+   "bg": 28
+  },
+  {
+   "say": "{{بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ}}",
+   "bg": 28,
+   "cap": "Bismillahil ladhi la yadurru ma'asmihi shay'un",
+   "scene": "d1"
+  },
+  {
+   "say": "{{فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ}}",
+   "bg": 28,
+   "cap": "fil-ardi wa la fis-sama', wa huwas-Sami'ul-'Alim",
+   "scene": "d1"
+  },
+  {
+   "say": "In the name of Allah. With His name, nothing on earth or in heaven can cause harm.",
+   "bg": 29,
+   "scene": "d1"
+  },
+  {
+   "say": "He hears everything, and He knows everything.",
+   "bg": 29,
+   "scene": "d1"
+  },
+  {
+   "say": "Three times in the morning. Three times in the evening.",
+   "bg": 30
+  },
+  {
+   "say": "Even on the days you are angry.",
+   "bg": 31
+  },
+  {
+   "say": "You know someone who rushes out of the house every morning.",
+   "bg": 32
+  },
+  {
+   "say": "Send this to them.",
+   "bg": 33
+  }
+ ],
+ "cues": [
+  {
+   "bg": 10,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 11,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.6
+  },
+  {
+   "bg": 12,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 13,
+   "k": "birds",
+   "at": 0,
+   "g": 0.3
+  },
+  {
+   "bg": 14,
+   "k": "birds",
+   "at": 0.3,
+   "g": 0.3
+  },
+  {
+   "bg": 15,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 15,
+   "k": "rustle",
+   "at": 0.5,
+   "g": 0.6
+  },
+  {
+   "bg": 16,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 17,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 17,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.4
+  },
+  {
+   "bg": 18,
+   "k": "birds",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 18,
+   "k": "step",
+   "g": 0.6,
+   "u": 0.4,
+   "every": 0.45
+  },
+  {
+   "bg": 20,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 20,
+   "k": "rustle",
+   "at": 0.4,
+   "g": 0.6
+  },
+  {
+   "bg": 21,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 23,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 23,
+   "k": "step",
+   "at": 0.1,
+   "g": 1,
+   "every": 0.34
+  },
+  {
+   "bg": 24,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.5,
+   "every": 0.4,
+   "to": 1.2
+  },
+  {
+   "bg": 24,
+   "k": "puff",
+   "g": 0.4,
+   "u": 0.7
+  },
+  {
+   "bg": 25,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 26,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 30,
+   "k": "birds",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 31,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.3
+  },
+  {
+   "bg": 32,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 32,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.9,
+   "every": 0.36
+  },
+  {
+   "bg": 33,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.6,
+   "every": 0.45,
+   "to": 0.9
+  }
+ ],
+ "hum": {
+  "mute": [
+   24
+  ],
+  "lift": [
+   28,
+   29
+  ]
+ }
+}
