@@ -1,0 +1,303 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "engine": "world",
+ "story": "khawla",
+ "offset": 0.35,
+ "gap": 0.2,
+ "breath": 0.2,
+ "line_breath": 0.3,
+ "tail": 4.0,
+ "end_bg": 31,
+ "card_hold": true,
+ "endcard": "For the one who tells no one",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.98
+ },
+ "save": {
+  "ar": "قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى تُجَـٰدِلُكَ فِى زَوْجِهَا\nوَتَشْتَكِىٓ إِلَى ٱللَّهِ",
+  "tr": "“Certainly has Allah heard the speech of the one who argues [i.e., pleads] with you, [O Muḥammad], concerning her husband and directs her complaint to Allah...”",
+  "ref": "Qur'an 58 : 1"
+ },
+ "scenes": {
+  "v1": {
+   "ar": "قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى تُجَـٰدِلُكَ فِى زَوْجِهَا\nوَتَشْتَكِىٓ إِلَى ٱللَّهِ وَٱللَّهُ يَسْمَعُ تَحَاوُرَكُمَآ",
+   "tr": "“Certainly has Allah heard the speech of the one who argues [i.e., pleads] with you, [O Muḥammad], concerning her husband and directs her complaint to Allah. And Allah hears your dialogue...”",
+   "ref": "Qur'an 58 : 1",
+   "hi": [
+    "Certainly has Allah heard"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "She spoke so softly that someone in the same room could not hear her.",
+   "bg": 10
+  },
+  {
+   "say": "But she was heard. And the answer is still read today.",
+   "bg": 11
+  },
+  {
+   "say": "Her name was Khawla.",
+   "bg": 12
+  },
+  {
+   "say": "She gave her husband her youth, and she gave birth to his children.",
+   "bg": 13
+  },
+  {
+   "say": "Then she grew old. And one day, her husband got angry, and said:",
+   "bg": 14
+  },
+  {
+   "say": "You are to me like my mother's back.",
+   "bg": 15
+  },
+  {
+   "say": "Before Islam, men used those words to divorce a wife.",
+   "bg": 16
+  },
+  {
+   "say": "So Khawla went to the Prophet, peace be upon him.",
+   "bg": 17,
+   "cap": "So Khawla went to the Prophet ﷺ."
+  },
+  {
+   "say": "She told him everything. Then she said: O Allah, I complain to You.",
+   "bg": 18
+  },
+  {
+   "say": "Aisha, the Prophet's wife, was in another part of the room.",
+   "bg": 19,
+   "cap": "Aisha, the Prophet's ﷺ wife, was in another part of the room."
+  },
+  {
+   "say": "She heard some of the words. The rest, she could not hear.",
+   "bg": 20
+  },
+  {
+   "say": "But before Khawla even left, the answer came down.",
+   "bg": 21
+  },
+  {
+   "say": "Allah has heard the woman who pleads with you about her husband, and complains to Allah.",
+   "bg": 22,
+   "scene": "v1"
+  },
+  {
+   "say": "And Allah hears what you both say.",
+   "bg": 22,
+   "scene": "v1"
+  },
+  {
+   "say": "The Qur'an called her husband's words a lie. A wife is not a mother.",
+   "bg": 23
+  },
+  {
+   "say": "So the marriage was not over. But her husband had to make up for his words.",
+   "bg": 24
+  },
+  {
+   "say": "He could not free a slave, and he was too old to fast.",
+   "bg": 25
+  },
+  {
+   "say": "So he had to feed sixty poor people. But he had nothing to give.",
+   "bg": 26
+  },
+  {
+   "say": "Then a basket of dates was brought for him.",
+   "bg": 27
+  },
+  {
+   "say": "And Khawla said: I will help him with another one.",
+   "bg": 28
+  },
+  {
+   "say": "Aisha said: Praise be to Allah, who hears every voice.",
+   "bg": 29
+  },
+  {
+   "say": "You know a woman who carries so much, and tells no one.",
+   "bg": 30
+  },
+  {
+   "say": "Send this to her. Allah hears her.",
+   "bg": 31
+  }
+ ],
+ "cues": [
+  {
+   "bg": 10,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.4
+  },
+  {
+   "bg": 11,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 11,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 12,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 13,
+   "k": "birds",
+   "at": 0.1,
+   "g": 0.4
+  },
+  {
+   "bg": 14,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.6
+  },
+  {
+   "bg": 14,
+   "k": "step",
+   "at": 1.6,
+   "g": 0.6,
+   "every": 0.5
+  },
+  {
+   "bg": 15,
+   "k": "thump",
+   "at": 0.1,
+   "g": 0.3
+  },
+  {
+   "bg": 16,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 16,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.8,
+   "every": 0.5
+  },
+  {
+   "bg": 17,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 17,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.9,
+   "every": 0.42
+  },
+  {
+   "bg": 18,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 19,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.8
+  },
+  {
+   "bg": 21,
+   "k": "whoosh",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 23,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 24,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 25,
+   "k": "rustle",
+   "at": 0.4,
+   "g": 0.4
+  },
+  {
+   "bg": 26,
+   "k": "birds",
+   "at": 0.1,
+   "g": 0.3
+  },
+  {
+   "bg": 27,
+   "k": "thump",
+   "at": 0.7,
+   "g": 0.5
+  },
+  {
+   "bg": 28,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.5
+  },
+  {
+   "bg": 28,
+   "k": "thump",
+   "at": 1.5,
+   "g": 0.5
+  },
+  {
+   "bg": 29,
+   "k": "birds",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 30,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 30,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.8,
+   "every": 0.5
+  },
+  {
+   "bg": 31,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  }
+ ],
+ "hum": {
+  "mute": [
+   20
+  ],
+  "lift": [
+   21,
+   22
+  ]
+ }
+}

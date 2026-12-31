@@ -55,7 +55,15 @@ Second worked example: `engine/stories/garden.js`, scripts `scripts/2026-12-28-{
 - **New in world.js:** `S.court` (limewashed courtyard), `S.bolster`, texture `lime` (clean wall, also `S.den({wall: 'lime'})`), crossed legs for every seated person, `pose(..., {tilt})`, `person({grey: 1})` for a grey beard.
 - **Traps:** `S.canopy` posts block the camera (hide `children[i]`); a hand resting on something needs `y` about .06 higher when the body tilts that way; two seated people 1.7 m apart need orb d ~5.3; a dua card over ~10 s needs a changing background; if `render2.py` shows all frames but not `wrote`, the encode was cut off: run it again.
 - **Dua words:** split the Arabic over two `say` lines on one `bg`; the line before the card shares that `bg`, or it gets no time.
-- **Still weak, improve next:** listeners have little to do; the town lane is one straight corridor with streaky far ground; headwear touches the logo in some close-ups; hard line where water meets the bank.
+
+### Khawla reel, 2026-12-31 (an ayah told as its story; fifth worked example: `engine/stories/khawla.js`)
+- **Topic choice confirmed:** lamp, garden and Aban (little-known stories of ordinary people, contradiction in the hook) all passed 1000 reach on EN; the well-known river story got 223. The dua reel got 38 saves, the most so far.
+- **Someone who must not be shown can be the camera:** Aisha's side of the room is only the view past a curtain. Say in the caption who is not shown.
+- **New in world.js:** `S.curtain` (`userData.set(open, t)`, call it every frame), `S.book` (blank pages, for "still read today"), `S.den({bare: 1})` for a poor home (a full shelf contradicts "he had nothing"). In khawla.js: `C.userData.lane` + `way(k)` walks people along a winding lane; `O()` now keeps heads below the logo (`up` minus .026).
+- **Solved:** straight town corridor with streaky far ground (houses placed along a curve); headwear touching the logo.
+- **Accuracy trap:** shortening a hook can change its meaning ("even those in the room did not hear" is wrong, only Aisha did not). Re-check every shortened line against the source, in both languages.
+- **Malayalam length:** the voice runs ~1.85 words/s; about 150 words = 86 s. Shorten the text, retakes hardly change it.
+- **Still weak, improve next:** hands at the chest look like an open palm; the listener is off screen in long talking shots; the man with a staff does not really grip it; hard line where water meets the bank.
 
 Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
 
