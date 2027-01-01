@@ -1,0 +1,396 @@
+{
+ "lang": "en",
+ "handle": "@ibadah.daily",
+ "engine": "world",
+ "story": "wood",
+ "offset": 0.35,
+ "gap": 0.2,
+ "breath": 0.16,
+ "line_breath": 0.24,
+ "tail": 4.0,
+ "end_bg": 35,
+ "card_hold": true,
+ "endcard": "For the one who is still waiting",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_heart",
+  "rate": 0.98
+ },
+ "save": {
+  "ar": "فَإِنَّ اللَّهَ قَدْ أَدَّى عَنْكَ\nالَّذِي بَعَثْتَ فِي الْخَشَبَةِ",
+  "tr": "“Allah has delivered on your behalf the money you sent in the piece of wood.”",
+  "ref": "Sahih al-Bukhari 2291"
+ },
+ "scenes": {
+  "v1": {
+   "ar": "فَإِنَّ اللَّهَ قَدْ أَدَّى عَنْكَ\nالَّذِي بَعَثْتَ فِي الْخَشَبَةِ",
+   "tr": "“Allah has delivered on your behalf the money you sent in the piece of wood.”",
+   "ref": "Sahih al-Bukhari 2291",
+   "hi": [
+    "delivered on your behalf"
+   ]
+  }
+ },
+ "cues": [
+  {
+   "bg": 10,
+   "k": "whoosh",
+   "at": 0.5,
+   "g": 0.5
+  },
+  {
+   "bg": 10,
+   "k": "thump",
+   "at": 1.5,
+   "g": 0.6
+  },
+  {
+   "bg": 10,
+   "k": "stream",
+   "at": 1.6,
+   "g": 0.5
+  },
+  {
+   "bg": 11,
+   "k": "stream",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 12,
+   "k": "birds",
+   "at": 0,
+   "g": 0.3
+  },
+  {
+   "bg": 13,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 14,
+   "k": "rustle",
+   "at": 0.2,
+   "g": 0.4
+  },
+  {
+   "bg": 18,
+   "k": "clink",
+   "at": 1.6,
+   "g": 0.6
+  },
+  {
+   "bg": 18,
+   "k": "clink",
+   "at": 2.1,
+   "g": 0.4
+  },
+  {
+   "bg": 19,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 19,
+   "k": "stream",
+   "at": 0,
+   "g": 0.6
+  },
+  {
+   "bg": 20,
+   "k": "stream",
+   "at": 0,
+   "g": 0.4
+  },
+  {
+   "bg": 20,
+   "k": "step",
+   "at": 0.2,
+   "g": 0.7,
+   "every": 0.5,
+   "to": 1.8
+  },
+  {
+   "bg": 21,
+   "k": "knock",
+   "at": 0.3,
+   "g": 0.5,
+   "every": 0.42
+  },
+  {
+   "bg": 22,
+   "k": "clink",
+   "at": 0.5,
+   "g": 0.6
+  },
+  {
+   "bg": 22,
+   "k": "clink",
+   "at": 0.9,
+   "g": 0.4
+  },
+  {
+   "bg": 22,
+   "k": "rustle",
+   "at": 1.4,
+   "g": 0.5
+  },
+  {
+   "bg": 22,
+   "k": "thump",
+   "at": 2.6,
+   "g": 0.4
+  },
+  {
+   "bg": 23,
+   "k": "stream",
+   "at": 0,
+   "g": 0.3
+  },
+  {
+   "bg": 25,
+   "k": "whoosh",
+   "at": 0.3,
+   "g": 0.5
+  },
+  {
+   "bg": 25,
+   "k": "thump",
+   "at": 1.0,
+   "g": 0.6
+  },
+  {
+   "bg": 25,
+   "k": "stream",
+   "at": 1.1,
+   "g": 0.6
+  },
+  {
+   "bg": 26,
+   "k": "step",
+   "at": 0.1,
+   "g": 0.7,
+   "every": 0.5
+  },
+  {
+   "bg": 27,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 27,
+   "k": "stream",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 27,
+   "k": "step",
+   "at": 0.2,
+   "g": 0.7,
+   "every": 0.52,
+   "to": 2.4
+  },
+  {
+   "bg": 28,
+   "k": "rustle",
+   "at": 1.0,
+   "g": 0.5
+  },
+  {
+   "bg": 28,
+   "k": "step",
+   "at": 2.0,
+   "g": 0.6,
+   "every": 0.5
+  },
+  {
+   "bg": 29,
+   "k": "rustle",
+   "at": 0.1,
+   "g": 0.8,
+   "every": 0.5,
+   "to": 1.1
+  },
+  {
+   "bg": 29,
+   "k": "clink",
+   "at": 1.6,
+   "g": 0.7
+  },
+  {
+   "bg": 29,
+   "k": "clink",
+   "at": 2.0,
+   "g": 0.4
+  },
+  {
+   "bg": 30,
+   "k": "whoosh",
+   "at": -0.2,
+   "g": 0.3
+  },
+  {
+   "bg": 30,
+   "k": "step",
+   "at": 0.2,
+   "g": 0.6,
+   "every": 0.5,
+   "to": 1.5
+  },
+  {
+   "bg": 31,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.4
+  },
+  {
+   "bg": 32,
+   "k": "clink",
+   "at": 3,
+   "g": 0.3
+  },
+  {
+   "bg": 33,
+   "k": "stream",
+   "at": 0,
+   "g": 0.5
+  },
+  {
+   "bg": 34,
+   "k": "cricket",
+   "at": 0,
+   "g": 0.3
+  },
+  {
+   "bg": 35,
+   "k": "rustle",
+   "at": 0.3,
+   "g": 0.5
+  }
+ ],
+ "hum": {
+  "mute": [
+   25
+  ],
+  "lift": [
+   29,
+   32
+  ]
+ },
+ "lines": [
+  {
+   "say": "A man threw a thousand gold coins into the sea, on purpose.",
+   "bg": 10
+  },
+  {
+   "say": "And it was money he owed to someone else.",
+   "bg": 11
+  },
+  {
+   "say": "The Prophet, peace be upon him, told us why.",
+   "bg": 12,
+   "cap": "The Prophet ﷺ told us why."
+  },
+  {
+   "say": "The borrower had asked a man to lend him a thousand gold coins.",
+   "bg": 13
+  },
+  {
+   "say": "The lender said: Bring me a witness.",
+   "bg": 14
+  },
+  {
+   "say": "The borrower said: Allah is enough as a witness.",
+   "bg": 15
+  },
+  {
+   "say": "Then bring someone who will guarantee it.",
+   "bg": 16
+  },
+  {
+   "say": "The borrower said: Allah is enough as a guarantor.",
+   "bg": 17
+  },
+  {
+   "say": "The lender agreed. He gave him the gold, until a set day.",
+   "bg": 18
+  },
+  {
+   "say": "The borrower sailed across the sea, for his work.",
+   "bg": 19
+  },
+  {
+   "say": "When the day came near, he looked for a ship back. There was none.",
+   "bg": 20
+  },
+  {
+   "say": "So he made a hole in a piece of wood.",
+   "bg": 21
+  },
+  {
+   "say": "He put in the gold, and a letter, and closed it tight.",
+   "bg": 22
+  },
+  {
+   "say": "He said: O Allah, You were my witness and my guarantor.",
+   "bg": 23
+  },
+  {
+   "say": "I tried to find a ship, and I could not. I leave this with You.",
+   "bg": 24
+  },
+  {
+   "say": "And he threw it into the sea.",
+   "bg": 25
+  },
+  {
+   "say": "Then he went on looking for a ship.",
+   "bg": 26
+  },
+  {
+   "say": "Across the sea, the lender came to the shore, to see if a ship had brought his money.",
+   "bg": 27
+  },
+  {
+   "say": "He found only a piece of wood, and took it home for his fire.",
+   "bg": 28
+  },
+  {
+   "say": "He cut it open. And there was his gold, and the letter.",
+   "bg": 29
+  },
+  {
+   "say": "Later, the borrower came, with another thousand gold coins.",
+   "bg": 30
+  },
+  {
+   "say": "He said: I found no ship before this one.",
+   "bg": 31
+  },
+  {
+   "say": "The lender said:",
+   "bg": 32
+  },
+  {
+   "say": "Allah has delivered what you sent in the wood. Keep your gold.",
+   "bg": 32,
+   "scene": "v1"
+  },
+  {
+   "say": "He did all he could, and left the rest to Allah.",
+   "bg": 33
+  },
+  {
+   "say": "You know someone who did all they could, and is still waiting.",
+   "bg": 34
+  },
+  {
+   "say": "Send this to them.",
+   "bg": 35
+  }
+ ]
+}

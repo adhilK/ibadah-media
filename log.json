@@ -3364,6 +3364,26 @@
       "interactions": 6,
       "avg_watch_s": 8.9
      }
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 6,
+      "reach": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 13.1
+     },
+     "ig_ml": {
+      "views": 149,
+      "reach": 140,
+      "likes": 6,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.9
+     }
     }
    },
    "metrics_history": [
@@ -3600,6 +3620,26 @@
      "ig_en": {
       "views": 317,
       "reach": 272,
+      "likes": 13,
+      "saves": 3,
+      "shares": 0,
+      "interactions": 16,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 22.4
+     }
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 318,
+      "reach": 273,
       "likes": 13,
       "saves": 3,
       "shares": 0,
@@ -3866,6 +3906,26 @@
       "interactions": 7,
       "avg_watch_s": 5.1
      }
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 147,
+      "reach": 130,
+      "likes": 4,
+      "saves": 2,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.7
+     },
+     "ig_ml": {
+      "views": 155,
+      "reach": 145,
+      "likes": 6,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 5.1
+     }
     }
    },
    "metrics_history": [
@@ -4102,6 +4162,26 @@
      "ig_en": {
       "views": 337,
       "reach": 302,
+      "likes": 19,
+      "saves": 2,
+      "shares": 9,
+      "interactions": 31,
+      "avg_watch_s": 6.9
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 9.3
+     }
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 339,
+      "reach": 303,
       "likes": 19,
       "saves": 2,
       "shares": 9,
@@ -4402,7 +4482,20 @@
       "likes": 0
      }
     }
-   ]
+   ],
+   "metrics": {
+    "2027-01-01": {
+     "ig_ml": {
+      "views": 4,
+      "reach": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 8.0
+     }
+    }
+   }
   },
   {
    "date": "2026-12-23",
@@ -4619,6 +4712,26 @@
       "interactions": 0,
       "avg_watch_s": 2.0
      }
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 112,
+      "reach": 101,
+      "likes": 6,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 9.8
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 2.0
+     }
     }
    }
   },
@@ -4745,7 +4858,29 @@
       "likes": 37
      }
     }
-   ]
+   ],
+   "metrics": {
+    "2027-01-01": {
+     "ig_en": {
+      "views": 134,
+      "reach": 115,
+      "likes": 3,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 4,
+      "avg_watch_s": 7.3
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 7.3
+     }
+    }
+   }
   },
   {
    "date": "2026-12-24",
@@ -4956,6 +5091,26 @@
       "interactions": 0,
       "avg_watch_s": 9.1
      }
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 167,
+      "reach": 149,
+      "likes": 5,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 16.5
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 9.1
+     }
     }
    }
   },
@@ -5077,6 +5232,26 @@
     },
     "yt_read": "2026-12-29T08:10Z",
     "2026-12-30": {
+     "ig_en": {
+      "views": 236,
+      "reach": 203,
+      "likes": 10,
+      "saves": 4,
+      "shares": 0,
+      "interactions": 14,
+      "avg_watch_s": 15.4
+     },
+     "ig_ml": {
+      "views": 214,
+      "reach": 193,
+      "likes": 6,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 8,
+      "avg_watch_s": 11.7
+     }
+    },
+    "2027-01-01": {
      "ig_en": {
       "views": 236,
       "reach": 203,
@@ -5238,6 +5413,26 @@
       "likes": 103
      },
      "yt_read": "2026-12-30T08:09Z"
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 1226,
+      "reach": 1056,
+      "likes": 54,
+      "saves": 11,
+      "shares": 9,
+      "interactions": 75,
+      "avg_watch_s": 20.3
+     },
+     "ig_ml": {
+      "views": 206,
+      "reach": 188,
+      "likes": 4,
+      "saves": 0,
+      "shares": 2,
+      "interactions": 6,
+      "avg_watch_s": 15.3
+     }
     }
    }
   },
@@ -5366,6 +5561,26 @@
       "likes": 28
      },
      "yt_read": "2026-12-30T08:09Z"
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 1271,
+      "reach": 1129,
+      "likes": 85,
+      "saves": 10,
+      "shares": 14,
+      "interactions": 111,
+      "avg_watch_s": 22.7
+     },
+     "ig_ml": {
+      "views": 12,
+      "reach": 11,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 1,
+      "avg_watch_s": 18.2
+     }
     }
    }
   },
@@ -5467,6 +5682,26 @@
       "likes": 24
      },
      "yt_read": "2026-12-30T08:09Z"
+    },
+    "2027-01-01": {
+     "ig_en": {
+      "views": 245,
+      "reach": 224,
+      "likes": 10,
+      "saves": 2,
+      "shares": 2,
+      "interactions": 15,
+      "avg_watch_s": 13.8
+     },
+     "ig_ml": {
+      "views": 168,
+      "reach": 157,
+      "likes": 8,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 9,
+      "avg_watch_s": 10.9
+     }
     }
    }
   },
@@ -5538,7 +5773,29 @@
    "yt_en_id": "TUWPC0zDIKI",
    "yt_ml_id": "-K79MtWmS8g",
    "yt_en_link": "https://youtube.com/shorts/TUWPC0zDIKI",
-   "yt_ml_link": "https://youtube.com/shorts/-K79MtWmS8g"
+   "yt_ml_link": "https://youtube.com/shorts/-K79MtWmS8g",
+   "metrics": {
+    "2027-01-01": {
+     "ig_en": {
+      "views": 1354,
+      "reach": 1197,
+      "likes": 79,
+      "saves": 38,
+      "shares": 21,
+      "interactions": 143,
+      "avg_watch_s": 20.5
+     },
+     "ig_ml": {
+      "views": 151,
+      "reach": 141,
+      "likes": 4,
+      "saves": 0,
+      "shares": 1,
+      "interactions": 5,
+      "avg_watch_s": 13.3
+     }
+    }
+   }
   },
   {
    "date": "2026-12-31",
@@ -5608,7 +5865,89 @@
    "yt_en_id": "SaAiJvfBBFY",
    "yt_ml_id": "040xiBT2-80",
    "yt_en_link": "https://youtube.com/shorts/SaAiJvfBBFY",
-   "yt_ml_link": "https://youtube.com/shorts/040xiBT2-80"
+   "yt_ml_link": "https://youtube.com/shorts/040xiBT2-80",
+   "metrics": {
+    "2027-01-01": {
+     "ig_en": {
+      "views": 1278,
+      "reach": 1114,
+      "likes": 52,
+      "saves": 11,
+      "shares": 3,
+      "interactions": 66,
+      "avg_watch_s": 24.1
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "type": "hadith (told as its story)",
+   "format": "world",
+   "topic": "The man who sent a thousand gold coins across the sea in a piece of wood: 'Allah is enough as a witness and a guarantor' (Sahih al-Bukhari 2291)",
+   "source": "Opened today: sunnah.com/bukhari:2291 (Sahih al-Bukhari 2291, Abu Huraira; Book 39 Kafalah, in-book Hadith 2; USC-MSA 3/37/488: loan of 1000 dinars, 'Allah is sufficient as a witness / surety', set term, no boat, hollowed wood with the money and a letter, sealed, prayer, kept looking for a boat, lender looking for a ship takes the wood for fire, saws it, finds money and letter, second 1000 dinars, 'Allah has delivered on your behalf the money you sent in the piece of wood'); dorar.net/hadith/sharh/9699 (Bukhari 2291: mu'allaq here, connected elsewhere, takhrij 2063) and dorar.net/hadith/sharh/67125 (Ahmad 8587, isnad sahih, Ahmad Shakir); hadeethenc.com/ar/browse/hadith/8318 (sahih; zajjaja = closed and levelled the opening; the second thousand went back with the borrower). Malayalam text: our own rendering of the Arabic.",
+   "hook": "A man threw a thousand gold coins into the sea, on purpose.",
+   "hook_style": "contradiction, answer held",
+   "voices": "EN Kokoro af_heart; ML ml-IN Orus",
+   "len_s": {
+    "en": 80.6,
+    "ml": 87.0
+   },
+   "motion": "story wood.js: open sea with breaking foam, sailing ship, jetty, hollow log with coins, letter and lid, saw, chisel and mallet, splash; over-the-shoulder talking shots",
+   "caption_en": "A man threw a thousand gold coins into the sea, on purpose. 🌊\n\nThe Prophet ﷺ told us about two men from the Children of Israel. One asked the other for a loan of a thousand gold coins. He had no witness and no guarantor to offer, so he said: Allah is enough as a witness, and Allah is enough as a guarantor. And the lender accepted.\n\nWhen the day to pay came near, he was across the sea and there was no ship. So he put the money and a letter inside a piece of wood, closed it, prayed, and gave it to the sea. Then he kept looking for a ship.\n\nThe lender took that wood home for his fire. He cut it open, and found his money and the letter. And when the borrower arrived with another thousand, the lender told him:\n\nفَإِنَّ اللَّهَ قَدْ أَدَّى عَنْكَ الَّذِي بَعَثْتَ فِي الْخَشَبَةِ\n\n“Allah has delivered on your behalf the money you sent in the piece of wood.”\n\nHe did all he could, and left the rest to Allah.\n\nSource: Sahih al-Bukhari 2291, narrated by Abu Huraira, may Allah be pleased with him\n\nSend this to someone who did all they could, and is still waiting.\n\n#islamicreminder #hadith #sunnah #tawakkul #islamicstories #trustallah",
+   "caption_ml": "ഒരാൾ ആയിരം സ്വർണ്ണനാണയങ്ങൾ കടലിലേക്കെറിഞ്ഞു. അറിഞ്ഞുകൊണ്ട് തന്നെ. 🌊\n\nബനൂ ഇസ്റാഈലിലെ രണ്ട് പേരുടെ സംഭവമാണ് നബി ﷺ നമുക്ക് പറഞ്ഞുതന്നത്. ഒരാൾ മറ്റൊരാളോട് ആയിരം സ്വർണ്ണനാണയം കടം ചോദിച്ചു. സാക്ഷിയും ജാമ്യക്കാരനും വേണമെന്ന് പറഞ്ഞപ്പോൾ അയാൾ പറഞ്ഞു: സാക്ഷിയായി അല്ലാഹു മതി, ജാമ്യക്കാരനായും അല്ലാഹു മതി. പണമുടമ അത് സമ്മതിച്ചു.\n\nതിരിച്ചുകൊടുക്കേണ്ട സമയമായപ്പോൾ അയാൾ കടലിനക്കരെയായിരുന്നു. കപ്പലൊന്നും കിട്ടിയില്ല. പണവും ഒരു കത്തും ഒരു മരക്കഷണത്തിനുള്ളിലാക്കി അടച്ച്, അല്ലാഹുവിനോട് പറഞ്ഞ്, അത് കടലിലിട്ടു. പിന്നെയും കപ്പൽ തിരഞ്ഞുകൊണ്ടിരുന്നു.\n\nവിറകിനായി ആ മരം വീട്ടിലേക്കെടുത്തത് പണമുടമ തന്നെ! മുറിച്ചപ്പോൾ പണവും കത്തും കിട്ടി. പിന്നീട് വേറെ ആയിരവുമായി കടക്കാരൻ വന്നപ്പോൾ പണമുടമ പറഞ്ഞു:\n\nفَإِنَّ اللَّهَ قَدْ أَدَّى عَنْكَ الَّذِي بَعَثْتَ فِي الْخَشَبَةِ\n\n“നീ മരത്തിൽ അയച്ചത് അല്ലാഹു നിനക്കുവേണ്ടി എത്തിച്ചുതന്നിരിക്കുന്നു.”\n\nതന്നാലാവുന്നത് ചെയ്യുക. ബാക്കി അല്ലാഹുവിനെ ഏൽപ്പിക്കുക.\n\nഅവലംബം: സ്വഹീഹുൽ ബുഖാരി 2291 (അബൂഹുറൈറ (റ) നിവേദനം)\n\nഎല്ലാം ചെയ്തിട്ടും കാത്തിരിക്കുന്ന ഒരാൾക്ക് ഇത് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #tawakkul #islamicstories",
+   "yt_en_title": "He Threw 1,000 Gold Coins Into the Sea, On Purpose #Shorts",
+   "yt_ml_title": "ആയിരം സ്വർണ്ണനാണയം കടലിലേക്കെറിഞ്ഞ മനുഷ്യൻ | Malayalam #Shorts",
+   "yt_en_description": "A man threw a thousand gold coins into the sea, on purpose. 🌊\n\nThe Prophet ﷺ told us about two men from the Children of Israel. One asked the other for a loan of a thousand gold coins. He had no witness and no guarantor to offer, so he said: Allah is enough as a witness, and Allah is enough as a guarantor. And the lender accepted.\n\nWhen the day to pay came near, he was across the sea and there was no ship. So he put the money and a letter inside a piece of wood, closed it, prayed, and gave it to the sea. Then he kept looking for a ship.\n\nThe lender took that wood home for his fire. He cut it open, and found his money and the letter. And when the borrower arrived with another thousand, the lender told him:\n\nفَإِنَّ اللَّهَ قَدْ أَدَّى عَنْكَ الَّذِي بَعَثْتَ فِي الْخَشَبَةِ\n\n“Allah has delivered on your behalf the money you sent in the piece of wood.”\n\nHe did all he could, and left the rest to Allah.\n\nSource: Sahih al-Bukhari 2291, narrated by Abu Huraira, may Allah be pleased with him\n\nSend this to someone who did all they could, and is still waiting.\n\n#islamicreminder #hadith #sunnah #tawakkul #islamicstories #trustallah\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "ഒരാൾ ആയിരം സ്വർണ്ണനാണയങ്ങൾ കടലിലേക്കെറിഞ്ഞു. അറിഞ്ഞുകൊണ്ട് തന്നെ. 🌊\n\nബനൂ ഇസ്റാഈലിലെ രണ്ട് പേരുടെ സംഭവമാണ് നബി ﷺ നമുക്ക് പറഞ്ഞുതന്നത്. ഒരാൾ മറ്റൊരാളോട് ആയിരം സ്വർണ്ണനാണയം കടം ചോദിച്ചു. സാക്ഷിയും ജാമ്യക്കാരനും വേണമെന്ന് പറഞ്ഞപ്പോൾ അയാൾ പറഞ്ഞു: സാക്ഷിയായി അല്ലാഹു മതി, ജാമ്യക്കാരനായും അല്ലാഹു മതി. പണമുടമ അത് സമ്മതിച്ചു.\n\nതിരിച്ചുകൊടുക്കേണ്ട സമയമായപ്പോൾ അയാൾ കടലിനക്കരെയായിരുന്നു. കപ്പലൊന്നും കിട്ടിയില്ല. പണവും ഒരു കത്തും ഒരു മരക്കഷണത്തിനുള്ളിലാക്കി അടച്ച്, അല്ലാഹുവിനോട് പറഞ്ഞ്, അത് കടലിലിട്ടു. പിന്നെയും കപ്പൽ തിരഞ്ഞുകൊണ്ടിരുന്നു.\n\nവിറകിനായി ആ മരം വീട്ടിലേക്കെടുത്തത് പണമുടമ തന്നെ! മുറിച്ചപ്പോൾ പണവും കത്തും കിട്ടി. പിന്നീട് വേറെ ആയിരവുമായി കടക്കാരൻ വന്നപ്പോൾ പണമുടമ പറഞ്ഞു:\n\nفَإِنَّ اللَّهَ قَدْ أَدَّى عَنْكَ الَّذِي بَعَثْتَ فِي الْخَشَبَةِ\n\n“നീ മരത്തിൽ അയച്ചത് അല്ലാഹു നിനക്കുവേണ്ടി എത്തിച്ചുതന്നിരിക്കുന്നു.”\n\nതന്നാലാവുന്നത് ചെയ്യുക. ബാക്കി അല്ലാഹുവിനെ ഏൽപ്പിക്കുക.\n\nഅവലംബം: സ്വഹീഹുൽ ബുഖാരി 2291 (അബൂഹുറൈറ (റ) നിവേദനം)\n\nഎല്ലാം ചെയ്തിട്ടും കാത്തിരിക്കുന്ന ഒരാൾക്ക് ഇത് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #tawakkul #islamicstories\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "islam",
+    "hadith",
+    "sahih bukhari",
+    "tawakkul",
+    "trust in allah",
+    "islamic stories",
+    "islamic reminder",
+    "shorts"
+   ],
+   "yt_ml_tags": [
+    "islam",
+    "malayalam",
+    "islamic malayalam",
+    "hadith malayalam",
+    "tawakkul",
+    "islamic stories",
+    "shorts"
+   ],
+   "status": "rendered, waiting for 08:05Z",
+   "review": {
+    "worked": [
+     "the log of gold is on screen in the first second, so the hook is seen and not only heard",
+     "two men, one colour each, told in order after the hook",
+     "over-the-shoulder shots keep the listener in the picture while the other man talks",
+     "every step of the plan is shown: hole, gold, letter, lid, prayer, throw"
+    ],
+    "weak": [
+     "seated men still have a headcloth under the logo in the close shots from above (making the hole, opening the wood)",
+     "the golden sky over the sea looks plain and grey at the top",
+     "log and lid stay a little toy-like; the bark ridges are too soft",
+     "in the talking scene five shots share one wall"
+    ],
+    "fixed_today": [
+     "listener off screen in long talking shots",
+     "hard line where water meets the land (new S.sea with foam)",
+     "hands now hold the tool, the bag, the letter and the log"
+    ]
+   }
   }
  ],
  "learnings": [
@@ -5819,6 +6158,10 @@
   {
    "date": "2026-12-31",
    "note": "Aban reel (30 Dec) after ~20 h: EN 1341 views / 1186 reach, 20.7 s avg watch = 28 % of 74.5 s, 38 saves (the most of the window; next 10), 21 shares (most of the window), 142 interactions. The river reel sits at 243 / 223, garden 1268 / 1127, lamp 1225 / 1054. So the three little-known stories of ordinary people all passed 1000 reach and the one well-known story did not: four readings now point the same way. The jump in saves fits a dua people want to keep. ML Aban 150 / 139, 13.5 s, 1 share; ML is shown again (150-215) but does not follow EN up. YouTube Data API over quota until 08:00Z. Apply today: keep look, voice, sound, slot and the contradiction hook with a held answer; change ONE thing, the person in the call to action: a woman who carries a lot and tells no one. UPDATE 08:07Z YouTube: Aban after 24 h EN 1957 views / 186 likes, the best EN Short since the new look (river 286, garden 356, lamp 11), and ML 1946 / 51 (river 1297, garden 1459, lamp 3569). A dua told as a story did well on both platforms at once: come back to that form when the rotation allows."
+  },
+  {
+   "date": "2027-01-01",
+   "note": "Khawla reel (31 Dec) after ~20 h: EN 1278 views / 1114 reach, 24.1 s avg watch = 31 % of 77.7 s (the longest and highest share of the new look so far), 11 saves but only 3 shares (Aban 21, garden 14). Fourth little-known story of ordinary people above 1000 reach. People watched longer but sent it on less: the call to action pointed at one narrow person (a woman who carries so much). ML Khawla reads 0 views / 0 reach after ~20 h: Instagram has not shown it at all (ML shown on 26, 27, 29, 30 Dec, not on 28 and 31 Dec); no pattern found. Apply today: keep look, voice, sound, slot, contradiction hook with a held answer; change ONE thing, a wider person in the call to action: anyone who did all they could and is still waiting."
   }
  ]
 }

@@ -63,7 +63,14 @@ Second worked example: `engine/stories/garden.js`, scripts `scripts/2026-12-28-{
 - **Solved:** straight town corridor with streaky far ground (houses placed along a curve); headwear touching the logo.
 - **Accuracy trap:** shortening a hook can change its meaning ("even those in the room did not hear" is wrong, only Aisha did not). Re-check every shortened line against the source, in both languages.
 - **Malayalam length:** the voice runs ~1.85 words/s; about 150 words = 86 s. Shorten the text, retakes hardly change it.
-- **Still weak, improve next:** hands at the chest look like an open palm; the listener is off screen in long talking shots; the man with a staff does not really grip it; hard line where water meets the bank.
+
+### Wood reel, 2027-01-01 (a hadith told as its story; sixth worked example: `engine/stories/wood.js`)
+- **Topic choice:** Khawla also passed 1000 reach with the longest watch time so far (31 %), but few shares: make the person in the last line wider ("someone who did all they could, and is still waiting").
+- **New in world.js:** `S.sea` (open sea towards +z with breaking foam; ground height `S.beach(x, z)`, plane at y -.3), `S.ship`, `S.jetty`, `S.log` (hollow, `userData.set({coins, letter, plug, dig})`), `S.logHalf`, `S.coins`, `S.letter`, `S.purse`, `S.saw`, `S.chisel`, `S.mallet`, `S.splash`, `S.barkTube`. In wood.js: `front(thing, person, ahead, up)` puts a thing in a person's hands.
+- **Solved:** listener off screen (`talkB` / `talkL`: speaker at the back facing us, listener in front with his back to us, each man always on his own side of the picture); hard water line (foam).
+- **Traps:** the line before a card loses ~1.3 s unless it shares the card's `bg`: split "The lender said:" into its own line on that `bg`; a person's head goes at 77 % height or lower under a card, or it sits behind the caption; backlit sea shots need `light('golden', 10, {fill: 1.5})`; a beard seen from behind looks like a grey patch, film a walking man from the front side; no `belt` on people who sit.
+- `render2.py` needs one more run when the time limit cuts off the encode (all frames there, no `wrote`).
+- **Still weak, improve next:** headwear under the logo in close shots from above; five talking shots in front of the same wall; plain sky over the sea; the man with a staff does not really grip it.
 
 Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
 
