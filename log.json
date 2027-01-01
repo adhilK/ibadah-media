@@ -3383,6 +3383,15 @@
       "shares": 0,
       "interactions": 6,
       "avg_watch_s": 8.9
+     },
+     "yt_en": {
+      "views": 754,
+      "likes": 41
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1044,
+      "likes": 13
      }
     }
    },
@@ -3654,6 +3663,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 22.4
+     },
+     "yt_en": {
+      "views": 73,
+      "likes": 3
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1363,
+      "likes": 50
      }
     }
    },
@@ -3925,6 +3943,15 @@
       "shares": 0,
       "interactions": 7,
       "avg_watch_s": 5.1
+     },
+     "yt_en": {
+      "views": 435,
+      "likes": 34
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1038,
+      "likes": 25
      }
     }
    },
@@ -4196,6 +4223,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 9.3
+     },
+     "yt_en": {
+      "views": 551,
+      "likes": 59
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1115,
+      "likes": 27
      }
     }
    },
@@ -4493,7 +4529,12 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 8.0
-     }
+     },
+     "yt_ml": {
+      "views": 7,
+      "likes": 2
+     },
+     "yt_read": "2027-01-01T08:08Z"
     }
    }
   },
@@ -4731,6 +4772,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 2.0
+     },
+     "yt_en": {
+      "views": 13,
+      "likes": 2
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 717,
+      "likes": 21
      }
     }
    }
@@ -4878,6 +4928,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 7.3
+     },
+     "yt_en": {
+      "views": 300,
+      "likes": 26
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 662,
+      "likes": 39
      }
     }
    }
@@ -5110,6 +5169,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 9.1
+     },
+     "yt_en": {
+      "views": 198,
+      "likes": 11
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1444,
+      "likes": 23
      }
     }
    }
@@ -5269,6 +5337,15 @@
       "shares": 1,
       "interactions": 8,
       "avg_watch_s": 11.7
+     },
+     "yt_en": {
+      "views": 43,
+      "likes": 3
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1055,
+      "likes": 42
      }
     }
    }
@@ -5432,6 +5509,15 @@
       "shares": 2,
       "interactions": 6,
       "avg_watch_s": 15.3
+     },
+     "yt_en": {
+      "views": 12,
+      "likes": 1
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 3590,
+      "likes": 107
      }
     }
    }
@@ -5580,6 +5666,15 @@
       "shares": 0,
       "interactions": 1,
       "avg_watch_s": 18.2
+     },
+     "yt_en": {
+      "views": 359,
+      "likes": 22
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1474,
+      "likes": 32
      }
     }
    }
@@ -5701,6 +5796,15 @@
       "shares": 0,
       "interactions": 9,
       "avg_watch_s": 10.9
+     },
+     "yt_en": {
+      "views": 297,
+      "likes": 20
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1315,
+      "likes": 26
      }
     }
    }
@@ -5793,6 +5897,15 @@
       "shares": 1,
       "interactions": 5,
       "avg_watch_s": 13.3
+     },
+     "yt_en": {
+      "views": 2277,
+      "likes": 261
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 2412,
+      "likes": 75
      }
     }
    }
@@ -5885,6 +5998,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 0
+     },
+     "yt_en": {
+      "views": 55,
+      "likes": 4
+     },
+     "yt_read": "2027-01-01T08:08Z",
+     "yt_ml": {
+      "views": 1114,
+      "likes": 24
      }
     }
    }
@@ -5928,7 +6050,7 @@
     "islamic stories",
     "shorts"
    ],
-   "status": "rendered, waiting for 08:05Z",
+   "status": "published 08:05Z",
    "review": {
     "worked": [
      "the log of gold is on screen in the first second, so the hook is seen and not only heard",
@@ -5947,7 +6069,17 @@
      "hard line where water meets the land (new S.sea with foam)",
      "hands now hold the tool, the bag, the letter and the log"
     ]
-   }
+   },
+   "en_media_id": "18664254982040706",
+   "en_url": "https://www.instagram.com/reel/DhpU-YoNwXX/",
+   "posted_utc_en": "2027-01-01T08:05:02Z",
+   "ml_media_id": "18075959717507916",
+   "ml_url": "https://www.instagram.com/reel/DhpU-Z_hVzs/",
+   "posted_utc_ml": "2027-01-01T08:05:02Z",
+   "yt_en_id": "_8R3UR2d-GY",
+   "yt_ml_id": "G_upjbmmsXE",
+   "yt_en_link": "https://youtube.com/shorts/_8R3UR2d-GY",
+   "yt_ml_link": "https://youtube.com/shorts/G_upjbmmsXE"
   }
  ],
  "learnings": [
@@ -6161,7 +6293,7 @@
   },
   {
    "date": "2027-01-01",
-   "note": "Khawla reel (31 Dec) after ~20 h: EN 1278 views / 1114 reach, 24.1 s avg watch = 31 % of 77.7 s (the longest and highest share of the new look so far), 11 saves but only 3 shares (Aban 21, garden 14). Fourth little-known story of ordinary people above 1000 reach. People watched longer but sent it on less: the call to action pointed at one narrow person (a woman who carries so much). ML Khawla reads 0 views / 0 reach after ~20 h: Instagram has not shown it at all (ML shown on 26, 27, 29, 30 Dec, not on 28 and 31 Dec); no pattern found. Apply today: keep look, voice, sound, slot, contradiction hook with a held answer; change ONE thing, a wider person in the call to action: anyone who did all they could and is still waiting."
+   "note": "Khawla reel (31 Dec) after ~20 h: EN 1278 views / 1114 reach, 24.1 s avg watch = 31 % of 77.7 s (the longest and highest share of the new look so far), 11 saves but only 3 shares (Aban 21, garden 14). Fourth little-known story of ordinary people above 1000 reach. People watched longer but sent it on less: the call to action pointed at one narrow person (a woman who carries so much). ML Khawla reads 0 views / 0 reach after ~20 h: Instagram has not shown it at all (ML shown on 26, 27, 29, 30 Dec, not on 28 and 31 Dec); no pattern found. Apply today: keep look, voice, sound, slot, contradiction hook with a held answer; change ONE thing, a wider person in the call to action: anyone who did all they could and is still waiting. UPDATE 08:08Z YouTube: Khawla after 24 h EN only 55 views / 4 likes, ML 1114 / 24 (usual ML range). Aban has grown to EN 2277 / 261 and ML 2412 / 75: still the best EN Short of the new look. EN Shorts swing a lot (11-2277) while Instagram EN is steady above 1000, so do not judge a topic by its EN Short."
   }
  ]
 }
