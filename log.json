@@ -5022,6 +5022,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 7.3
+     },
+     "yt_en": {
+      "views": 301,
+      "likes": 26
+     },
+     "yt_read": "2027-01-02T08:08Z",
+     "yt_ml": {
+      "views": 663,
+      "likes": 39
      }
     }
    }
@@ -5283,6 +5292,15 @@
       "shares": 0,
       "interactions": 0,
       "avg_watch_s": 9.1
+     },
+     "yt_en": {
+      "views": 198,
+      "likes": 11
+     },
+     "yt_read": "2027-01-02T08:08Z",
+     "yt_ml": {
+      "views": 1444,
+      "likes": 23
      }
     }
    }
@@ -5471,6 +5489,15 @@
       "shares": 1,
       "interactions": 8,
       "avg_watch_s": 11.7
+     },
+     "yt_en": {
+      "views": 43,
+      "likes": 3
+     },
+     "yt_read": "2027-01-02T08:08Z",
+     "yt_ml": {
+      "views": 1055,
+      "likes": 42
      }
     }
    }
@@ -5665,12 +5692,12 @@
       "avg_watch_s": 15.3
      },
      "yt_en": {
-      "views": 12,
+      "views": 13,
       "likes": 1
      },
-     "yt_read": "2027-01-02T03:46Z",
+     "yt_read": "2027-01-02T08:08Z",
      "yt_ml": {
-      "views": 3590,
+      "views": 3591,
       "likes": 107
      }
     }
@@ -5854,7 +5881,7 @@
       "views": 359,
       "likes": 22
      },
-     "yt_read": "2027-01-02T03:46Z",
+     "yt_read": "2027-01-02T08:08Z",
      "yt_ml": {
       "views": 1475,
       "likes": 32
@@ -6010,12 +6037,12 @@
       "avg_watch_s": 10.9
      },
      "yt_en": {
-      "views": 297,
+      "views": 298,
       "likes": 20
      },
-     "yt_read": "2027-01-02T03:46Z",
+     "yt_read": "2027-01-02T08:08Z",
      "yt_ml": {
-      "views": 1318,
+      "views": 1319,
       "likes": 27
      }
     }
@@ -6140,12 +6167,12 @@
       "avg_watch_s": 13.3
      },
      "yt_en": {
-      "views": 2377,
+      "views": 2378,
       "likes": 282
      },
-     "yt_read": "2027-01-02T03:46Z",
+     "yt_read": "2027-01-02T08:08Z",
      "yt_ml": {
-      "views": 2482,
+      "views": 2495,
       "likes": 84
      }
     }
@@ -6270,12 +6297,12 @@
       "avg_watch_s": 0.0
      },
      "yt_en": {
-      "views": 75,
-      "likes": 6
+      "views": 76,
+      "likes": 8
      },
-     "yt_read": "2027-01-02T03:46Z",
+     "yt_read": "2027-01-02T08:08Z",
      "yt_ml": {
-      "views": 1196,
+      "views": 1199,
       "likes": 29
      }
     }
@@ -6371,13 +6398,13 @@
       "avg_watch_s": 21.6
      },
      "yt_en": {
-      "views": 416,
-      "likes": 23
+      "views": 437,
+      "likes": 27
      },
-     "yt_read": "2027-01-02T03:46Z",
+     "yt_read": "2027-01-02T08:08Z",
      "yt_ml": {
-      "views": 1191,
-      "likes": 28
+      "views": 1199,
+      "likes": 30
      }
     }
    }
@@ -6421,7 +6448,7 @@
     "islamic stories",
     "shorts"
    ],
-   "status": "rendered, to publish 08:05Z",
+   "status": "published 08:04Z",
    "review": {
     "worked": [
      "two women, one colour each from the first frame to the last; the child wears his real mother's colour as a quiet clue",
@@ -6440,7 +6467,17 @@
      "talking shots in front of the same wall",
      "plain sky (clouds over the valley)"
     ]
-   }
+   },
+   "en_media_id": "18142593176506230",
+   "en_url": "https://www.instagram.com/reel/Dhr57LkMWXp/",
+   "posted_utc_en": "2027-01-02T08:04:40Z",
+   "ml_media_id": "17963743173017880",
+   "ml_url": "https://www.instagram.com/reel/Dhr5_7vhmRR/",
+   "posted_utc_ml": "2027-01-02T08:05:40Z",
+   "yt_en_id": "B7tR_icXUuI",
+   "yt_ml_id": "Y2lCLkUmg2I",
+   "yt_en_link": "https://youtube.com/shorts/B7tR_icXUuI",
+   "yt_ml_link": "https://youtube.com/shorts/Y2lCLkUmg2I"
   }
  ],
  "learnings": [
@@ -6658,7 +6695,7 @@
   },
   {
    "date": "2027-01-02",
-   "note": "Wood reel (1 Jan) after ~20 h: EN only 137 views / 122 reach, although the few viewers watched 21.5 s = 27 % of 80.6 s (Khawla 31 %, Aban 28 %, garden 30 %, lamp 27 %). First little-known story of ordinary people that Instagram EN did not show: 4 of 5 passed 1000. Watch time was normal, so the film itself did not lose people; what differs is a hook about money instead of a person in danger, and the day (1 January, a Friday). One reading cannot separate the two. ML wood 206 / 191, 21.6 s, the best-watched ML reel that was really shown. YouTube: wood EN 416 / 23, ML 1191 / 28 after ~20 h; Aban still grows (EN 2377 / 282, ML 2482 / 84). Apply today: keep look, voice, sound, slot, little-known story and contradiction hook; change ONE thing, the stake in the hook: a child's life and a mother instead of money. Call to action: a mother."
+   "note": "Wood reel (1 Jan) after ~20 h: EN only 137 views / 122 reach, although the few viewers watched 21.5 s = 27 % of 80.6 s (Khawla 31 %, Aban 28 %, garden 30 %, lamp 27 %). First little-known story of ordinary people that Instagram EN did not show: 4 of 5 passed 1000. Watch time was normal, so the film itself did not lose people; what differs is a hook about money instead of a person in danger, and the day (1 January, a Friday). One reading cannot separate the two. ML wood 206 / 191, 21.6 s, the best-watched ML reel that was really shown. YouTube: wood EN 416 / 23, ML 1191 / 28 after ~20 h; Aban still grows (EN 2377 / 282, ML 2482 / 84). Apply today: keep look, voice, sound, slot, little-known story and contradiction hook; change ONE thing, the stake in the hook: a child's life and a mother instead of money. Call to action: a mother. UPDATE 08:08Z YouTube after 24 h: wood EN 437 / 27 (better than Khawla 76 and garden 359), ML 1199 / 30 (usual ML range); Aban EN 2378 / 282, ML 2495 / 84."
   }
  ]
 }
