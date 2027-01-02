@@ -3673,6 +3673,31 @@
       "views": 1363,
       "likes": 50
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 318,
+      "reach": 273,
+      "likes": 13,
+      "saves": 3,
+      "shares": 0,
+      "interactions": 16,
+      "avg_watch_s": 8.4
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 22.4
+     },
+     "yt_ml": {
+      "views": 1363,
+      "likes": 50
+     },
+     "yt_read": "2027-01-02T03:46Z"
     }
    },
    "metrics_history": [
@@ -3953,6 +3978,26 @@
       "views": 1038,
       "likes": 25
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 147,
+      "reach": 130,
+      "likes": 4,
+      "saves": 2,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 8.7
+     },
+     "ig_ml": {
+      "views": 155,
+      "reach": 145,
+      "likes": 6,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 7,
+      "avg_watch_s": 5.1
+     }
     }
    },
    "metrics_history": [
@@ -4232,6 +4277,26 @@
      "yt_ml": {
       "views": 1115,
       "likes": 27
+     }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 339,
+      "reach": 303,
+      "likes": 19,
+      "saves": 2,
+      "shares": 9,
+      "interactions": 31,
+      "avg_watch_s": 6.9
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 9.3
      }
     }
    },
@@ -4938,6 +5003,26 @@
       "views": 662,
       "likes": 39
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 134,
+      "reach": 115,
+      "likes": 3,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 4,
+      "avg_watch_s": 7.3
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 7.3
+     }
     }
    }
   },
@@ -5179,6 +5264,26 @@
       "views": 1444,
       "likes": 23
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 167,
+      "reach": 149,
+      "likes": 5,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 6,
+      "avg_watch_s": 16.5
+     },
+     "ig_ml": {
+      "views": 5,
+      "reach": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 9.1
+     }
     }
    }
   },
@@ -5346,6 +5451,26 @@
      "yt_ml": {
       "views": 1055,
       "likes": 42
+     }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 236,
+      "reach": 203,
+      "likes": 10,
+      "saves": 4,
+      "shares": 0,
+      "interactions": 14,
+      "avg_watch_s": 15.4
+     },
+     "ig_ml": {
+      "views": 214,
+      "reach": 193,
+      "likes": 6,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 8,
+      "avg_watch_s": 11.7
      }
     }
    }
@@ -5519,6 +5644,35 @@
       "views": 3590,
       "likes": 107
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 1226,
+      "reach": 1056,
+      "likes": 54,
+      "saves": 11,
+      "shares": 9,
+      "interactions": 75,
+      "avg_watch_s": 20.3
+     },
+     "ig_ml": {
+      "views": 206,
+      "reach": 188,
+      "likes": 4,
+      "saves": 0,
+      "shares": 2,
+      "interactions": 6,
+      "avg_watch_s": 15.3
+     },
+     "yt_en": {
+      "views": 12,
+      "likes": 1
+     },
+     "yt_read": "2027-01-02T03:46Z",
+     "yt_ml": {
+      "views": 3590,
+      "likes": 107
+     }
     }
    }
   },
@@ -5676,6 +5830,35 @@
       "views": 1474,
       "likes": 32
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 1273,
+      "reach": 1129,
+      "likes": 85,
+      "saves": 10,
+      "shares": 14,
+      "interactions": 111,
+      "avg_watch_s": 22.7
+     },
+     "ig_ml": {
+      "views": 12,
+      "reach": 11,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 1,
+      "avg_watch_s": 18.2
+     },
+     "yt_en": {
+      "views": 359,
+      "likes": 22
+     },
+     "yt_read": "2027-01-02T03:46Z",
+     "yt_ml": {
+      "views": 1475,
+      "likes": 32
+     }
     }
    }
   },
@@ -5806,6 +5989,35 @@
       "views": 1315,
       "likes": 26
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 245,
+      "reach": 224,
+      "likes": 10,
+      "saves": 2,
+      "shares": 2,
+      "interactions": 15,
+      "avg_watch_s": 13.8
+     },
+     "ig_ml": {
+      "views": 168,
+      "reach": 157,
+      "likes": 8,
+      "saves": 1,
+      "shares": 0,
+      "interactions": 9,
+      "avg_watch_s": 10.9
+     },
+     "yt_en": {
+      "views": 297,
+      "likes": 20
+     },
+     "yt_read": "2027-01-02T03:46Z",
+     "yt_ml": {
+      "views": 1318,
+      "likes": 27
+     }
     }
    }
   },
@@ -5906,6 +6118,35 @@
      "yt_ml": {
       "views": 2412,
       "likes": 75
+     }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 1358,
+      "reach": 1201,
+      "likes": 80,
+      "saves": 38,
+      "shares": 21,
+      "interactions": 144,
+      "avg_watch_s": 20.5
+     },
+     "ig_ml": {
+      "views": 151,
+      "reach": 141,
+      "likes": 4,
+      "saves": 0,
+      "shares": 1,
+      "interactions": 5,
+      "avg_watch_s": 13.3
+     },
+     "yt_en": {
+      "views": 2377,
+      "likes": 282
+     },
+     "yt_read": "2027-01-02T03:46Z",
+     "yt_ml": {
+      "views": 2482,
+      "likes": 84
      }
     }
    }
@@ -6008,6 +6249,35 @@
       "views": 1114,
       "likes": 24
      }
+    },
+    "2027-01-02": {
+     "ig_en": {
+      "views": 1280,
+      "reach": 1117,
+      "likes": 52,
+      "saves": 11,
+      "shares": 3,
+      "interactions": 66,
+      "avg_watch_s": 24.1
+     },
+     "ig_ml": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 0,
+      "avg_watch_s": 0.0
+     },
+     "yt_en": {
+      "views": 75,
+      "likes": 6
+     },
+     "yt_read": "2027-01-02T03:46Z",
+     "yt_ml": {
+      "views": 1196,
+      "likes": 29
+     }
     }
    }
   },
@@ -6079,7 +6349,98 @@
    "yt_en_id": "_8R3UR2d-GY",
    "yt_ml_id": "G_upjbmmsXE",
    "yt_en_link": "https://youtube.com/shorts/_8R3UR2d-GY",
-   "yt_ml_link": "https://youtube.com/shorts/G_upjbmmsXE"
+   "yt_ml_link": "https://youtube.com/shorts/G_upjbmmsXE",
+   "metrics": {
+    "2027-01-02": {
+     "ig_en": {
+      "views": 137,
+      "reach": 122,
+      "likes": 9,
+      "saves": 2,
+      "shares": 1,
+      "interactions": 12,
+      "avg_watch_s": 21.5
+     },
+     "ig_ml": {
+      "views": 206,
+      "reach": 191,
+      "likes": 10,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 13,
+      "avg_watch_s": 21.6
+     },
+     "yt_en": {
+      "views": 416,
+      "likes": 23
+     },
+     "yt_read": "2027-01-02T03:46Z",
+     "yt_ml": {
+      "views": 1191,
+      "likes": 28
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "type": "prophet_story (told through two ordinary women)",
+   "format": "world",
+   "topic": "The two mothers and the one child left: Dawud's ruling, Sulayman's test, 'Do not do it, may Allah have mercy on you, he is her son' (Sahih al-Bukhari 6769), and 'Allah is more merciful to His servants than she is to her child' (Sahih al-Bukhari 5999)",
+   "source": "Opened today: sunnah.com/bukhari:6769 (Book 85 Hadith 45; USC-MSA 8/80/760; Abu Huraira), sunnah.com/muslim:1720a, sunnah.com/nasai:5402 (sahih, Darussalam), dorar.net/h/m50fzXJU (sahih), dorar.net/hadith/sharh/150311 (Bukhari 3427, sahih: Dawud ruled for the elder because the child was in her hands and the other had no proof; Sulayman wanted to test them, not to cut; she said 'he is her son' out of compassion), hadeethenc.com/ar/browse/hadith/3120 (agreed upon); sunnah.com/bukhari:5999 (Book 78 Hadith 30, Umar) and dorar.net/h/maAu8HJo (sahih). Hadith translations: our own rendering of the Arabic, checked against sunnah.com.",
+   "hook": "A mother said that her own son belonged to another woman.",
+   "hook_style": "contradiction, a child's life at stake",
+   "voices": "EN Kokoro af_heart; ML ml-IN Orus",
+   "len_s": {
+    "en": 69.0,
+    "ml": 85.2
+   },
+   "motion": "story twomothers.js: green valley, running wolf, cradle baskets, swaddled babies, stone gate with studded doors and columns, courtyard, knife on a tray; light falls at the knife and returns at the reunion",
+   "caption_en": "A mother said that her own son belonged to another woman. She said it to save his life. 🤍\n\nThe Prophet ﷺ told us about two women, each with her little son. A wolf came and took one of the boys. Each woman said that the child who was left was hers, so they went to the Prophet Dawud, peace be upon him. The child was with the older woman and the younger one had no proof, so he gave him to the older woman.\n\nThen they told his son Sulayman, peace be upon him. He said: Bring me a knife, I will cut him in two between you. He never meant to do it. It was a test. And the younger woman said:\n\nلَا تَفْعَلْ يَرْحَمُكَ اللَّهُ، هُوَ ابْنُهَا\n\n“Do not do it, may Allah have mercy on you. He is her son.”\n\nNow he knew who the real mother was, and he gave the child to her.\n\nAnd once, seeing a mother hold a child close, the Prophet ﷺ said:\n\nلَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا\n\n“Allah is more merciful to His servants than she is to her child.”\n\nSources: Sahih al-Bukhari 6769 and 5999; explanation: Dorar hadith encyclopedia. The prophets are not shown in this film.\n\nSend this to a mother who would give up anything for her child.\n\n#islamicreminder #hadith #sunnah #motherslove #islamicstories #mercyofallah",
+   "caption_ml": "സ്വന്തം മകനെ നോക്കി ഒരു ഉമ്മ പറഞ്ഞു: ഇവൻ അവളുടെ മകനാണ്. അവന്റെ ജീവൻ രക്ഷിക്കാൻ. 🤍\n\nരണ്ട് സ്ത്രീകളുടെ സംഭവമാണ് നബി ﷺ നമുക്ക് പറഞ്ഞുതന്നത്. ഒരു ചെന്നായ വന്ന് ഒരാളുടെ മകനെ കൊണ്ടുപോയി. ബാക്കിയായ കുഞ്ഞ് തന്റേതാണെന്ന് രണ്ടുപേരും പറഞ്ഞു. അവർ ദാവൂദ് നബി (അ) യുടെ അടുത്തെത്തി. കുഞ്ഞ് മൂത്ത സ്ത്രീയുടെ കയ്യിലായിരുന്നു, ഇളയ സ്ത്രീക്ക് തെളിവുണ്ടായിരുന്നില്ല. അതുകൊണ്ട് കുഞ്ഞിനെ മൂത്ത സ്ത്രീക്ക് നൽകി.\n\nപിന്നെ അവർ മകൻ സുലൈമാൻ നബി (അ) യോട് കാര്യം പറഞ്ഞു. അദ്ദേഹം പറഞ്ഞു: ഒരു കത്തി കൊണ്ടുവരൂ, ഞാൻ കുഞ്ഞിനെ രണ്ടായി മുറിച്ച് പകുത്തുതരാം. അതൊരു പരീക്ഷണം മാത്രമായിരുന്നു. അപ്പോൾ ഇളയ സ്ത്രീ പറഞ്ഞു:\n\nلَا تَفْعَلْ يَرْحَمُكَ اللَّهُ، هُوَ ابْنُهَا\n\n“അരുത്! അല്ലാഹു താങ്കളോട് കരുണ കാണിക്കട്ടെ. ഇവൻ അവളുടെ മകനാണ്.”\n\nയഥാർത്ഥ ഉമ്മ ആരാണെന്ന് അപ്പോൾ മനസ്സിലായി. കുഞ്ഞിനെ അവർക്ക് തന്നെ നൽകി.\n\nഒരിക്കൽ, ഒരു ഉമ്മ കുഞ്ഞിനെ മാറോട് ചേർക്കുന്നത് കണ്ട് നബി ﷺ പറഞ്ഞു:\n\nلَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا\n\n“ഇവൾക്ക് തന്റെ കുഞ്ഞിനോടുള്ളതിനേക്കാൾ കരുണ, അല്ലാഹുവിന് തന്റെ അടിമകളോടുണ്ട്.”\n\nഅവലംബം: സ്വഹീഹുൽ ബുഖാരി 6769, 5999. നബിമാരെ ഈ വീഡിയോയിൽ കാണിച്ചിട്ടില്ല.\n\nമക്കൾക്കുവേണ്ടി എന്തും വിട്ടുകൊടുക്കുന്ന ഒരു ഉമ്മയ്ക്ക് ഇത് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #umma #islamicstories",
+   "yt_en_title": "She Said Her Own Son Was Not Hers, to Save His Life #Shorts",
+   "yt_ml_title": "ഇവൻ അവളുടെ മകനാണ്: സ്വന്തം മകനെ രക്ഷിച്ച ഉമ്മ | Malayalam #Shorts",
+   "yt_en_description": "A mother said that her own son belonged to another woman. She said it to save his life. 🤍\n\nThe Prophet ﷺ told us about two women, each with her little son. A wolf came and took one of the boys. Each woman said that the child who was left was hers, so they went to the Prophet Dawud, peace be upon him. The child was with the older woman and the younger one had no proof, so he gave him to the older woman.\n\nThen they told his son Sulayman, peace be upon him. He said: Bring me a knife, I will cut him in two between you. He never meant to do it. It was a test. And the younger woman said:\n\nلَا تَفْعَلْ يَرْحَمُكَ اللَّهُ، هُوَ ابْنُهَا\n\n“Do not do it, may Allah have mercy on you. He is her son.”\n\nNow he knew who the real mother was, and he gave the child to her.\n\nAnd once, seeing a mother hold a child close, the Prophet ﷺ said:\n\nلَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا\n\n“Allah is more merciful to His servants than she is to her child.”\n\nSources: Sahih al-Bukhari 6769 and 5999; explanation: Dorar hadith encyclopedia. The prophets are not shown in this film.\n\nSend this to a mother who would give up anything for her child.\n\n#islamicreminder #hadith #sunnah #motherslove #islamicstories #mercyofallah\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_ml_description": "സ്വന്തം മകനെ നോക്കി ഒരു ഉമ്മ പറഞ്ഞു: ഇവൻ അവളുടെ മകനാണ്. അവന്റെ ജീവൻ രക്ഷിക്കാൻ. 🤍\n\nരണ്ട് സ്ത്രീകളുടെ സംഭവമാണ് നബി ﷺ നമുക്ക് പറഞ്ഞുതന്നത്. ഒരു ചെന്നായ വന്ന് ഒരാളുടെ മകനെ കൊണ്ടുപോയി. ബാക്കിയായ കുഞ്ഞ് തന്റേതാണെന്ന് രണ്ടുപേരും പറഞ്ഞു. അവർ ദാവൂദ് നബി (അ) യുടെ അടുത്തെത്തി. കുഞ്ഞ് മൂത്ത സ്ത്രീയുടെ കയ്യിലായിരുന്നു, ഇളയ സ്ത്രീക്ക് തെളിവുണ്ടായിരുന്നില്ല. അതുകൊണ്ട് കുഞ്ഞിനെ മൂത്ത സ്ത്രീക്ക് നൽകി.\n\nപിന്നെ അവർ മകൻ സുലൈമാൻ നബി (അ) യോട് കാര്യം പറഞ്ഞു. അദ്ദേഹം പറഞ്ഞു: ഒരു കത്തി കൊണ്ടുവരൂ, ഞാൻ കുഞ്ഞിനെ രണ്ടായി മുറിച്ച് പകുത്തുതരാം. അതൊരു പരീക്ഷണം മാത്രമായിരുന്നു. അപ്പോൾ ഇളയ സ്ത്രീ പറഞ്ഞു:\n\nلَا تَفْعَلْ يَرْحَمُكَ اللَّهُ، هُوَ ابْنُهَا\n\n“അരുത്! അല്ലാഹു താങ്കളോട് കരുണ കാണിക്കട്ടെ. ഇവൻ അവളുടെ മകനാണ്.”\n\nയഥാർത്ഥ ഉമ്മ ആരാണെന്ന് അപ്പോൾ മനസ്സിലായി. കുഞ്ഞിനെ അവർക്ക് തന്നെ നൽകി.\n\nഒരിക്കൽ, ഒരു ഉമ്മ കുഞ്ഞിനെ മാറോട് ചേർക്കുന്നത് കണ്ട് നബി ﷺ പറഞ്ഞു:\n\nلَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا\n\n“ഇവൾക്ക് തന്റെ കുഞ്ഞിനോടുള്ളതിനേക്കാൾ കരുണ, അല്ലാഹുവിന് തന്റെ അടിമകളോടുണ്ട്.”\n\nഅവലംബം: സ്വഹീഹുൽ ബുഖാരി 6769, 5999. നബിമാരെ ഈ വീഡിയോയിൽ കാണിച്ചിട്ടില്ല.\n\nമക്കൾക്കുവേണ്ടി എന്തും വിട്ടുകൊടുക്കുന്ന ഒരു ഉമ്മയ്ക്ക് ഇത് അയച്ചുകൊടുക്കൂ.\n\n#malayalamislamic #ഇസ്ലാം #hadith #islamicreminder #umma #islamicstories\n\nOne authentic reminder every day — every source cited.\n#Shorts",
+   "yt_en_tags": [
+    "islam",
+    "hadith",
+    "sahih bukhari",
+    "prophet sulayman",
+    "prophet dawud",
+    "islamic stories",
+    "mercy of allah",
+    "shorts"
+   ],
+   "yt_ml_tags": [
+    "islam",
+    "malayalam",
+    "islamic malayalam",
+    "hadith malayalam",
+    "sulaiman nabi",
+    "islamic stories",
+    "shorts"
+   ],
+   "status": "rendered, to publish 08:05Z",
+   "review": {
+    "worked": [
+     "two women, one colour each from the first frame to the last; the child wears his real mother's colour as a quiet clue",
+     "the danger is seen: wolf, empty basket, knife, and the light falls and comes back",
+     "EN is 12 s shorter than yesterday (69 s) with the whole story",
+     "the camera turns with the people (ga), so eight scenes at one gate do not share one wall"
+    ],
+    "weak": [
+     "both women have the same build, so older and younger are told apart only by colour and words",
+     "garden bushes look too green and round next to the dry grass",
+     "Malayalam captions with 3 lines cover robes and baskets",
+     "birds near the camera look like paper triangles"
+    ],
+    "fixed_today": [
+     "headwear under the logo in close shots",
+     "talking shots in front of the same wall",
+     "plain sky (clouds over the valley)"
+    ]
+   }
   }
  ],
  "learnings": [
@@ -6294,6 +6655,10 @@
   {
    "date": "2027-01-01",
    "note": "Khawla reel (31 Dec) after ~20 h: EN 1278 views / 1114 reach, 24.1 s avg watch = 31 % of 77.7 s (the longest and highest share of the new look so far), 11 saves but only 3 shares (Aban 21, garden 14). Fourth little-known story of ordinary people above 1000 reach. People watched longer but sent it on less: the call to action pointed at one narrow person (a woman who carries so much). ML Khawla reads 0 views / 0 reach after ~20 h: Instagram has not shown it at all (ML shown on 26, 27, 29, 30 Dec, not on 28 and 31 Dec); no pattern found. Apply today: keep look, voice, sound, slot, contradiction hook with a held answer; change ONE thing, a wider person in the call to action: anyone who did all they could and is still waiting. UPDATE 08:08Z YouTube: Khawla after 24 h EN only 55 views / 4 likes, ML 1114 / 24 (usual ML range). Aban has grown to EN 2277 / 261 and ML 2412 / 75: still the best EN Short of the new look. EN Shorts swing a lot (11-2277) while Instagram EN is steady above 1000, so do not judge a topic by its EN Short."
+  },
+  {
+   "date": "2027-01-02",
+   "note": "Wood reel (1 Jan) after ~20 h: EN only 137 views / 122 reach, although the few viewers watched 21.5 s = 27 % of 80.6 s (Khawla 31 %, Aban 28 %, garden 30 %, lamp 27 %). First little-known story of ordinary people that Instagram EN did not show: 4 of 5 passed 1000. Watch time was normal, so the film itself did not lose people; what differs is a hook about money instead of a person in danger, and the day (1 January, a Friday). One reading cannot separate the two. ML wood 206 / 191, 21.6 s, the best-watched ML reel that was really shown. YouTube: wood EN 416 / 23, ML 1191 / 28 after ~20 h; Aban still grows (EN 2377 / 282, ML 2482 / 84). Apply today: keep look, voice, sound, slot, little-known story and contradiction hook; change ONE thing, the stake in the hook: a child's life and a mother instead of money. Call to action: a mother."
   }
  ]
 }

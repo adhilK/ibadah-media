@@ -70,7 +70,15 @@ Second worked example: `engine/stories/garden.js`, scripts `scripts/2026-12-28-{
 - **Solved:** listener off screen (`talkB` / `talkL`: speaker at the back facing us, listener in front with his back to us, each man always on his own side of the picture); hard water line (foam).
 - **Traps:** the line before a card loses ~1.3 s unless it shares the card's `bg`: split "The lender said:" into its own line on that `bg`; a person's head goes at 77 % height or lower under a card, or it sits behind the caption; backlit sea shots need `light('golden', 10, {fill: 1.5})`; a beard seen from behind looks like a grey patch, film a walking man from the front side; no `belt` on people who sit.
 - `render2.py` needs one more run when the time limit cuts off the encode (all frames there, no `wrote`).
-- **Still weak, improve next:** headwear under the logo in close shots from above; five talking shots in front of the same wall; plain sky over the sea; the man with a staff does not really grip it.
+- **Still weak (the rest was solved on 2027-01-02):** the man with a staff does not really grip it.
+
+### Two mothers reel, 2027-01-02 (a hadith about Dawud and Sulayman told through two women; seventh worked example: `engine/stories/twomothers.js`)
+- **Topic choice:** the wood reel (hook about money, posted 1 January) got only 122 reach with normal watch time; the other four little-known stories passed 1000. Today's change: a child's life in the hook. Judge after two or three more readings.
+- **Prophets in a story of judgement:** they are never in the picture; people speak to somebody outside the frame, seen from the front. Say so in the caption.
+- **New in world.js:** `S.baby(band)` (add it to a person's `userData.top`, see `hold()` and `HOLD` in the story), `S.cradle`, `S.knife` (`set(null)` bare, `set(1)` in its sheath), `W.wolf` (`userData.run(ph)`). In the story: a stone gate with studded doors, and `ga` (radians), which turns people AND camera together for another background at the same place.
+- **Solved:** headwear under the logo (single person standing: orb `d` 3.3 to 2.95, `el` up to 16, centre y 1.24); many shots at one wall (`ga`); plain sky (clouds).
+- **Traps:** palms between a low sun and the people paint stripes on blank faces: `traverse(o => o.castShadow = false)`; people must stand low under a card, lower the camera's aim with `up: -.27` (EN and ML); "boys away" is heard as "bodies away"; check the true peak of the finished file (`alimiter=limit=0.8` before publishing).
+- **Still weak, improve next:** two people of the same build are told apart only by colour; bushes too green and round; ML captions of 3 lines cover robes and baskets; birds close to the camera look like paper.
 
 Setup for a fresh session: `pip install kokoro-onnx soundfile librosa scipy scikit-image sherpa-onnx --break-system-packages` (librosa is needed for the Malayalam voice).
 

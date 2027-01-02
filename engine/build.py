@@ -37,7 +37,7 @@ FPS = 30
 def tts(text, lang, voice, out):
     import hashlib
     cache = ROOT.parent / "cache"; cache.mkdir(exist_ok=True)
-    pv = "|pron8|ar1" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
+    pv = "|pron9|ar1" if voice.get("engine") == "kokoro" else ""  # bump when KOKORO_PRON changes
     ck = cache / (hashlib.sha1(f"{voice['name']}|{voice.get('rate',0.95)}|{text}{pv}".encode()).hexdigest() + ".wav")
     if ck.exists():
         shutil.copy(ck, out); return
@@ -137,6 +137,7 @@ KOKORO_PRON = {
     "madinah": "mɑdˈiːnɑː", "hijrah": "hˈɪdʒɹə", "wudu": "wʊdˈuː", "musalla": "mʊsˈɑllɑ", "bukhari": "bʊkˈɑːɹi", "iblis": "ɪblˈiːs",
     "shaytan": "ʃeɪtˈɑːn", "umm salamah": "ˈʊm sˈɑlɑmə", "sunnah": "sˈʊnnə", "hadith": "hɑdˈiːθ", "dua": "dˈuːɑː",
     "aban": "ɑbˈɑːn", "uthman": "ʊθmˈɑːn",  # 2026-12-30
+    "dawud": "dɑːwˈuːd", "sulayman": "sˌuleɪmˈɑːn",  # 2027-01-02
     "khawla": "kˈaʊlɑ", "aisha": "ˈɑːɪʃə",  # 2026-12-31
 }
 
